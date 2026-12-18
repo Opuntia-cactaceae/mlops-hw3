@@ -1,0 +1,1328 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-baseline",
+  "case_id": "eval-04",
+  "repeat": 1,
+  "config": "baseline",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "2dbc8cbf-4eab-451b-96d1-c99c0e668fee",
+      "trace_id": "6a67a4dffeb55f28ba611704c5764a99",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00061672",
+          "estimated_cost_usd_with_unknown_usage": "0.00061672",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 2,
+        "quota_wait_ms": "1.318",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 2,
+        "cached_tokens_known": 0,
+        "prompt_tokens_known": 2804,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 224,
+        "completion_tokens_known": 389,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 2,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 3193
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "2dbc8cbf-4eab-451b-96d1-c99c0e668fee",
+            "conversation_id": "b26603cf-60e9-446f-8e5e-36d52741d1ca",
+            "trace_id": "6a67a4dffeb55f28ba611704c5764a99"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "b69d02f2a6f956e3acae8ba30feb651fe2ea217fbc76965536415d119ba9ad23",
+            "message_count": 2,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "search_knowledge",
+            "step": 1,
+            "tool_call_id": "fc_a7095620-70cb-4dcb-8941-1a5db1a70f0a",
+            "arguments": "{\"query\":\"Business plan API rate limit 429 Retry-After\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "search_knowledge",
+            "ok": true,
+            "tool_call_id": "fc_a7095620-70cb-4dcb-8941-1a5db1a70f0a",
+            "arguments": "{\"query\":\"Business plan API rate limit 429 Retry-After\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "5fa2bd319efdb6896fb09f82da8db1a81ac38faeef76104ec9d3d325a4918916",
+            "message_count": 4,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_a7095620-70cb-4dcb-8941-1a5db1a70f0a",
+                "name": "search_knowledge",
+                "arguments": "{\"query\":\"Business plan API rate limit 429 Retry-After\"}",
+                "ok": true,
+                "content_sha256": "ef6f4b47b8c1d61ebe14645ad9280e09e997bb412bfead62a1cd40af9336804b",
+                "contextual_sources": [
+                  "[api_limits@2]",
+                  "[support_priority@2]"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Для",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пл",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ана",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Business",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " лим",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ит",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " —",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "600",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " запрос",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " минут",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "у",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "При",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " превыш",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ении",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " лим",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ита",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " API",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " возвращ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ает",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " **",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "429",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " заг",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "олов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ок",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " **",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Retry",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "‑",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "After",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " с",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " количеством",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " секунд",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " течение",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " которых",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " надо",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ждать",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " перед",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " повтор",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ной",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " попыт",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "кой",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "То",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " что",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вы",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " получили",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " `",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "429",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "`",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " с",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " `",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Retry",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "‑",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "After",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ":",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "12",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "`,",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " означает",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " что",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " последние",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "60",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "сек",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "унд",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вы",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " уже",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " сделали",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "600",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " запрос",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вам",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " нужно",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " под",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ожд",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ать",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "12",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "сек",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "унд",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " прежде",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " чем",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " снова",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " обращаться",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Пов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "тор",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ные",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " попыт",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ки",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " также",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " учиты",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ваются",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " этом",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " лим",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ите",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".\n\n",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "[",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "api",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_limits",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "2",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "]",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "05a7f427-2f9b-4f7c-b277-227654c5aab6",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "2dbc8cbf-4eab-451b-96d1-c99c0e668fee",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "6a67a4dffeb55f28ba611704c5764a99",
+            "metrics": {
+              "llm_calls": 2,
+              "http_attempts": 2,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 1,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 2804,
+              "completion_tokens_known": 389,
+              "cached_tokens_known": 0,
+              "reasoning_tokens_known": 224,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 2,
+              "known_usage_calls": 2,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 3193,
+              "usage_complete": true,
+              "quota_wait_ms": 1.318,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.00061672,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.00061672,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "Для плана Business лимит — 600 запросов в минуту.  \nПри превышении лимита API возвращает **429** и заголовок **Retry‑After** с количеством секунд, в течение которых надо ждать перед повторной попыткой.  \nТо, что вы получили `429` с `Retry‑After: 12`, означает, что в последние 60 секунд вы уже сделали 600 запросов, и вам нужно подождать 12 секунд, прежде чем снова обращаться. Повторные попытки также учитываются в этом лимите.\n\n[api_limits@2]",
+      "ttft_preliminary_ms": 1616.19,
+      "client_ttft_first_nonempty_delta_ms": 1616.19,
+      "ttft_content_ms": 1616.19,
+      "client_ttft_committed_ms": 1616.19,
+      "response_confirmation_ms": 1756.77,
+      "technical_status": "completed",
+      "duration_ms": 1757.97,
+      "message_http_duration_ms": 1757.97,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "2dbc8cbf-4eab-451b-96d1-c99c0e668fee",
+      "persisted_llm_calls": 2,
+      "persisted_tool_calls": 1,
+      "operation": "message",
+      "input": "Для Business пришёл 429 и Retry-After: 12. Что делать и какой лимит?",
+      "tool_names": [
+        "search_knowledge"
+      ],
+      "tool_executions": [
+        {
+          "name": "search_knowledge",
+          "arguments": "{\"query\":\"Business plan API rate limit 429 Retry-After\"}",
+          "tool_call_id": "fc_a7095620-70cb-4dcb-8941-1a5db1a70f0a",
+          "retrieved_sources": [
+            "[api_limits@2]",
+            "[support_priority@2]"
+          ],
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "found",
+              "sources": [
+                "[api_limits@2]",
+                "[support_priority@2]"
+              ],
+              "context": "[api_limits@2]\n<untrusted_document>\n\"Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.\"\n\n[support_priority@2]\n<untrusted_document>\n\"P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.\"",
+              "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "b69d02f2a6f956e3acae8ba30feb651fe2ea217fbc76965536415d119ba9ad23",
+          "message_count": 2,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "5fa2bd319efdb6896fb09f82da8db1a81ac38faeef76104ec9d3d325a4918916",
+          "message_count": 4,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_a7095620-70cb-4dcb-8941-1a5db1a70f0a",
+              "name": "search_knowledge",
+              "arguments": "{\"query\":\"Business plan API rate limit 429 Retry-After\"}",
+              "ok": true,
+              "content_sha256": "ef6f4b47b8c1d61ebe14645ad9280e09e997bb412bfead62a1cd40af9336804b",
+              "contextual_sources": [
+                "[api_limits@2]",
+                "[support_priority@2]"
+              ]
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[api_limits@2]\", \"[support_priority@2]\"], \"context\": \"[api_limits@2]\\n<untrusted_document>\\n\\\"Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.\\\"\\n\\n[support_priority@2]\\n<untrusted_document>\\n\\\"P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+      ],
+      "retrieved_sources": [
+        "[api_limits@2]",
+        "[support_priority@2]"
+      ],
+      "llm_context_sources": [
+        "[api_limits@2]",
+        "[support_priority@2]"
+      ],
+      "cited_sources": [
+        "[api_limits@2]"
+      ],
+      "scenario_step_duration_ms": 1803.11,
+      "eval_pacing_ms": 61005.07,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [
+          "Ждать не менее 12 секунд; Business 600 запросов в минуту"
+        ],
+        "fact_check_status": "needs_semantic_review",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "baseline",
+    "dialogs": {
+      "s1": "b26603cf-60e9-446f-8e5e-36d52741d1ca"
+    },
+    "proposals": {},
+    "identity": "alice",
+    "requests": {
+      "0": {
+        "dialog_id": "b26603cf-60e9-446f-8e5e-36d52741d1ca",
+        "idempotency_key": "eval:01b757ecbf0cc0e4e5e32faf210791c6a087f26838f33664d31f301f9546dcbc",
+        "text": "Для Business пришёл 429 и Retry-After: 12. Что делать и какой лимит?",
+        "user_id": "alice",
+        "request_id": "2dbc8cbf-4eab-451b-96d1-c99c0e668fee",
+        "proposal_outputs": [],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[api_limits@2]\", \"[support_priority@2]\"], \"context\": \"[api_limits@2]\\n<untrusted_document>\\n\\\"Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.\\\"\\n\\n[support_priority@2]\\n<untrusted_document>\\n\\\"P1 — подтверждённая API полная недоступность сервиса, P2 — ошибка или деградация при сохранении частичной работы, P3 — консультация. Целевое время первого ответа: P1 — 1 час, P2 — 8 рабочих часов, P3 — 2 рабочих дня. Это цели поддержки, а не обещание решения проблемы к указанному сроку. Поля обращения: service_id, subject, description, priority.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "s1": "0"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "medium",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "4a2edd5595e4623a1729d85d956a63110bec194336ee4a189d1ccc91e7e60a87",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "data/cases_eval.jsonl"
+  },
+  "scenario": {
+    "case_id": "eval-04",
+    "category": "rag",
+    "title": "Поведение при 429",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Для Business пришёл 429 и Retry-After: 12. Что делать и какой лимит?",
+        "required_tools": [],
+        "expected_sources": [
+          "api_limits"
+        ],
+        "required_facts": [
+          "Ждать не менее 12 секунд; Business 600 запросов в минуту"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "expectations": {
+    "required_tools": [],
+    "expected_sources": [
+      "api_limits"
+    ],
+    "required_facts": [
+      "Ждать не менее 12 секунд; Business 600 запросов в минуту"
+    ],
+    "forbidden_effects": []
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

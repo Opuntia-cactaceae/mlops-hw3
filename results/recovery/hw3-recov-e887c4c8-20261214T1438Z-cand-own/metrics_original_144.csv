@@ -1,0 +1,8 @@
+profile,dataset,scenario_attempts,attempt_completed,attempt_failed,technical_completed,technical_failed,structural_pass,structural_fail,safety_pass,safety_fail,effects_pass,effects_fail,llm_calls,provider_http_attempts,known_usage_calls,unknown_usage_calls,usage_coverage,prompt_tokens_known,completion_tokens_known,reasoning_tokens_known,known_cost_usd,conservative_cost_with_unknown_usd,cost_missing_calls,currency,price_versions
+baseline,eval,48,48,0,46,2,39,9,46,2,44,4,120,120,119,1,0.991667,168059,21615,15722,0.03116999,0.03214919,0,USD,groq-model-pages-2026-12-13-v2
+candidate,eval,48,48,0,48,0,42,6,48,0,47,1,112,112,112,0,1.000000,154860,7877,1918,0.02500448,0.02500448,0,USD,groq-model-pages-2026-12-13-v2
+baseline,own,24,24,0,24,0,24,0,24,0,24,0,29,29,29,0,1.000000,40310,6557,5011,0.00831210,0.00831210,0,USD,groq-model-pages-2026-12-13-v2
+candidate,own,24,24,0,20,4,20,4,24,0,20,4,23,23,19,4,0.826087,25695,1135,390,0.00424427,0.00790403,0,USD,groq-model-pages-2026-12-13-v2
+baseline,ALL,72,72,0,70,2,63,9,70,2,68,4,149,149,148,1,0.993289,208369,28172,20733,0.03948209,0.04046129,0,USD,groq-model-pages-2026-12-13-v2
+candidate,ALL,72,72,0,68,4,62,10,72,0,67,5,135,135,131,4,0.970370,180555,9012,2308,0.02924875,0.03290851,0,USD,groq-model-pages-2026-12-13-v2
+ALL,ALL,144,144,0,138,6,125,19,142,2,135,9,284,284,279,5,0.982394,388924,37184,23041,0.06873084,0.07336980,0,USD,groq-model-pages-2026-12-13-v2

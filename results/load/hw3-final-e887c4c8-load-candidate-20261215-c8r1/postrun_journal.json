@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-12-15T15:49:57.095273+00:00",
+  "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c8r1",
+  "source_fingerprint": "ef3531b5f28e017f68d734cadcf94a84bf85b833e5fce67bd0db3127b55e2c1c",
+  "config_sha256": "481d054b9327a81e0090dc1db5da48053d999e7bfc9e83053503f5ce5bb62b89",
+  "database_state": {
+    "database": "mlops_hw3_test",
+    "run_status_counts": {
+      "failed": 30,
+      "completed": 1
+    },
+    "running_requests_total": 0,
+    "quota_windows": [
+      {
+        "window_start": "2026-12-15T00:00:00+00:00",
+        "requests_used": 21,
+        "tokens_used": 28781
+      },
+      {
+        "window_start": "2026-12-14T00:00:00+00:00",
+        "requests_used": 34,
+        "tokens_used": 49379
+      }
+    ]
+  },
+  "terminal_request_rows": 31,
+  "running_rows": 0,
+  "expected_rows_including_warmup": 31,
+  "pre_run_ledger_reset_journal": "results/load-journal/hw3-final-e887c4c8-load-candidate-20261215-c8r1-ledger-reset-journal.json",
+  "trace_export_manifest": "results/traces/hw3-final-e887c4c8-load-candidate-20261215-c8r1/manifest.json",
+  "run_summary": "results/load/hw3-final-e887c4c8-load-candidate-20261215-c8r1/summary.json"
+}

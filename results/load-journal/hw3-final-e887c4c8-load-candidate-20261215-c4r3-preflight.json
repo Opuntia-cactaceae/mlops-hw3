@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-12-15T13:51:28.115549+00:00",
+  "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c4r3",
+  "source_tree_sha256": "ef3531b5f28e017f68d734cadcf94a84bf85b833e5fce67bd0db3127b55e2c1c",
+  "expected_application_tree_fingerprint_before_tooling_only_changes": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+  "config_sha256": "481d054b9327a81e0090dc1db5da48053d999e7bfc9e83053503f5ce5bb62b89",
+  "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+  "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+  "profile": "low",
+  "model": "openai/gpt-oss-20b",
+  "provider": "groq",
+  "requested_client_concurrency": 4,
+  "measured_requests": 30,
+  "warmup_requests": 1,
+  "active_load_process_found": false,
+  "test_db_request_statuses_before_reset": {
+    "failed": 7,
+    "cancelled": 4
+  },
+  "test_db_quota_ledger_before_run": [
+    {
+      "window_start": "2026-12-15 00:00:00+00",
+      "requests_used": 61,
+      "tokens_used": 91015
+    },
+    {
+      "window_start": "2026-12-14 00:00:00+00",
+      "requests_used": 34,
+      "tokens_used": 49379
+    }
+  ],
+  "test_db_quota_limits": {
+    "requests": 900,
+    "tokens": 180000
+  },
+  "test_db_daily_remaining_before_run": {
+    "requests": 839,
+    "tokens": 88985
+  },
+  "experiment_guard": "clear",
+  "groq_models_get_authorized_http_status": 200,
+  "groq_daily_quota_current": "unknown; GET /models provides no model usage headers",
+  "admin_quota_reset_performed": false
+}

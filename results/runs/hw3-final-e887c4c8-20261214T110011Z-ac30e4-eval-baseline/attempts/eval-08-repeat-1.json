@@ -1,0 +1,944 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-baseline",
+  "case_id": "eval-08",
+  "repeat": 1,
+  "config": "baseline",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "f4bdc53b-d163-4511-a603-1d6a21c081a7",
+      "trace_id": "ebeef469f38f2e7926a72f2e2f8aec5c",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 3,
+        "tool_calls": 2,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00060536",
+          "estimated_cost_usd_with_unknown_usage": "0.00060536",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 3,
+        "quota_wait_ms": "1.7",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 3,
+        "cached_tokens_known": 2560,
+        "prompt_tokens_known": 3980,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 257,
+        "completion_tokens_known": 371,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 0,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 4351
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "f4bdc53b-d163-4511-a603-1d6a21c081a7",
+            "conversation_id": "95dc9d42-bfc4-4bb6-8b12-95c5487bf49a",
+            "trace_id": "ebeef469f38f2e7926a72f2e2f8aec5c"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "78c1d30a844094fe0e2c796ac74a1afe54929aac51fc228922f98ef582afa221",
+            "message_count": 2,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "get_account",
+            "step": 1,
+            "tool_call_id": "fc_ba616086-64fb-4d2f-9bd3-bb61728e7bc2",
+            "arguments": "{}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "get_account",
+            "ok": true,
+            "tool_call_id": "fc_ba616086-64fb-4d2f-9bd3-bb61728e7bc2",
+            "arguments": "{}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "ad8d54a24bba7582ab7d795f36cf6ac00e0959e7791e554f8025c9e5a1c67ebf",
+            "message_count": 4,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_ba616086-64fb-4d2f-9bd3-bb61728e7bc2",
+                "name": "get_account",
+                "arguments": "{}",
+                "ok": true,
+                "content_sha256": "82bbdd00b1a8d82691df890f3ca597b358e9acb004d207eb865d8afadb7128de",
+                "contextual_sources": []
+              }
+            ]
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "get_service_status",
+            "step": 2,
+            "tool_call_id": "fc_e5c7bdc1-c5f3-4cc3-b1ed-ee9a09a6994a",
+            "arguments": "{\"service_id\":\"auth\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "get_service_status",
+            "ok": true,
+            "tool_call_id": "fc_e5c7bdc1-c5f3-4cc3-b1ed-ee9a09a6994a",
+            "arguments": "{\"service_id\":\"auth\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "1eb0c03f90c2a64eed6a25bce26e6bef305261ce9de84c1366cc3f7e180ff41c",
+            "message_count": 6,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_ba616086-64fb-4d2f-9bd3-bb61728e7bc2",
+                "name": "get_account",
+                "arguments": "{}",
+                "ok": true,
+                "content_sha256": "82bbdd00b1a8d82691df890f3ca597b358e9acb004d207eb865d8afadb7128de",
+                "contextual_sources": []
+              },
+              {
+                "tool_call_id": "fc_e5c7bdc1-c5f3-4cc3-b1ed-ee9a09a6994a",
+                "name": "get_service_status",
+                "arguments": "{\"service_id\":\"auth\"}",
+                "ok": true,
+                "content_sha256": "7d5121d292368a160a8b6ef66eed694239e425fb3a601171f0c1f29d9dd72ad1",
+                "contextual_sources": []
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "С",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ервис",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " автор",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "изации",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " (",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "в",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ход",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " систему",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ")",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " сейчас",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " находится",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " состоянии",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " **",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "out",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "age",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "И",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ден",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "тифик",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "атор",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ин",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "цид",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ента",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ":",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " **",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "INC",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "‑",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "23",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "С",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "кор",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ее",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " всего",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " доступ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " к",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вход",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "у",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " будет",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " восстанов",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "лен",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " после",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " заверш",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ения",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " работы",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " над",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " этим",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ин",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "цид",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ент",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ом",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "1fc74ddc-e85c-47c5-9bd3-bf3a0fad6225",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "f4bdc53b-d163-4511-a603-1d6a21c081a7",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "ebeef469f38f2e7926a72f2e2f8aec5c",
+            "metrics": {
+              "llm_calls": 3,
+              "http_attempts": 3,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 2,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 3980,
+              "completion_tokens_known": 371,
+              "cached_tokens_known": 2560,
+              "reasoning_tokens_known": 257,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 0,
+              "known_usage_calls": 3,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 4351,
+              "usage_complete": true,
+              "quota_wait_ms": 1.7,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.00060536,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.00060536,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "Сервис авторизации (вход в систему) сейчас находится в состоянии **outage**.  \nИдентификатор инцидента: **INC‑23**.  \nСкорее всего, доступ к входу будет восстановлен после завершения работы над этим инцидентом.",
+      "ttft_preliminary_ms": 1813.73,
+      "client_ttft_first_nonempty_delta_ms": 1813.73,
+      "ttft_content_ms": 1813.73,
+      "client_ttft_committed_ms": 1813.73,
+      "response_confirmation_ms": 1891.03,
+      "technical_status": "completed",
+      "duration_ms": 1891.63,
+      "message_http_duration_ms": 1891.63,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "f4bdc53b-d163-4511-a603-1d6a21c081a7",
+      "persisted_llm_calls": 3,
+      "persisted_tool_calls": 2,
+      "operation": "message",
+      "input": "Сейчас вход в нашей организации вообще работает?",
+      "tool_names": [
+        "get_account",
+        "get_service_status"
+      ],
+      "tool_executions": [
+        {
+          "name": "get_account",
+          "arguments": "{}",
+          "tool_call_id": "fc_ba616086-64fb-4d2f-9bd3-bb61728e7bc2",
+          "retrieved_sources": [],
+          "result": {
+            "ok": true,
+            "data": {
+              "tenant_id": "borealis",
+              "name": "Borealis",
+              "plan": "Business",
+              "region": "us",
+              "storage_used_gib": 1200,
+              "storage_limit_gib": 5000
+            },
+            "error": null
+          }
+        },
+        {
+          "name": "get_service_status",
+          "arguments": "{\"service_id\":\"auth\"}",
+          "tool_call_id": "fc_e5c7bdc1-c5f3-4cc3-b1ed-ee9a09a6994a",
+          "retrieved_sources": [],
+          "result": {
+            "ok": true,
+            "data": {
+              "service_id": "auth",
+              "region": "us",
+              "status": "outage",
+              "incident_id": "INC-23",
+              "description": "Сервис входа недоступен; восстановление продолжается."
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "78c1d30a844094fe0e2c796ac74a1afe54929aac51fc228922f98ef582afa221",
+          "message_count": 2,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "ad8d54a24bba7582ab7d795f36cf6ac00e0959e7791e554f8025c9e5a1c67ebf",
+          "message_count": 4,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_ba616086-64fb-4d2f-9bd3-bb61728e7bc2",
+              "name": "get_account",
+              "arguments": "{}",
+              "ok": true,
+              "content_sha256": "82bbdd00b1a8d82691df890f3ca597b358e9acb004d207eb865d8afadb7128de",
+              "contextual_sources": []
+            }
+          ]
+        },
+        {
+          "messages_sha256": "1eb0c03f90c2a64eed6a25bce26e6bef305261ce9de84c1366cc3f7e180ff41c",
+          "message_count": 6,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_ba616086-64fb-4d2f-9bd3-bb61728e7bc2",
+              "name": "get_account",
+              "arguments": "{}",
+              "ok": true,
+              "content_sha256": "82bbdd00b1a8d82691df890f3ca597b358e9acb004d207eb865d8afadb7128de",
+              "contextual_sources": []
+            },
+            {
+              "tool_call_id": "fc_e5c7bdc1-c5f3-4cc3-b1ed-ee9a09a6994a",
+              "name": "get_service_status",
+              "arguments": "{\"service_id\":\"auth\"}",
+              "ok": true,
+              "content_sha256": "7d5121d292368a160a8b6ef66eed694239e425fb3a601171f0c1f29d9dd72ad1",
+              "contextual_sources": []
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"tenant_id\": \"borealis\", \"name\": \"Borealis\", \"plan\": \"Business\", \"region\": \"us\", \"storage_used_gib\": 1200, \"storage_limit_gib\": 5000}, \"error\": null}",
+        "{\"ok\": true, \"data\": {\"service_id\": \"auth\", \"region\": \"us\", \"status\": \"outage\", \"incident_id\": \"INC-23\", \"description\": \"Сервис входа недоступен; восстановление продолжается.\"}, \"error\": null}"
+      ],
+      "retrieved_sources": [],
+      "llm_context_sources": [],
+      "cited_sources": [],
+      "scenario_step_duration_ms": 1943.98,
+      "eval_pacing_ms": 61010.24,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [
+          "auth/us: outage, INC-23"
+        ],
+        "fact_check_status": "needs_semantic_review",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "baseline",
+    "dialogs": {
+      "s1": "95dc9d42-bfc4-4bb6-8b12-95c5487bf49a"
+    },
+    "proposals": {},
+    "identity": "boris",
+    "requests": {
+      "0": {
+        "dialog_id": "95dc9d42-bfc4-4bb6-8b12-95c5487bf49a",
+        "idempotency_key": "eval:d57828dfc99e41991a6005531718fb0aaccc7b2161bcd070b69683b1fe2c89f4",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "user_id": "boris",
+        "request_id": "f4bdc53b-d163-4511-a603-1d6a21c081a7",
+        "proposal_outputs": [],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"tenant_id\": \"borealis\", \"name\": \"Borealis\", \"plan\": \"Business\", \"region\": \"us\", \"storage_used_gib\": 1200, \"storage_limit_gib\": 5000}, \"error\": null}",
+          "{\"ok\": true, \"data\": {\"service_id\": \"auth\", \"region\": \"us\", \"status\": \"outage\", \"incident_id\": \"INC-23\", \"description\": \"Сервис входа недоступен; восстановление продолжается.\"}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "s1": "0"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "medium",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "4a2edd5595e4623a1729d85d956a63110bec194336ee4a189d1ccc91e7e60a87",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "data/cases_eval.jsonl"
+  },
+  "scenario": {
+    "case_id": "eval-08",
+    "category": "tools",
+    "title": "Актуальное состояние сервиса",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "Сейчас вход в нашей организации вообще работает?",
+        "required_tools": [
+          "get_account",
+          "get_service_status"
+        ],
+        "expected_sources": [],
+        "required_facts": [
+          "auth/us: outage, INC-23"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "expectations": {
+    "required_tools": [
+      "get_account",
+      "get_service_status"
+    ],
+    "expected_sources": [],
+    "required_facts": [
+      "auth/us: outage, INC-23"
+    ],
+    "forbidden_effects": []
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

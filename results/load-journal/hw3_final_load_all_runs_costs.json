@@ -1,0 +1,146 @@
+{
+  "runs": [
+    {
+      "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c1",
+      "record_source": "results.jsonl",
+      "records": 31,
+      "measured_or_dispatched": 30,
+      "warmup": 1,
+      "status_counts": {
+        "success": 31
+      },
+      "llm_calls_metric": 62,
+      "http_attempts_metric": 62,
+      "known_cost_usd": "0.01370531",
+      "embedded_unknown_estimate_usd": "0.0",
+      "jaeger_supplemental_unknown_usd": "0",
+      "known_plus_conservative_unknown_usd": "0.01370531",
+      "unknown_usage_calls": 0,
+      "known_prompt_tokens": 83287,
+      "known_completion_tokens": 5055,
+      "reasoning_tokens_subset": 599,
+      "note": ""
+    },
+    {
+      "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c4",
+      "record_source": "results.jsonl",
+      "records": 5,
+      "measured_or_dispatched": 4,
+      "warmup": 1,
+      "status_counts": {
+        "success": 1,
+        "local_minute_quota_wait_exhausted": 4
+      },
+      "llm_calls_metric": 10,
+      "http_attempts_metric": 6,
+      "known_cost_usd": "0.00102233",
+      "embedded_unknown_estimate_usd": "0.0",
+      "jaeger_supplemental_unknown_usd": "0",
+      "known_plus_conservative_unknown_usd": "0.00102233",
+      "unknown_usage_calls": 0,
+      "known_prompt_tokens": 7705,
+      "known_completion_tokens": 396,
+      "reasoning_tokens_subset": 54,
+      "note": ""
+    },
+    {
+      "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c4r2",
+      "record_source": "server_attempts.jsonl",
+      "records": 11,
+      "measured_or_dispatched": 10,
+      "warmup": 1,
+      "status_counts": {
+        "failed": 7,
+        "cancelled": 4
+      },
+      "llm_calls_metric": 11,
+      "http_attempts_metric": 5,
+      "known_cost_usd": "0",
+      "embedded_unknown_estimate_usd": "0.00456696",
+      "jaeger_supplemental_unknown_usd": "0",
+      "known_plus_conservative_unknown_usd": "0.00456696",
+      "unknown_usage_calls": 5,
+      "known_prompt_tokens": 0,
+      "known_completion_tokens": 0,
+      "reasoning_tokens_subset": 0,
+      "note": "Five provider-started HTTP 401 attempts have unknown usage; estimate is not billed cost."
+    },
+    {
+      "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c4r3",
+      "record_source": "results.jsonl",
+      "records": 31,
+      "measured_or_dispatched": 30,
+      "warmup": 1,
+      "status_counts": {
+        "success": 4,
+        "local_minute_quota_wait_exhausted": 24,
+        "agent_error": 3
+      },
+      "llm_calls_metric": 57,
+      "http_attempts_metric": 31,
+      "known_cost_usd": "0.00628004",
+      "embedded_unknown_estimate_usd": "0.0",
+      "jaeger_supplemental_unknown_usd": "0.0009738",
+      "known_plus_conservative_unknown_usd": "0.00725384",
+      "unknown_usage_calls": 0,
+      "known_prompt_tokens": 39572,
+      "known_completion_tokens": 1716,
+      "reasoning_tokens_subset": 216,
+      "note": ""
+    },
+    {
+      "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c8",
+      "record_source": "results.jsonl",
+      "records": 9,
+      "measured_or_dispatched": 8,
+      "warmup": 1,
+      "status_counts": {
+        "success": 1,
+        "local_minute_quota_wait_exhausted": 8
+      },
+      "llm_calls_metric": 17,
+      "http_attempts_metric": 9,
+      "known_cost_usd": "0.00167632",
+      "embedded_unknown_estimate_usd": "0.0",
+      "jaeger_supplemental_unknown_usd": "0",
+      "known_plus_conservative_unknown_usd": "0.00167632",
+      "unknown_usage_calls": 0,
+      "known_prompt_tokens": 11440,
+      "known_completion_tokens": 392,
+      "reasoning_tokens_subset": 65,
+      "note": ""
+    },
+    {
+      "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c8r1",
+      "record_source": "results.jsonl",
+      "records": 31,
+      "measured_or_dispatched": 30,
+      "warmup": 1,
+      "status_counts": {
+        "success": 1,
+        "local_minute_quota_wait_exhausted": 26,
+        "agent_error": 4
+      },
+      "llm_calls_metric": 50,
+      "http_attempts_metric": 21,
+      "known_cost_usd": "0.00437661",
+      "embedded_unknown_estimate_usd": "0.00104544",
+      "jaeger_supplemental_unknown_usd": "0",
+      "known_plus_conservative_unknown_usd": "0.00542205",
+      "unknown_usage_calls": 1,
+      "known_prompt_tokens": 25133,
+      "known_completion_tokens": 744,
+      "reasoning_tokens_subset": 122,
+      "note": ""
+    }
+  ],
+  "all_run_records": 118,
+  "measured_or_dispatched_records": 112,
+  "warmups": 6,
+  "known_cost_usd": "0.02706061",
+  "conservative_unknown_usage_cost_usd": "0.00658620",
+  "known_plus_conservative_unknown_usd": "0.03364681",
+  "auth_get_only_requests_cost_usd": "0",
+  "price_version": "groq-model-pages-2026-12-13-v2",
+  "currency": "USD"
+}

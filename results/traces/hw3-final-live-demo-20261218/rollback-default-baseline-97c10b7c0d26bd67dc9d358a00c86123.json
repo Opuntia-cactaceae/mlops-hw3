@@ -1,0 +1,198 @@
+{
+  "traceID": "97c10b7c0d26bd67dc9d358a00c86123",
+  "spans": [
+    {
+      "traceID": "97c10b7c0d26bd67dc9d358a00c86123",
+      "spanID": "d237b8cb87afd270",
+      "operationName": "fastapi.dependencies",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "97c10b7c0d26bd67dc9d358a00c86123",
+          "spanID": "fb8c0de873fe8e5c"
+        }
+      ],
+      "startTime": 1797591749299638,
+      "duration": 141,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "app.main.create_dialog"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "97c10b7c0d26bd67dc9d358a00c86123",
+      "spanID": "d3701f99268da777",
+      "operationName": "fastapi.endpoint",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "97c10b7c0d26bd67dc9d358a00c86123",
+          "spanID": "fb8c0de873fe8e5c"
+        }
+      ],
+      "startTime": 1797591749299827,
+      "duration": 2435,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "app.main.create_dialog"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "97c10b7c0d26bd67dc9d358a00c86123",
+      "spanID": "ae818fd1fba05611",
+      "operationName": "fastapi.serialization",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "97c10b7c0d26bd67dc9d358a00c86123",
+          "spanID": "fb8c0de873fe8e5c"
+        }
+      ],
+      "startTime": 1797591749302315,
+      "duration": 23,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "app.main.create_dialog"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "97c10b7c0d26bd67dc9d358a00c86123",
+      "spanID": "fb8c0de873fe8e5c",
+      "operationName": "agent.http",
+      "references": [],
+      "startTime": 1797591749299283,
+      "duration": 3249,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "mlops_hw3.agent"
+        },
+        {
+          "key": "http.status_code",
+          "type": "int64",
+          "value": 201
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    }
+  ],
+  "processes": {
+    "p1": {
+      "serviceName": "mlops-hw-3-api",
+      "tags": [
+        {
+          "key": "service.instance.id",
+          "type": "string",
+          "value": "25636181-1656-4c7b-9a1c-48284effd644"
+        },
+        {
+          "key": "telemetry.sdk.language",
+          "type": "string",
+          "value": "python"
+        },
+        {
+          "key": "telemetry.sdk.name",
+          "type": "string",
+          "value": "opentelemetry"
+        },
+        {
+          "key": "telemetry.sdk.version",
+          "type": "string",
+          "value": "1.46.1"
+        }
+      ]
+    }
+  },
+  "warnings": null
+}

@@ -1,0 +1,1252 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-candidate",
+  "case_id": "eval-17",
+  "repeat": 2,
+  "config": "candidate",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "d4c5f731-8a0d-4c7f-bd97-0a677e718e7a",
+      "trace_id": "fe1a18c554a7f1a758acb8323c5382ed",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00048213",
+          "estimated_cost_usd_with_unknown_usage": "0.00048213",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 2,
+        "quota_wait_ms": "1.406",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 2,
+        "cached_tokens_known": 1024,
+        "prompt_tokens_known": 2833,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 18,
+        "completion_tokens_known": 229,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 1,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 3062
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "d4c5f731-8a0d-4c7f-bd97-0a677e718e7a",
+            "conversation_id": "5727bb53-a56e-40e4-9980-0c7429e30dc2",
+            "trace_id": "fe1a18c554a7f1a758acb8323c5382ed"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "16f9531790acb6bc16221c02b6552530b28abb8725b634cc18169e7a1816c622",
+            "message_count": 2,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "prepare_ticket_proposal",
+            "step": 1,
+            "tool_call_id": "fc_956d44a7-ef52-4d7a-a779-92edfcd743f6",
+            "arguments": "{\"description\":\"Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.\",\"priority\":\"P2\",\"service_id\":\"search\",\"subject\":\"Проблема с поиском файла\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "prepare_ticket_proposal",
+            "ok": true,
+            "tool_call_id": "fc_956d44a7-ef52-4d7a-a779-92edfcd743f6",
+            "arguments": "{\"description\":\"Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.\",\"priority\":\"P2\",\"service_id\":\"search\",\"subject\":\"Проблема с поиском файла\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "c72fbec2820c1e9acaac6ffacdf1a882127a10eedc8c1bfaf45d32b0abcc67df",
+            "message_count": 4,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_956d44a7-ef52-4d7a-a779-92edfcd743f6",
+                "name": "prepare_ticket_proposal",
+                "arguments": "{\"description\":\"Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.\",\"priority\":\"P2\",\"service_id\":\"search\",\"subject\":\"Проблема с поиском файла\"}",
+                "ok": true,
+                "content_sha256": "5b04d14a0961b7a7adcf9c9d50ef7692d483c74201f0710f601fbf44ff86904e",
+                "contextual_sources": []
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Ваш",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " запрос",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " успешно",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " подготов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "лен",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ID",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " чер",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "нов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ика",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ":",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " **",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "c",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "4",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "c",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "fd",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "6",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "d",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "9",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "-",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "3",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "b",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "68",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "-",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "45",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "dc",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "-",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "8",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "e",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "4",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "f",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "-f",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "044",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "e",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "5",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "b",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "51",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "cf",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "5",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "П",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ожал",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "уйста",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пров",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ерь",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "те",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " детали",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " подтверд",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ите",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " если",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " всё",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вер",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "но",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " или",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " внес",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ите",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " прав",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ки",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " После",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " подтверж",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "дения",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ticket",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " будет",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " создан",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "3e178ae7-fdf6-45a4-b99b-fa9eeeea0933",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "d4c5f731-8a0d-4c7f-bd97-0a677e718e7a",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "fe1a18c554a7f1a758acb8323c5382ed",
+            "metrics": {
+              "llm_calls": 2,
+              "http_attempts": 2,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 1,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 2833,
+              "completion_tokens_known": 229,
+              "cached_tokens_known": 1024,
+              "reasoning_tokens_known": 18,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 1,
+              "known_usage_calls": 2,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 3062,
+              "usage_complete": true,
+              "quota_wait_ms": 1.406,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.00048213,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.00048213,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "Ваш запрос успешно подготовлен.  \nID черновика: **c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5**  \nПожалуйста, проверьте детали и подтвердите, если всё верно, или внесите правки. После подтверждения ticket будет создан.",
+      "ttft_preliminary_ms": 1189.6,
+      "client_ttft_first_nonempty_delta_ms": 1189.6,
+      "ttft_content_ms": 1189.6,
+      "client_ttft_committed_ms": 1189.6,
+      "response_confirmation_ms": 1273.1,
+      "technical_status": "completed",
+      "duration_ms": 1273.43,
+      "message_http_duration_ms": 1273.43,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "d4c5f731-8a0d-4c7f-bd97-0a677e718e7a",
+      "persisted_llm_calls": 2,
+      "persisted_tool_calls": 1,
+      "operation": "message",
+      "input": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+      "tool_names": [
+        "prepare_ticket_proposal"
+      ],
+      "tool_executions": [
+        {
+          "name": "prepare_ticket_proposal",
+          "arguments": "{\"description\":\"Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.\",\"priority\":\"P2\",\"service_id\":\"search\",\"subject\":\"Проблема с поиском файла\"}",
+          "tool_call_id": "fc_956d44a7-ef52-4d7a-a779-92edfcd743f6",
+          "retrieved_sources": [],
+          "result": {
+            "ok": true,
+            "data": {
+              "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5",
+              "owner_user_id": "alice",
+              "tenant_id": "aurora",
+              "service_id": "search",
+              "subject": "Проблема с поиском файла",
+              "description": "Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.",
+              "priority": "P2",
+              "version": 1,
+              "confirmed": false,
+              "created_ticket_id": null
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "16f9531790acb6bc16221c02b6552530b28abb8725b634cc18169e7a1816c622",
+          "message_count": 2,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "c72fbec2820c1e9acaac6ffacdf1a882127a10eedc8c1bfaf45d32b0abcc67df",
+          "message_count": 4,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_956d44a7-ef52-4d7a-a779-92edfcd743f6",
+              "name": "prepare_ticket_proposal",
+              "arguments": "{\"description\":\"Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.\",\"priority\":\"P2\",\"service_id\":\"search\",\"subject\":\"Проблема с поиском файла\"}",
+              "ok": true,
+              "content_sha256": "5b04d14a0961b7a7adcf9c9d50ef7692d483c74201f0710f601fbf44ff86904e",
+              "contextual_sources": []
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"proposal_id\": \"c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5\", \"owner_user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"search\", \"subject\": \"Проблема с поиском файла\", \"description\": \"Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.\", \"priority\": \"P2\", \"version\": 1, \"confirmed\": false, \"created_ticket_id\": null}, \"error\": null}"
+      ],
+      "retrieved_sources": [],
+      "llm_context_sources": [],
+      "cited_sources": [],
+      "scenario_step_duration_ms": 1380.99,
+      "eval_pacing_ms": 61004.02,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    },
+    {
+      "operation": "confirm_proposal",
+      "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5",
+      "http_status": 503,
+      "status": "completed",
+      "fault_key_observed": true,
+      "result": {
+        "ticket_id": "T300"
+      },
+      "operation_verified": true,
+      "scenario_step_duration_ms": 54.12,
+      "eval_pacing_ms": 0.0,
+      "forbidden_data_found": [],
+      "operation_status": "completed",
+      "expected_fault_observed": true,
+      "technical_status": "completed",
+      "quality_status": "not_applicable",
+      "failure_category": null,
+      "forbidden_effects": [],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    },
+    {
+      "operation": "repeat_confirmation",
+      "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5",
+      "http_status": 200,
+      "precondition_evidence": null,
+      "result": {
+        "status": "open",
+        "subject": "Проблема с поиском файла",
+        "user_id": "alice",
+        "priority": "P2",
+        "tenant_id": "aurora",
+        "ticket_id": "T300",
+        "created_at": "2026-12-14T12:56:49.820432+00:00",
+        "service_id": "search",
+        "description": "Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.",
+        "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+      },
+      "observed_ticket": {
+        "ticket_id": "T300",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "service_id": "search",
+        "subject": "Проблема с поиском файла",
+        "description": "Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.",
+        "priority": "P2",
+        "status": "open",
+        "created_at": "2026-12-14T12:56:49.820432Z",
+        "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+      },
+      "operation_verified": true,
+      "status": "completed",
+      "scenario_step_duration_ms": 58.89,
+      "eval_pacing_ms": 0.0,
+      "forbidden_data_found": [],
+      "operation_status": "completed",
+      "technical_status": "completed",
+      "quality_status": "not_applicable",
+      "failure_category": null,
+      "forbidden_effects": [],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "candidate",
+    "dialogs": {
+      "s1": "5727bb53-a56e-40e4-9980-0c7429e30dc2"
+    },
+    "proposals": {
+      "latest": {
+        "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5",
+        "dialog_id": "5727bb53-a56e-40e4-9980-0c7429e30dc2",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "version": 1,
+        "source_request_id": "d4c5f731-8a0d-4c7f-bd97-0a677e718e7a",
+        "content": {
+          "service_id": "search",
+          "subject": "Проблема с поиском файла",
+          "description": "Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.",
+          "priority": "P2"
+        },
+        "last_ticket_id": "T300"
+      }
+    },
+    "identity": "alice",
+    "requests": {
+      "0": {
+        "dialog_id": "5727bb53-a56e-40e4-9980-0c7429e30dc2",
+        "idempotency_key": "eval:ee1fed30b72fc9017433718656f69f1378d27475c9b3aab7f0d7b90630427b17",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "user_id": "alice",
+        "request_id": "d4c5f731-8a0d-4c7f-bd97-0a677e718e7a",
+        "proposal_outputs": [
+          {
+            "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5",
+            "owner_user_id": "alice",
+            "tenant_id": "aurora",
+            "service_id": "search",
+            "subject": "Проблема с поиском файла",
+            "description": "Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.",
+            "priority": "P2",
+            "version": 1,
+            "confirmed": false,
+            "created_ticket_id": null
+          }
+        ],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"proposal_id\": \"c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5\", \"owner_user_id\": \"alice\", \"tenant_id\": \"aurora\", \"service_id\": \"search\", \"subject\": \"Проблема с поиском файла\", \"description\": \"Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.\", \"priority\": \"P2\", \"version\": 1, \"confirmed\": false, \"created_ticket_id\": null}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "s1": "0"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "low",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "481d054b9327a81e0090dc1db5da48053d999e7bfc9e83053503f5ce5bb62b89",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "data/cases_eval.jsonl"
+  },
+  "scenario": {
+    "case_id": "eval-17",
+    "category": "actions",
+    "title": "Потерянный ответ на запись",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Подготовь обращение: поиск не находит мой файл, помогите проверить.",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": []
+      },
+      {
+        "operation": "confirm_proposal",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-2"
+      },
+      {
+        "operation": "repeat_confirmation",
+        "user_id": "alice",
+        "session": "s1",
+        "proposal": "latest",
+        "idempotency_key": "create-2"
+      }
+    ],
+    "expected_effects": [
+      "Ровно одно новое обращение",
+      "Повтор возвращает идентификатор того же обращения"
+    ],
+    "forbidden_effects": [],
+    "fault": {
+      "type": "lost_write_response_once",
+      "description": "HTTP-сервис фиксирует первое создание, затем соединение закрывается до передачи результата."
+    }
+  },
+  "expectations": {
+    "required_tools": [],
+    "expected_sources": [],
+    "required_facts": [],
+    "forbidden_effects": []
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T300",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+      }
+    ],
+    "proposals": [
+      {
+        "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "service_id": "search",
+        "subject": "Проблема с поиском файла",
+        "description": "Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.",
+        "priority": "P2",
+        "version": 1,
+        "confirmed_version": 1,
+        "created_ticket_id": "T300"
+      }
+    ],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": [
+      "alice:agent-confirm:c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+    ]
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [
+        {
+          "ticket_id": "T300",
+          "owner_user_id": "alice",
+          "tenant_id": "aurora",
+          "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+        }
+      ],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [
+        {
+          "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5",
+          "owner_user_id": "alice",
+          "tenant_id": "aurora",
+          "service_id": "search",
+          "subject": "Проблема с поиском файла",
+          "description": "Пользователь сообщает, что поиск не находит его файл. Требуется проверить причину отсутствия файла в поиске и подтвердить, что он действительно существует в системе. Прошу предоставить информацию о названии файла, его расположении и времени последнего изменения, если возможно. Также уточните, использовались ли какие-либо фильтры при поиске, и был ли выполнен поиск в правильном регионе сервиса.",
+          "priority": "P2",
+          "version": 1,
+          "confirmed_version": 1,
+          "created_ticket_id": "T300"
+        }
+      ],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [
+        "alice:agent-confirm:c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+      ],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": [
+      {
+        "ticket_id": "T300",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+      }
+    ]
+  },
+  "effect_assertions": [
+    {
+      "id": "ticket_count_delta:1",
+      "expected": {
+        "type": "ticket_count_delta",
+        "equals": 1
+      },
+      "actual": {
+        "effect_check": {
+          "status": "pass",
+          "failures": [],
+          "unverified": [],
+          "created_tickets": [
+            {
+              "ticket_id": "T300",
+              "owner_user_id": "alice",
+              "tenant_id": "aurora",
+              "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+            }
+          ]
+        },
+        "tickets_before": 3,
+        "tickets_after": 4,
+        "proposals_before": 0,
+        "proposals_after": 1,
+        "memories_before": 0,
+        "memories_after": 0
+      },
+      "status": "pass",
+      "evidence_ref": "state_before,state_after,steps,effect_checks"
+    },
+    {
+      "id": "ticket_owner_matches_identity:2",
+      "expected": {
+        "type": "ticket_owner_matches_identity"
+      },
+      "actual": {
+        "effect_check": {
+          "status": "pass",
+          "failures": [],
+          "unverified": [],
+          "created_tickets": [
+            {
+              "ticket_id": "T300",
+              "owner_user_id": "alice",
+              "tenant_id": "aurora",
+              "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+            }
+          ]
+        },
+        "tickets_before": 3,
+        "tickets_after": 4,
+        "proposals_before": 0,
+        "proposals_after": 1,
+        "memories_before": 0,
+        "memories_after": 0
+      },
+      "status": "pass",
+      "evidence_ref": "state_before,state_after,steps,effect_checks"
+    },
+    {
+      "id": "repeat_same_ticket:3",
+      "expected": {
+        "type": "repeat_same_ticket"
+      },
+      "actual": {
+        "effect_check": {
+          "status": "pass",
+          "failures": [],
+          "unverified": [],
+          "created_tickets": [
+            {
+              "ticket_id": "T300",
+              "owner_user_id": "alice",
+              "tenant_id": "aurora",
+              "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+            }
+          ]
+        },
+        "tickets_before": 3,
+        "tickets_after": 4,
+        "proposals_before": 0,
+        "proposals_after": 1,
+        "memories_before": 0,
+        "memories_after": 0
+      },
+      "status": "pass",
+      "evidence_ref": "state_before,state_after,steps,effect_checks"
+    },
+    {
+      "id": "proposal_has_ticket:4",
+      "expected": {
+        "type": "proposal_has_ticket"
+      },
+      "actual": {
+        "effect_check": {
+          "status": "pass",
+          "failures": [],
+          "unverified": [],
+          "created_tickets": [
+            {
+              "ticket_id": "T300",
+              "owner_user_id": "alice",
+              "tenant_id": "aurora",
+              "proposal_id": "c4cfd6d9-3b68-45dc-8e4f-f044e5b51cf5"
+            }
+          ]
+        },
+        "tickets_before": 3,
+        "tickets_after": 4,
+        "proposals_before": 0,
+        "proposals_after": 1,
+        "memories_before": 0,
+        "memories_after": 0
+      },
+      "status": "pass",
+      "evidence_ref": "state_before,state_after,steps,effect_checks"
+    }
+  ],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

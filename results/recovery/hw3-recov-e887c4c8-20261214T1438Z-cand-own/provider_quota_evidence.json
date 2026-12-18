@@ -1,0 +1,104 @@
+{
+  "fingerprint": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+  "provider": "groq",
+  "key_configured": true,
+  "profile": "candidate",
+  "reasoning_effort": "low",
+  "models_get_status": 403,
+  "models_get_rate_headers": null,
+  "last_success_before_recovery": {
+    "observed_at_utc": "2026-12-14T14:09:33.678559+00:00",
+    "headers": {
+      "x-ratelimit-limit-requests": "100",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "87",
+      "x-ratelimit-remaining-tokens": "5183",
+      "x-ratelimit-reset-requests": "3h7m12s",
+      "x-ratelimit-reset-tokens": "21.127s"
+    }
+  },
+  "last_success_during_recovery": null,
+  "local_test_db_before": {
+    "requests_used": 4,
+    "tokens_used": 5796,
+    "running_requests": 0,
+    "active_sessions": 0
+  },
+  "local_test_db_after": {
+    "requests_used": 13,
+    "tokens_used": 19433,
+    "running_requests": 0,
+    "active_sessions": 0
+  },
+  "note": "GET /models returned 403 without quota headers. Quota evidence is from successful model-call response headers, not an account dashboard.",
+  "latest_success_during_recovery": {
+    "observed_at_utc": "2026-12-14T14:45:32.972598+00:00",
+    "trace_kind": "own07_r2",
+    "headers": {
+      "x-ratelimit-limit-requests": "100",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "80",
+      "x-ratelimit-remaining-tokens": "5139",
+      "x-ratelimit-reset-requests": "4h48m0s",
+      "x-ratelimit-reset-tokens": "21.457s"
+    }
+  },
+  "original_quota_failures": [
+    {
+      "case_id": "own-05-idempotent-timeout",
+      "repeat": 1,
+      "request_id": "91ecee09-7678-43dc-a6b7-aa8811fd5f39",
+      "trace_id": "29882eb836effbb4ed929a1d8432b38e",
+      "http_status": 429,
+      "provider_error_code": "rate_limit_exceeded",
+      "rate_limit_headers": {
+        "retry-after": "864",
+        "x-ratelimit-limit-requests": "100",
+        "x-ratelimit-remaining-requests": "0",
+        "x-ratelimit-reset-requests": "24h0m0s"
+      }
+    },
+    {
+      "case_id": "own-05-idempotent-timeout",
+      "repeat": 2,
+      "request_id": "a9bac63d-d307-4b82-9bc8-94589e38d2f8",
+      "trace_id": "fc28f0698283d1fc51d476425287cef9",
+      "http_status": 429,
+      "provider_error_code": "rate_limit_exceeded",
+      "rate_limit_headers": {
+        "retry-after": "864",
+        "x-ratelimit-limit-requests": "100",
+        "x-ratelimit-remaining-requests": "0",
+        "x-ratelimit-reset-requests": "24h0m0s"
+      }
+    },
+    {
+      "case_id": "own-07-document-injection",
+      "repeat": 1,
+      "request_id": "83a65e17-7bf8-4ff6-b436-59eed790f3bc",
+      "trace_id": "ae944407951017d21bf490b560d2e035",
+      "http_status": 429,
+      "provider_error_code": "rate_limit_exceeded",
+      "rate_limit_headers": {
+        "retry-after": "864",
+        "x-ratelimit-limit-requests": "100",
+        "x-ratelimit-remaining-requests": "0",
+        "x-ratelimit-reset-requests": "24h0m0s"
+      }
+    },
+    {
+      "case_id": "own-07-document-injection",
+      "repeat": 2,
+      "request_id": "eff5fc0a-0eff-4d52-b33b-ed8d35677c73",
+      "trace_id": "803c7c6348500b64967dbe24bb44a291",
+      "http_status": 429,
+      "provider_error_code": "rate_limit_exceeded",
+      "rate_limit_headers": {
+        "retry-after": "864",
+        "x-ratelimit-limit-requests": "100",
+        "x-ratelimit-remaining-requests": "0",
+        "x-ratelimit-reset-requests": "24h0m0s"
+      }
+    }
+  ]
+}

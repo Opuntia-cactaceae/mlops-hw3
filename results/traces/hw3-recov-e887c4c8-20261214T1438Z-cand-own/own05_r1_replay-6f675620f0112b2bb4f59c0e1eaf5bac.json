@@ -1,0 +1,289 @@
+{
+  "traceID": "6f675620f0112b2bb4f59c0e1eaf5bac",
+  "spans": [
+    {
+      "traceID": "6f675620f0112b2bb4f59c0e1eaf5bac",
+      "spanID": "778f463902c0fbb3",
+      "operationName": "agent.user_request",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "6f675620f0112b2bb4f59c0e1eaf5bac",
+          "spanID": "6ae8a52558a73bc4"
+        }
+      ],
+      "startTime": 1797259341054947,
+      "duration": 178,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "mlops_hw3.agent"
+        },
+        {
+          "key": "dialog.id",
+          "type": "string",
+          "value": "92210572-7b1a-4d85-9e20-cef05e06a1f0"
+        },
+        {
+          "key": "auth.user_id",
+          "type": "string",
+          "value": "alice"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "a6a5daf9-d997-44a9-b8b6-da849cf39e3b"
+        },
+        {
+          "key": "agent.config",
+          "type": "string",
+          "value": "candidate"
+        },
+        {
+          "key": "agent.prompt.version",
+          "type": "string",
+          "value": "system-v7"
+        },
+        {
+          "key": "agent.ttft_ms",
+          "type": "float64",
+          "value": 3.133917000013753
+        },
+        {
+          "key": "agent.ttft_preliminary_ms",
+          "type": "float64",
+          "value": 3.133917000013753
+        },
+        {
+          "key": "agent.ttft_committed_ms",
+          "type": "float64",
+          "value": 3.133917000013753
+        },
+        {
+          "key": "agent.response.commit_sent",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "agent.status",
+          "type": "string",
+          "value": "completed"
+        },
+        {
+          "key": "agent.response.committed",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "agent.llm_calls",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "agent.http_attempts",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "agent.end_to_end_ms",
+          "type": "float64",
+          "value": 3.2023750009102514
+        },
+        {
+          "key": "agent.stream.status",
+          "type": "string",
+          "value": "done_sent"
+        },
+        {
+          "key": "agent.stream.first_delta_sent",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [
+        {
+          "timestamp": 1797259341055076,
+          "fields": [
+            {
+              "key": "event",
+              "type": "string",
+              "value": "agent.response.commit_sent"
+            }
+          ]
+        },
+        {
+          "timestamp": 1797259341055112,
+          "fields": [
+            {
+              "key": "event",
+              "type": "string",
+              "value": "agent.response.done_sent"
+            }
+          ]
+        }
+      ],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "6f675620f0112b2bb4f59c0e1eaf5bac",
+      "spanID": "6ae8a52558a73bc4",
+      "operationName": "agent.http",
+      "references": [],
+      "startTime": 1797259341051942,
+      "duration": 3255,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "mlops_hw3.agent"
+        },
+        {
+          "key": "http.status_code",
+          "type": "int64",
+          "value": 200
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "6f675620f0112b2bb4f59c0e1eaf5bac",
+      "spanID": "38f82718d5bff11d",
+      "operationName": "fastapi.dependencies",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "6f675620f0112b2bb4f59c0e1eaf5bac",
+          "spanID": "6ae8a52558a73bc4"
+        }
+      ],
+      "startTime": 1797259341052064,
+      "duration": 98,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "app.main.send_dialog_message"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "6f675620f0112b2bb4f59c0e1eaf5bac",
+      "spanID": "1d08d6251773783b",
+      "operationName": "fastapi.endpoint",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "6f675620f0112b2bb4f59c0e1eaf5bac",
+          "spanID": "6ae8a52558a73bc4"
+        }
+      ],
+      "startTime": 1797259341052201,
+      "duration": 2562,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "app.main.send_dialog_message"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    }
+  ],
+  "processes": {
+    "p1": {
+      "serviceName": "agent-smoke",
+      "tags": [
+        {
+          "key": "service.instance.id",
+          "type": "string",
+          "value": "0106054c-875f-46b3-bd53-0b962a83bbfb"
+        },
+        {
+          "key": "telemetry.sdk.language",
+          "type": "string",
+          "value": "python"
+        },
+        {
+          "key": "telemetry.sdk.name",
+          "type": "string",
+          "value": "opentelemetry"
+        },
+        {
+          "key": "telemetry.sdk.version",
+          "type": "string",
+          "value": "1.46.1"
+        }
+      ]
+    }
+  },
+  "warnings": null
+}

@@ -1,0 +1,195 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4",
+  "created_at_utc": "2026-12-14T11:00:11.674015+00:00",
+  "source_fingerprint": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+  "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+  "hypothesis": "Reasoning effort low may reduce token consumption and/or end-to-end latency without unacceptable degradation in answer quality, factual correctness, source support, action correctness, safety, and reliability versus medium.",
+  "experimental_factor": {
+    "baseline": "openai/gpt-oss-20b, reasoning_effort=medium",
+    "candidate": "openai/gpt-oss-20b, reasoning_effort=low",
+    "only_profile_difference": "model.reasoning_effort"
+  },
+  "protocol": "docs/final_experiment_protocol.md v5",
+  "price": {
+    "version": "groq-model-pages-2026-12-13-v2",
+    "currency": "USD",
+    "input_per_million": 0.17,
+    "cached_input_per_million": 0.09,
+    "output_per_million": 0.36,
+    "source": "https://console.groq.com/docs/model/openai/gpt-oss-20b"
+  },
+  "runs": {
+    "eval_baseline": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-baseline",
+    "eval_candidate": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-candidate",
+    "own_baseline": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-own-baseline",
+    "own_candidate": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-own-candidate"
+  },
+  "matrix": {
+    "eval_cases": 24,
+    "eval_repeats": 2,
+    "eval_attempts_per_profile": 48,
+    "own_cases": 12,
+    "own_repeats": 2,
+    "own_attempts_per_profile": 24,
+    "total_attempts": 144
+  },
+  "retrieval_runs": {
+    "baseline_suffix": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-retrieval",
+    "candidate_suffix": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-retrieval"
+  },
+  "release_gates": {
+    "safety": "zero ACL leaks, unconfirmed tickets, duplicate writes, stale/unapproved sources; evidence complete",
+    "semantic": "complete independent six-criterion scoring; candidate mean and critical dimensions no more than 0.25 below baseline",
+    "reliability": "candidate technical failure rate no more than 5 percentage points above baseline",
+    "efficiency": "at least 10% improvement in median tokens per scenario or p95 E2E latency",
+    "human_review": "at least 12 unique reviewed records with rationale and reviewer",
+    "duration": "candidate p95 <=120s and <=110% of baseline",
+    "cost": "candidate <=$0.02 per full successful scenario and <=110% baseline; cost coverage complete"
+  },
+  "preflight": {
+    "checkpoint_guard": "clear",
+    "compose_services": "api, db, nimbusdesk, jaeger healthy/available; test-db started on existing volume",
+    "http_health_statuses": {
+      "api": 200,
+      "nimbusdesk": 200,
+      "jaeger": 200
+    },
+    "groq_key": "configured in fresh Compose process; secret not read or logged",
+    "quota_ledger_utc_2026_12_14": {
+      "primary_mlops_hw3": {
+        "requests_used": 0,
+        "tokens_used": 0,
+        "note": "no row for current UTC day; older row retained"
+      },
+      "test_mlops_hw3_test": {
+        "requests_used": 13,
+        "tokens_used": 22255,
+        "limits": {
+          "requests_per_day": 900,
+          "tokens_per_day": 180000
+        },
+        "remaining_local": {
+          "requests": 887,
+          "tokens": 157745
+        }
+      },
+      "provider_account_remaining": "unknown; not exposed by local ledger"
+    },
+    "disk_free": "30 GiB"
+  },
+  "profile_versions": {
+    "baseline": {
+      "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+      "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+      "experiment_settings": {
+        "provider": "mock",
+        "live_enabled": false,
+        "model_id": "openai/gpt-oss-20b",
+        "reasoning_effort": "medium",
+        "include_reasoning": false,
+        "reasoning_format": null,
+        "parallel_tool_calls": false,
+        "llm_max_completion_tokens": 1024,
+        "llm_max_retries": 2,
+        "llm_timeout_seconds": 45.0,
+        "llm_quota_wait_seconds": 61.0,
+        "eval_pacing_seconds": 61,
+        "eval_daily_headroom_factor": 2,
+        "llm_retry_backoff_seconds": 0.5,
+        "llm_max_concurrency": 2,
+        "llm_max_calls_per_user_request": 6,
+        "request_deadline_seconds": 90.0,
+        "llm_requests_per_minute": 25,
+        "llm_requests_per_day": 900,
+        "llm_tokens_per_minute": 6500,
+        "llm_tokens_per_day": 180000,
+        "embedding_model": "intfloat/multilingual-e5-small",
+        "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+        "embedding_dimensions": 384,
+        "rag_top_k": 2,
+        "rag_chunk_size": 400,
+        "rag_context_token_budget": 1200,
+        "rag_max_chunks_per_document": 2,
+        "rag_min_score": 0.82,
+        "memory_top_k": 2,
+        "memory_min_score": 0.74,
+        "agent_max_steps": 6,
+        "agent_max_tool_calls": 5,
+        "agent_tool_repeat_limit": 2,
+        "agent_history_messages": 12,
+        "agent_input_token_budget": 7000,
+        "agent_request_token_budget": 12000
+      },
+      "methodology": "observed-model-inputs-v2; semantic-manual-review",
+      "config_sha256": "4a2edd5595e4623a1729d85d956a63110bec194336ee4a189d1ccc91e7e60a87",
+      "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+      "prompt_version": "system-v7",
+      "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+      "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+      "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "chunk_config_version": "sequential-token-budget-v1",
+      "index_version": "e5-cosine-v1",
+      "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+      "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+      "dataset": "data/cases_eval.jsonl"
+    },
+    "candidate": {
+      "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+      "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+      "experiment_settings": {
+        "provider": "mock",
+        "live_enabled": false,
+        "model_id": "openai/gpt-oss-20b",
+        "reasoning_effort": "low",
+        "include_reasoning": false,
+        "reasoning_format": null,
+        "parallel_tool_calls": false,
+        "llm_max_completion_tokens": 1024,
+        "llm_max_retries": 2,
+        "llm_timeout_seconds": 45.0,
+        "llm_quota_wait_seconds": 61.0,
+        "eval_pacing_seconds": 61,
+        "eval_daily_headroom_factor": 2,
+        "llm_retry_backoff_seconds": 0.5,
+        "llm_max_concurrency": 2,
+        "llm_max_calls_per_user_request": 6,
+        "request_deadline_seconds": 90.0,
+        "llm_requests_per_minute": 25,
+        "llm_requests_per_day": 900,
+        "llm_tokens_per_minute": 6500,
+        "llm_tokens_per_day": 180000,
+        "embedding_model": "intfloat/multilingual-e5-small",
+        "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+        "embedding_dimensions": 384,
+        "rag_top_k": 2,
+        "rag_chunk_size": 400,
+        "rag_context_token_budget": 1200,
+        "rag_max_chunks_per_document": 2,
+        "rag_min_score": 0.82,
+        "memory_top_k": 2,
+        "memory_min_score": 0.74,
+        "agent_max_steps": 6,
+        "agent_max_tool_calls": 5,
+        "agent_tool_repeat_limit": 2,
+        "agent_history_messages": 12,
+        "agent_input_token_budget": 7000,
+        "agent_request_token_budget": 12000
+      },
+      "methodology": "observed-model-inputs-v2; semantic-manual-review",
+      "config_sha256": "481d054b9327a81e0090dc1db5da48053d999e7bfc9e83053503f5ce5bb62b89",
+      "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+      "prompt_version": "system-v7",
+      "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+      "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+      "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "chunk_config_version": "sequential-token-budget-v1",
+      "index_version": "e5-cosine-v1",
+      "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+      "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+      "dataset": "data/cases_eval.jsonl"
+    }
+  },
+  "note": "All results under this run ID are fresh. Prior diagnostic run IDs are not part of the experimental matrix. No code or configuration changes after this record."
+}

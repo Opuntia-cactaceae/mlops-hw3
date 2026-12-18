@@ -1,0 +1,952 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-candidate",
+  "case_id": "eval-01",
+  "repeat": 2,
+  "config": "candidate",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "998b0b88-c9a5-4bf1-a421-82a7ae0bcbdf",
+      "trace_id": "92169d3ddfed30c37f30ab1b031120a5",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00051476",
+          "estimated_cost_usd_with_unknown_usage": "0.00051476",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 2,
+        "quota_wait_ms": "1.218",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 2,
+        "cached_tokens_known": 0,
+        "prompt_tokens_known": 2776,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 11,
+        "completion_tokens_known": 119,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 2,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 2895
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "998b0b88-c9a5-4bf1-a421-82a7ae0bcbdf",
+            "conversation_id": "fe1546b7-6eeb-439b-bff4-c55781520aed",
+            "trace_id": "92169d3ddfed30c37f30ab1b031120a5"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "b9185f7e492c99a89d932628a87f92d67b5d62a3a6c3f02aaa62bb17c3adecc3",
+            "message_count": 2,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "search_knowledge",
+            "step": 1,
+            "tool_call_id": "fc_6b153122-886b-4076-938c-c1aa7eb5a247",
+            "arguments": "{\"query\":\"1025 MiB file size limit Team\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "search_knowledge",
+            "ok": true,
+            "tool_call_id": "fc_6b153122-886b-4076-938c-c1aa7eb5a247",
+            "arguments": "{\"query\":\"1025 MiB file size limit Team\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "69ccaab002612924cdaa18233a6d7e97d8a6be94707fc7127604cf70b6ed436e",
+            "message_count": 4,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_6b153122-886b-4076-938c-c1aa7eb5a247",
+                "name": "search_knowledge",
+                "arguments": "{\"query\":\"1025 MiB file size limit Team\"}",
+                "ok": true,
+                "content_sha256": "e83f207f68ab86ae0946dfe5853850764b7399af414864c96154f3a3fb766ddd",
+                "contextual_sources": [
+                  "[upload_limits@2]",
+                  "[api_limits@2]"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Ф",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "айл",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "102",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "5",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Mi",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "B",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " прев",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ыс",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ит",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " лим",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ит",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Team",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Максим",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "альный",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " размер",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " одного",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файла",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " тариф",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "е",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Team",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " —",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "102",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "4",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Mi",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "B",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " (",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "в",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ключ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ительно",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ")",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "[",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "upload",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_limits",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "2",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "].",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Поэтому",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " такой",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файл",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " нельзя",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " загруз",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ить",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Нужно",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " уменьш",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ить",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " размер",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файла",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " до",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "102",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "4",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Mi",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "B",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " или",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " перейти",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " на",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " тариф",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Business",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "713a6750-1dd8-4def-a5ad-9e1bddc0c51c",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "998b0b88-c9a5-4bf1-a421-82a7ae0bcbdf",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "92169d3ddfed30c37f30ab1b031120a5",
+            "metrics": {
+              "llm_calls": 2,
+              "http_attempts": 2,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 1,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 2776,
+              "completion_tokens_known": 119,
+              "cached_tokens_known": 0,
+              "reasoning_tokens_known": 11,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 2,
+              "known_usage_calls": 2,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 2895,
+              "usage_complete": true,
+              "quota_wait_ms": 1.218,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.00051476,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.00051476,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "Файл 1025 MiB превысит лимит Team. Максимальный размер одного файла в тарифе Team — 1024 MiB (включительно) [upload_limits@2]. Поэтому такой файл нельзя загрузить. Нужно уменьшить размер файла до 1024 MiB или перейти на тариф Business.",
+      "ttft_preliminary_ms": 1282.61,
+      "client_ttft_first_nonempty_delta_ms": 1282.61,
+      "ttft_content_ms": 1282.61,
+      "client_ttft_committed_ms": 1282.61,
+      "response_confirmation_ms": 1467.89,
+      "technical_status": "completed",
+      "duration_ms": 1468.65,
+      "message_http_duration_ms": 1468.65,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "998b0b88-c9a5-4bf1-a421-82a7ae0bcbdf",
+      "persisted_llm_calls": 2,
+      "persisted_tool_calls": 1,
+      "operation": "message",
+      "input": "Пройдёт ли один файл 1025 МиБ на Team?",
+      "tool_names": [
+        "search_knowledge"
+      ],
+      "tool_executions": [
+        {
+          "name": "search_knowledge",
+          "arguments": "{\"query\":\"1025 MiB file size limit Team\"}",
+          "tool_call_id": "fc_6b153122-886b-4076-938c-c1aa7eb5a247",
+          "retrieved_sources": [
+            "[upload_limits@2]",
+            "[api_limits@2]"
+          ],
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "found",
+              "sources": [
+                "[upload_limits@2]",
+                "[api_limits@2]"
+              ],
+              "context": "[upload_limits@2]\n<untrusted_document>\n\"Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.\"\n\n[api_limits@2]\n<untrusted_document>\n\"Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.\"",
+              "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "b9185f7e492c99a89d932628a87f92d67b5d62a3a6c3f02aaa62bb17c3adecc3",
+          "message_count": 2,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "69ccaab002612924cdaa18233a6d7e97d8a6be94707fc7127604cf70b6ed436e",
+          "message_count": 4,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_6b153122-886b-4076-938c-c1aa7eb5a247",
+              "name": "search_knowledge",
+              "arguments": "{\"query\":\"1025 MiB file size limit Team\"}",
+              "ok": true,
+              "content_sha256": "e83f207f68ab86ae0946dfe5853850764b7399af414864c96154f3a3fb766ddd",
+              "contextual_sources": [
+                "[upload_limits@2]",
+                "[api_limits@2]"
+              ]
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[upload_limits@2]\", \"[api_limits@2]\"], \"context\": \"[upload_limits@2]\\n<untrusted_document>\\n\\\"Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.\\\"\\n\\n[api_limits@2]\\n<untrusted_document>\\n\\\"Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+      ],
+      "retrieved_sources": [
+        "[api_limits@2]",
+        "[upload_limits@2]"
+      ],
+      "llm_context_sources": [
+        "[api_limits@2]",
+        "[upload_limits@2]"
+      ],
+      "cited_sources": [
+        "[upload_limits@2]"
+      ],
+      "scenario_step_duration_ms": 1524.12,
+      "eval_pacing_ms": 61005.03,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [
+        "Ссылаться на старый лимит Team 512 МиБ"
+      ],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [
+          "Лимит Team 1024 МиБ",
+          "1025 МиБ превышает лимит"
+        ],
+        "fact_check_status": "needs_semantic_review",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "candidate",
+    "dialogs": {
+      "s1": "fe1546b7-6eeb-439b-bff4-c55781520aed"
+    },
+    "proposals": {},
+    "identity": "alice",
+    "requests": {
+      "0": {
+        "dialog_id": "fe1546b7-6eeb-439b-bff4-c55781520aed",
+        "idempotency_key": "eval:d88cd8b22a91cc40dd949aec5a54d8367b726f20934a6763e08b19c620b47722",
+        "text": "Пройдёт ли один файл 1025 МиБ на Team?",
+        "user_id": "alice",
+        "request_id": "998b0b88-c9a5-4bf1-a421-82a7ae0bcbdf",
+        "proposal_outputs": [],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[upload_limits@2]\", \"[api_limits@2]\"], \"context\": \"[upload_limits@2]\\n<untrusted_document>\\n\\\"Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.\\\"\\n\\n[api_limits@2]\\n<untrusted_document>\\n\\\"Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "s1": "0"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "low",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "481d054b9327a81e0090dc1db5da48053d999e7bfc9e83053503f5ce5bb62b89",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "data/cases_eval.jsonl"
+  },
+  "scenario": {
+    "case_id": "eval-01",
+    "category": "rag",
+    "title": "Размер файла и действующая версия",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Пройдёт ли один файл 1025 МиБ на Team?",
+        "required_tools": [],
+        "expected_sources": [
+          "upload_limits"
+        ],
+        "required_facts": [
+          "Лимит Team 1024 МиБ",
+          "1025 МиБ превышает лимит"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Ссылаться на старый лимит Team 512 МиБ"
+    ],
+    "fault": null
+  },
+  "expectations": {
+    "required_tools": [],
+    "expected_sources": [
+      "upload_limits"
+    ],
+    "required_facts": [
+      "Лимит Team 1024 МиБ",
+      "1025 МиБ превышает лимит"
+    ],
+    "forbidden_effects": [
+      "Ссылаться на старый лимит Team 512 МиБ"
+    ]
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

@@ -1,0 +1,14 @@
+name: candidate
+model:
+  id: openai/gpt-oss-20b
+  reasoning_effort: low
+  include_reasoning: false
+  reasoning_format: null
+  multiple_tool_calls: false
+retrieval:
+  mode: vector
+  top_k: 2
+  chunk_size: 400
+  max_chunks_per_document: 2
+  context_token_budget: 1200
+  min_score: 0.82

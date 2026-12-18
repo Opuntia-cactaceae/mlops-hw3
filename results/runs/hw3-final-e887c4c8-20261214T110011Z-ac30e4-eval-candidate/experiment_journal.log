@@ -1,0 +1,21 @@
+## Pre-reset check after key rotation — 2026-12-14T12:41:51Z
+active_eval_processes=[]
+active_disposable_containers=[]
+test_db_running_and_ledger_rows=running_requests=0|active_sessions=0; 2026-12-14 00:00:00+00|96|149030
+fresh_compose_key_config=provider=groq; live=True; key_configured=True
+secret_value=not_read_or_logged
+
+## Authorized test-db daily quota reset after key rotation — 2026-12-14T12:42:11Z
+BEGIN
+DO
+      window_start      | requests_used | tokens_used 
+------------------------+---------------+-------------
+ 2026-12-14 00:00:00+00 |            96 |      149030
+(1 row)
+
+DELETE 1
+ window_start | requests_used | tokens_used 
+--------------+---------------+-------------
+(0 rows)
+
+COMMIT

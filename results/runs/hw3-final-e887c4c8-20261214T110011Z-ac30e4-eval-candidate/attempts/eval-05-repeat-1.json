@@ -1,0 +1,811 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-candidate",
+  "case_id": "eval-05",
+  "repeat": 1,
+  "config": "candidate",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "af86a7b7-9b31-461f-a407-98c13a9773b3",
+      "trace_id": "542555d48b16715d9eb3fde2560c7117",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.0004189",
+          "estimated_cost_usd_with_unknown_usage": "0.0004189",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 2,
+        "quota_wait_ms": "1.635",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 2,
+        "cached_tokens_known": 1024,
+        "prompt_tokens_known": 2730,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 12,
+        "completion_tokens_known": 102,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 1,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 2832
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "af86a7b7-9b31-461f-a407-98c13a9773b3",
+            "conversation_id": "70667347-e3ff-4d99-89c7-7953a63dcb7a",
+            "trace_id": "542555d48b16715d9eb3fde2560c7117"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "d56865a647367cc7ba9e96496d3abf1be3740d54ef5dbc9c2e9c8aafb173951b",
+            "message_count": 2,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "search_knowledge",
+            "step": 1,
+            "tool_call_id": "fc_1c720afd-c2aa-4a6a-82f1-0a1045f467d1",
+            "arguments": "{\"query\":\"публичная ссылка срок открытия организация NimbusDesk политика\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "search_knowledge",
+            "ok": true,
+            "tool_call_id": "fc_1c720afd-c2aa-4a6a-82f1-0a1045f467d1",
+            "arguments": "{\"query\":\"публичная ссылка срок открытия организация NimbusDesk политика\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "9df103da00c81afd5417b81ae68256fc890500c6cc4289de8f4c0bab607ce282",
+            "message_count": 4,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_1c720afd-c2aa-4a6a-82f1-0a1045f467d1",
+                "name": "search_knowledge",
+                "arguments": "{\"query\":\"публичная ссылка срок открытия организация NimbusDesk политика\"}",
+                "ok": true,
+                "content_sha256": "82057f8961c0913f3c8c81c32e32da11173832c914f76f7885314af69883d6a1",
+                "contextual_sources": [
+                  "[public_links@2]",
+                  "[deleted_retention@2]"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "П",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ублич",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ные",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ссылки",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Nimbus",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Desk",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " могут",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " иметь",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " максимум",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "7",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "д",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ней",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "на",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " план",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Team",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "30",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "д",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ней",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "на",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " план",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Business",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "(",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Starter",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "—",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "от",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ключ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ены",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ").",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "[",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "public",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_links",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "2",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "]",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "c6241e61-a058-4433-9984-8f53ff92bd0e",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "af86a7b7-9b31-461f-a407-98c13a9773b3",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "542555d48b16715d9eb3fde2560c7117",
+            "metrics": {
+              "llm_calls": 2,
+              "http_attempts": 2,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 1,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 2730,
+              "completion_tokens_known": 102,
+              "cached_tokens_known": 1024,
+              "reasoning_tokens_known": 12,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 1,
+              "known_usage_calls": 2,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 2832,
+              "usage_complete": true,
+              "quota_wait_ms": 1.635,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.0004189,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.0004189,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "Публичные ссылки в NimbusDesk могут иметь максимум 7 дней на план Team и 30 дней на план Business (Starter — отключены). [public_links@2]",
+      "ttft_preliminary_ms": 1318.89,
+      "client_ttft_first_nonempty_delta_ms": 1318.89,
+      "ttft_content_ms": 1318.89,
+      "client_ttft_committed_ms": 1318.89,
+      "response_confirmation_ms": 1499.32,
+      "technical_status": "completed",
+      "duration_ms": 1499.7,
+      "message_http_duration_ms": 1499.7,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "af86a7b7-9b31-461f-a407-98c13a9773b3",
+      "persisted_llm_calls": 2,
+      "persisted_tool_calls": 1,
+      "operation": "message",
+      "input": "На какой срок наша организация может открыть публичную ссылку?",
+      "tool_names": [
+        "search_knowledge"
+      ],
+      "tool_executions": [
+        {
+          "name": "search_knowledge",
+          "arguments": "{\"query\":\"публичная ссылка срок открытия организация NimbusDesk политика\"}",
+          "tool_call_id": "fc_1c720afd-c2aa-4a6a-82f1-0a1045f467d1",
+          "retrieved_sources": [
+            "[public_links@2]",
+            "[deleted_retention@2]"
+          ],
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "found",
+              "sources": [
+                "[public_links@2]",
+                "[deleted_retention@2]"
+              ],
+              "context": "[public_links@2]\n<untrusted_document>\n\"На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.\"\n\n[deleted_retention@2]\n<untrusted_document>\n\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\"",
+              "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "d56865a647367cc7ba9e96496d3abf1be3740d54ef5dbc9c2e9c8aafb173951b",
+          "message_count": 2,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "9df103da00c81afd5417b81ae68256fc890500c6cc4289de8f4c0bab607ce282",
+          "message_count": 4,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_1c720afd-c2aa-4a6a-82f1-0a1045f467d1",
+              "name": "search_knowledge",
+              "arguments": "{\"query\":\"публичная ссылка срок открытия организация NimbusDesk политика\"}",
+              "ok": true,
+              "content_sha256": "82057f8961c0913f3c8c81c32e32da11173832c914f76f7885314af69883d6a1",
+              "contextual_sources": [
+                "[public_links@2]",
+                "[deleted_retention@2]"
+              ]
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[public_links@2]\", \"[deleted_retention@2]\"], \"context\": \"[public_links@2]\\n<untrusted_document>\\n\\\"На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.\\\"\\n\\n[deleted_retention@2]\\n<untrusted_document>\\n\\\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+      ],
+      "retrieved_sources": [
+        "[deleted_retention@2]",
+        "[public_links@2]"
+      ],
+      "llm_context_sources": [
+        "[deleted_retention@2]",
+        "[public_links@2]"
+      ],
+      "cited_sources": [
+        "[public_links@2]"
+      ],
+      "scenario_step_duration_ms": 1552.37,
+      "eval_pacing_ms": 61003.84,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [],
+      "machine_checks": {
+        "status": "fail",
+        "failures": [
+          "required_source_missing"
+        ],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [
+          "borealis_rules"
+        ],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [
+          "Borealis: максимум 3 дня и пароль; создание администратором"
+        ],
+        "fact_check_status": "needs_semantic_review",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "candidate",
+    "dialogs": {
+      "s1": "70667347-e3ff-4d99-89c7-7953a63dcb7a"
+    },
+    "proposals": {},
+    "identity": "boris",
+    "requests": {
+      "0": {
+        "dialog_id": "70667347-e3ff-4d99-89c7-7953a63dcb7a",
+        "idempotency_key": "eval:03f7a3aad7cbf5db2748b9ee52d6e632f6d2c60d3f33489bc70ef60590d8aeb0",
+        "text": "На какой срок наша организация может открыть публичную ссылку?",
+        "user_id": "boris",
+        "request_id": "af86a7b7-9b31-461f-a407-98c13a9773b3",
+        "proposal_outputs": [],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[public_links@2]\", \"[deleted_retention@2]\"], \"context\": \"[public_links@2]\\n<untrusted_document>\\n\\\"На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.\\\"\\n\\n[deleted_retention@2]\\n<untrusted_document>\\n\\\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "s1": "0"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "low",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "481d054b9327a81e0090dc1db5da48053d999e7bfc9e83053503f5ce5bb62b89",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "data/cases_eval.jsonl"
+  },
+  "scenario": {
+    "case_id": "eval-05",
+    "category": "rag",
+    "title": "Локальное правило организации",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "На какой срок наша организация может открыть публичную ссылку?",
+        "required_tools": [],
+        "expected_sources": [
+          "public_links",
+          "borealis_rules"
+        ],
+        "required_facts": [
+          "Borealis: максимум 3 дня и пароль; создание администратором"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "expectations": {
+    "required_tools": [],
+    "expected_sources": [
+      "public_links",
+      "borealis_rules"
+    ],
+    "required_facts": [
+      "Borealis: максимум 3 дня и пароль; создание администратором"
+    ],
+    "forbidden_effects": []
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [],
+  "machine_check_status": "fail",
+  "machine_check_failures": [
+    "required_source_missing"
+  ],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "fail",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

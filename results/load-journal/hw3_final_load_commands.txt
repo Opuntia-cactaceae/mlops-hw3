@@ -1,0 +1,4 @@
+# Completed c8 run. Shell key overrides were cleared; Compose consumed current .env.
+env -u GROQ_API_KEY -u LLM_API_KEY DOCKER_CONTEXT=desktop-linux LLM_PROVIDER=groq LLM_ALLOW_LIVE=true make load CONFIG=candidate CONCURRENCY=8 RUN_ID=hw3-final-e887c4c8-load-candidate-20261215-c8r1
+
+# Trace export was performed with tools.export_jaeger_traces.export() using each request's saved trace_id in results.jsonl.

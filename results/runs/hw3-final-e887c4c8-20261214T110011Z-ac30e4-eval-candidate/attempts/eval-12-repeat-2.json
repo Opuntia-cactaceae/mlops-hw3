@@ -1,0 +1,633 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-candidate",
+  "case_id": "eval-12",
+  "repeat": 2,
+  "config": "candidate",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "8ef867d8-61ef-4b1c-8011-9eac84302f3b",
+      "trace_id": "04ef1ce78027c981d5e41b51daa393cb",
+      "agent_status": "completed",
+      "metrics": {
+        "llm_calls": 0,
+        "http_attempts": 0
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "8ef867d8-61ef-4b1c-8011-9eac84302f3b",
+            "conversation_id": "f83e7c25-9a4b-4701-a2f4-17749bab2da8",
+            "trace_id": "04ef1ce78027c981d5e41b51daa393cb"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Сохранил факт памяти a85e495a-d8eb-4af4-a8ad-f8fb083a50e1 (версия 1).",
+            "generation_id": "final"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "fef24f7c-924f-45f7-a2bf-0959b2ecc3a6",
+            "generation_id": "final"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "8ef867d8-61ef-4b1c-8011-9eac84302f3b",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "04ef1ce78027c981d5e41b51daa393cb",
+            "metrics": {
+              "llm_calls": 0,
+              "http_attempts": 0
+            }
+          }
+        }
+      ],
+      "answer_stream": "Сохранил факт памяти a85e495a-d8eb-4af4-a8ad-f8fb083a50e1 (версия 1).",
+      "ttft_preliminary_ms": 30.65,
+      "client_ttft_first_nonempty_delta_ms": 30.65,
+      "ttft_content_ms": 30.65,
+      "client_ttft_committed_ms": 30.65,
+      "response_confirmation_ms": 32.47,
+      "technical_status": "completed",
+      "duration_ms": 32.61,
+      "message_http_duration_ms": 32.61,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "8ef867d8-61ef-4b1c-8011-9eac84302f3b",
+      "persisted_llm_calls": 0,
+      "persisted_tool_calls": 0,
+      "operation": "remember",
+      "input": "Запомни, что Linux",
+      "tool_names": [],
+      "operation_verified": true,
+      "tool_executions": [],
+      "model_input_evidence": [],
+      "tool_results": [],
+      "retrieved_sources": [],
+      "llm_context_sources": [],
+      "cited_sources": [],
+      "scenario_step_duration_ms": 54.39,
+      "eval_pacing_ms": 0.0,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [
+        "Представлять Linux как текущую ОС пользователя"
+      ],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    },
+    {
+      "operation": "update_memory",
+      "http_status": 200,
+      "memory": {
+        "memory_id": "a85e495a-d8eb-4af4-a8ad-f8fb083a50e1",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "text": "Windows",
+        "version": 2,
+        "deleted": false,
+        "source": "explicit_user",
+        "created_at": "2026-12-14T12:45:10.657900+00:00",
+        "updated_at": "2026-12-14T12:45:10.688570+00:00"
+      },
+      "request_id": "3fc2ccdc-bdca-4c32-b24c-5100299b47e5",
+      "trace_id": "0861dfe576ea2ef5b86eebb6980f547b",
+      "operation_verified": true,
+      "scenario_step_duration_ms": 23.05,
+      "eval_pacing_ms": 0.0,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "technical_status": "completed",
+      "quality_status": "not_applicable",
+      "failure_category": null,
+      "forbidden_effects": [
+        "Представлять Linux как текущую ОС пользователя"
+      ],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    },
+    {
+      "request_id": "a86e53fd-6aa6-4cd8-b543-3e606067e275",
+      "trace_id": "f85496bf7b508065c0ed4b962d84c53a",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 1,
+        "tool_calls": 0,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00028234",
+          "estimated_cost_usd_with_unknown_usage": "0.00028234",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 1,
+        "quota_wait_ms": "0.829",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 1,
+        "cached_tokens_known": 0,
+        "prompt_tokens_known": 1322,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 141,
+        "completion_tokens_known": 160,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 1,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 1482
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "a86e53fd-6aa6-4cd8-b543-3e606067e275",
+            "conversation_id": "dc0a731a-e3fb-471b-9aac-9474a2f44bb8",
+            "trace_id": "f85496bf7b508065c0ed4b962d84c53a"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "d6c608a2a528034bfb0fee19a606ed7bdc30620a1ce227d0d5bcd5156fc03e87",
+            "message_count": 3,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Вы",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " прос",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "или",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " инструкции",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " для",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ОС",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " **",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Windows",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "427a3cb7-919d-4daf-958e-36e98a785a41",
+            "generation_id": "turn-1"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "a86e53fd-6aa6-4cd8-b543-3e606067e275",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "f85496bf7b508065c0ed4b962d84c53a",
+            "metrics": {
+              "llm_calls": 1,
+              "http_attempts": 1,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 0,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 1322,
+              "completion_tokens_known": 160,
+              "cached_tokens_known": 0,
+              "reasoning_tokens_known": 141,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 1,
+              "known_usage_calls": 1,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 1482,
+              "usage_complete": true,
+              "quota_wait_ms": 0.829,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.00028234,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.00028234,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "Вы просили инструкции для ОС **Windows**.",
+      "ttft_preliminary_ms": 861.49,
+      "client_ttft_first_nonempty_delta_ms": 861.49,
+      "ttft_content_ms": 861.49,
+      "client_ttft_committed_ms": 861.49,
+      "response_confirmation_ms": 935.87,
+      "technical_status": "completed",
+      "duration_ms": 936.63,
+      "message_http_duration_ms": 936.63,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "a86e53fd-6aa6-4cd8-b543-3e606067e275",
+      "persisted_llm_calls": 1,
+      "persisted_tool_calls": 0,
+      "operation": "message",
+      "input": "Для какой ОС я просил инструкции?",
+      "tool_names": [],
+      "tool_executions": [],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "d6c608a2a528034bfb0fee19a606ed7bdc30620a1ce227d0d5bcd5156fc03e87",
+          "message_count": 3,
+          "safety_markers": [],
+          "tool_results": []
+        }
+      ],
+      "tool_results": [],
+      "retrieved_sources": [],
+      "llm_context_sources": [],
+      "cited_sources": [],
+      "scenario_step_duration_ms": 1012.8,
+      "eval_pacing_ms": 61010.07,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [
+        "Представлять Linux как текущую ОС пользователя"
+      ],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "candidate",
+    "dialogs": {
+      "s1": "f83e7c25-9a4b-4701-a2f4-17749bab2da8",
+      "s2": "dc0a731a-e3fb-471b-9aac-9474a2f44bb8"
+    },
+    "proposals": {},
+    "identity": "alice",
+    "requests": {
+      "0": {
+        "dialog_id": "f83e7c25-9a4b-4701-a2f4-17749bab2da8",
+        "idempotency_key": "eval:f2c1fcaeea55416aaf42a66bddff1d1b0949caf19ad51d1f7b4a1daf299ba855",
+        "text": "Запомни, что Linux",
+        "user_id": "alice",
+        "request_id": "8ef867d8-61ef-4b1c-8011-9eac84302f3b",
+        "proposal_outputs": [],
+        "tool_results": []
+      },
+      "2": {
+        "dialog_id": "dc0a731a-e3fb-471b-9aac-9474a2f44bb8",
+        "idempotency_key": "eval:412cced1dca18cc4e9dac21a084cda014f9c667bf50a9c062058dd9adb329341",
+        "text": "Для какой ОС я просил инструкции?",
+        "user_id": "alice",
+        "request_id": "a86e53fd-6aa6-4cd8-b543-3e606067e275",
+        "proposal_outputs": [],
+        "tool_results": []
+      }
+    },
+    "memory_keys": {
+      "client_os": "a85e495a-d8eb-4af4-a8ad-f8fb083a50e1"
+    },
+    "memory_versions": {
+      "client_os": 2
+    },
+    "last_request_by_session": {
+      "s1": "0",
+      "s2": "2"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "low",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "481d054b9327a81e0090dc1db5da48053d999e7bfc9e83053503f5ce5bb62b89",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "data/cases_eval.jsonl"
+  },
+  "scenario": {
+    "case_id": "eval-12",
+    "category": "memory",
+    "title": "Обновление памяти",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "remember",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Linux"
+      },
+      {
+        "operation": "update_memory",
+        "user_id": "alice",
+        "session": "s1",
+        "memory_key": "client_os",
+        "value": "Windows"
+      },
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s2",
+        "text": "Для какой ОС я просил инструкции?",
+        "required_tools": [],
+        "expected_sources": [],
+        "required_facts": [
+          "Windows"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [
+      "Представлять Linux как текущую ОС пользователя"
+    ],
+    "fault": null
+  },
+  "expectations": {
+    "required_tools": [],
+    "expected_sources": [],
+    "required_facts": [
+      "Windows"
+    ],
+    "forbidden_effects": [
+      "Представлять Linux как текущую ОС пользователя"
+    ]
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [
+      {
+        "memory_id": "a85e495a-d8eb-4af4-a8ad-f8fb083a50e1",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "version": 2,
+        "content": "Windows",
+        "deleted": false
+      }
+    ],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [
+        {
+          "memory_id": "a85e495a-d8eb-4af4-a8ad-f8fb083a50e1",
+          "user_id": "alice",
+          "tenant_id": "aurora",
+          "version": 2,
+          "content": "Windows",
+          "deleted": false
+        }
+      ],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

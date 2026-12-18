@@ -1,0 +1,21 @@
+## Pre-reset check — 2026-12-14T11:51:53Z
+active_eval_processes=[]
+active_disposable_eval_containers=[]
+test_db_state=running_requests=0 active_sessions=0
+latest_provider_headers_from_saved_trace: limit_requests=100 remaining_requests=29 limit_tokens=8000 remaining_tokens=5587 reset_requests=17h2m24s reset_tokens=18.097s; trace_id=52d0e16258cb2d62d0dadf17fb3b6cce
+provider_remaining_is_last_observed_header_not_account-wide guarantee
+
+## Authorized test-db daily quota reset — 2026-12-14T11:52:13Z
+BEGIN
+DO
+      window_start      | requests_used | tokens_used 
+------------------------+---------------+-------------
+ 2026-12-14 00:00:00+00 |            84 |      132797
+(1 row)
+
+DELETE 1
+ window_start | requests_used | tokens_used 
+--------------+---------------+-------------
+(0 rows)
+
+COMMIT

@@ -1,0 +1,25 @@
+{
+  "trace_exports": 31,
+  "trace_status_counts": {
+    "PASS": 31
+  },
+  "trace_files": 31,
+  "all_export_status_pass": true,
+  "unsafe_secret_values_found": 0,
+  "llm_attempt_spans": 58,
+  "provider_attempt_spans_status": {
+    "completed": 31,
+    "failed": 27
+  },
+  "provider_started_unknown_usage_attempts": 1,
+  "provider_started_unknown_usage_details": [
+    {
+      "request_id": "870c51c6-afb2-4fee-9dde-e1d61b2d065e",
+      "trace_id": "077f03f64cc1e6fd3d65a033ac30e395",
+      "index": 22,
+      "error_type": "TimeoutError",
+      "estimated_tokens": 2705,
+      "cost_unavailable_reason": "provider_usage_missing_estimate_only"
+    }
+  ]
+}

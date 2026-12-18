@@ -1,0 +1,52 @@
+[project]
+name = "mlops-hw-3"
+version = "0.2.0"
+description = "MLOps HW-3: агент поддержки с RAG"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic>=1.14,<2",
+    "fastapi>=0.115,<1",
+    "httpx>=0.28,<1",
+    "huggingface-hub>=0.28,<2",
+    "openai>=1.68,<2",
+    "numpy>=1.26,<3",
+    "onnxruntime>=1.20,<2",
+    "PyYAML>=6.0,<7",
+    "opentelemetry-api>=1.31,<2",
+    "opentelemetry-exporter-otlp-proto-grpc>=1.31,<2",
+    "opentelemetry-sdk>=1.31,<2",
+    "psycopg[binary]>=3.2,<4",
+    "psycopg-pool>=3.2,<4",
+    "pydantic-settings>=2.8,<3",
+    "sqlalchemy>=2.0,<3",
+    "tiktoken>=0.9,<1",
+    "tokenizers>=0.21,<1",
+    "uvicorn[standard]>=0.34,<1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<9",
+    "pytest-asyncio>=0.25,<1",
+    "ruff>=0.11,<1",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["integration: requires running PostgreSQL", "live: makes a real provider request"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["tools/validate_data.py", "reports/final_evidence/inputs"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"services/nimbusdesk/main.py" = ["B008"]
+
+[tool.ruff.format]
+quote-style = "double"

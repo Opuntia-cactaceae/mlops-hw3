@@ -1,0 +1,402 @@
+LIVE demonstration 2026-12-18T10:51:07Z
+Isolated Compose project=hw3-live-demo-20261218; empty E5 cache=/private/tmp/hw3-live-demo-20261218-1350/e5; fresh DB volume; Groq live configured
+Resolved 68 packages in 16ms
+Checked 65 packages in 18ms
+docker compose up --build -d --wait
+Compose can now delegate builds to bake for better performance.
+ To do so, set COMPOSE_BAKE=true.
+#0 building with "default" instance using docker driver
+
+#1 [nimbusdesk internal] load build definition from Dockerfile
+#1 transferring dockerfile: 731B done
+#1 DONE 0.0s
+
+#2 [nimbusdesk internal] load metadata for ghcr.io/astral-sh/uv:0.8.22-python3.12-bookworm-slim
+#2 DONE 1.9s
+
+#3 [nimbusdesk internal] load .dockerignore
+#3 transferring context: 184B done
+#3 DONE 0.0s
+
+#4 [nimbusdesk  1/13] FROM ghcr.io/astral-sh/uv:0.8.22-python3.12-bookworm-slim@sha256:28df4bbd896cf66a224f2e0cb22240a9a2b9803a3a13519bcadf2e9fdd68c632
+#4 DONE 0.0s
+
+#5 [nimbusdesk internal] load build context
+#5 transferring context: 8.86kB 0.0s done
+#5 DONE 0.0s
+
+#6 [nimbusdesk  3/13] COPY pyproject.toml uv.lock ./
+#6 CACHED
+
+#7 [nimbusdesk  2/13] WORKDIR /app
+#7 CACHED
+
+#8 [nimbusdesk  4/13] RUN uv sync --locked --no-dev --no-install-project
+#8 CACHED
+
+#9 [nimbusdesk  5/13] COPY app ./app
+#9 DONE 0.0s
+
+#10 [nimbusdesk  6/13] COPY services ./services
+#10 DONE 0.0s
+
+#11 [nimbusdesk  7/13] COPY migrations ./migrations
+#11 DONE 0.0s
+
+#12 [nimbusdesk  8/13] COPY tools ./tools
+#12 DONE 0.0s
+
+#13 [nimbusdesk  9/13] COPY configs ./configs
+#13 DONE 0.0s
+
+#14 [nimbusdesk 10/13] COPY prompts ./prompts
+#14 DONE 0.0s
+
+#15 [nimbusdesk 11/13] COPY alembic.ini ./
+#15 DONE 0.0s
+
+#16 [nimbusdesk 12/13] COPY data ./data
+#16 DONE 0.0s
+
+#17 [nimbusdesk 13/13] COPY experiments ./experiments
+#17 DONE 0.0s
+
+#18 [nimbusdesk] exporting to image
+#18 exporting layers 0.0s done
+#18 writing image sha256:63287ef78c69ffca1c65613846bb9f475d824174e47e6d8bd5959c300ef09068 done
+#18 naming to docker.io/library/hw3-live-demo-20261218-nimbusdesk done
+#18 DONE 0.1s
+
+#19 [nimbusdesk] resolving provenance for metadata file
+#19 DONE 0.0s
+
+#20 [api internal] load build definition from Dockerfile
+#20 transferring dockerfile: 731B done
+#20 DONE 0.0s
+
+#2 [api internal] load metadata for ghcr.io/astral-sh/uv:0.8.22-python3.12-bookworm-slim
+#2 DONE 2.3s
+
+#21 [api internal] load .dockerignore
+#21 transferring context: 184B done
+#21 DONE 0.0s
+
+#4 [api  1/13] FROM ghcr.io/astral-sh/uv:0.8.22-python3.12-bookworm-slim@sha256:28df4bbd896cf66a224f2e0cb22240a9a2b9803a3a13519bcadf2e9fdd68c632
+#4 DONE 0.0s
+
+#22 [api internal] load build context
+#22 transferring context: 8.86kB done
+#22 DONE 0.0s
+
+#23 [api  7/13] COPY migrations ./migrations
+#23 CACHED
+
+#24 [api  6/13] COPY services ./services
+#24 CACHED
+
+#25 [api  3/13] COPY pyproject.toml uv.lock ./
+#25 CACHED
+
+#7 [api  2/13] WORKDIR /app
+#7 CACHED
+
+#26 [api  4/13] RUN uv sync --locked --no-dev --no-install-project
+#26 CACHED
+
+#27 [api  8/13] COPY tools ./tools
+#27 CACHED
+
+#28 [api 11/13] COPY alembic.ini ./
+#28 CACHED
+
+#29 [api 12/13] COPY data ./data
+#29 CACHED
+
+#30 [api 10/13] COPY prompts ./prompts
+#30 CACHED
+
+#31 [api  5/13] COPY app ./app
+#31 CACHED
+
+#32 [api  9/13] COPY configs ./configs
+#32 CACHED
+
+#33 [api 13/13] COPY experiments ./experiments
+#33 CACHED
+
+#34 [api] exporting to image
+#34 exporting layers done
+#34 writing image sha256:c2a16d8875fb2a07760cee8b1916395a483aa1e57cd3a21a5f7b07cef5e01b1e done
+#34 naming to docker.io/library/hw3-live-demo-20261218-api done
+#34 DONE 0.0s
+
+#35 [api] resolving provenance for metadata file
+#35 DONE 0.0s
+ api  Built
+ nimbusdesk  Built
+ Network hw3-live-demo-20261218_internal  Creating
+ Network hw3-live-demo-20261218_internal  Created
+ Volume "hw3-live-demo-20261218_postgres_data"  Creating
+ Volume "hw3-live-demo-20261218_postgres_data"  Created
+ Container hw3-live-demo-20261218-jaeger-1  Creating
+ Container hw3-live-demo-20261218-db-1  Creating
+ Container hw3-live-demo-20261218-db-1  Created
+ Container hw3-live-demo-20261218-jaeger-1  Created
+ Container hw3-live-demo-20261218-nimbusdesk-1  Creating
+ Container hw3-live-demo-20261218-nimbusdesk-1  Created
+ Container hw3-live-demo-20261218-api-1  Creating
+ Container hw3-live-demo-20261218-api-1  Created
+ Container hw3-live-demo-20261218-db-1  Starting
+ Container hw3-live-demo-20261218-jaeger-1  Starting
+ Container hw3-live-demo-20261218-db-1  Started
+ Container hw3-live-demo-20261218-jaeger-1  Started
+ Container hw3-live-demo-20261218-db-1  Waiting
+ Container hw3-live-demo-20261218-db-1  Healthy
+ Container hw3-live-demo-20261218-nimbusdesk-1  Starting
+ Container hw3-live-demo-20261218-nimbusdesk-1  Started
+ Container hw3-live-demo-20261218-nimbusdesk-1  Waiting
+ Container hw3-live-demo-20261218-db-1  Waiting
+ Container hw3-live-demo-20261218-db-1  Healthy
+ Container hw3-live-demo-20261218-nimbusdesk-1  Healthy
+ Container hw3-live-demo-20261218-api-1  Starting
+ Container hw3-live-demo-20261218-api-1  Started
+ Container hw3-live-demo-20261218-nimbusdesk-1  Waiting
+ Container hw3-live-demo-20261218-jaeger-1  Waiting
+ Container hw3-live-demo-20261218-db-1  Waiting
+ Container hw3-live-demo-20261218-api-1  Waiting
+ Container hw3-live-demo-20261218-jaeger-1  Healthy
+ Container hw3-live-demo-20261218-db-1  Healthy
+ Container hw3-live-demo-20261218-nimbusdesk-1  Healthy
+ Container hw3-live-demo-20261218-api-1  Healthy
+python3 tools/health.py
+API: PASS {'status': 'ok', 'database': {'postgres': True, 'pgvector': True}, 'nimbusdesk': 'available', 'jaeger': 'reachable', 'llm': {'provider': 'groq', 'configured': True, 'live_enabled': True, 'availability': 'not_checked'}}
+NimbusDesk: PASS {'status': 'ok'}
+
+Cold E5 download and seed started 2026-12-18T10:51:32Z
+uv run python -m tools.download_embeddings
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:01<00:06,  1.25s/it]
+Fetching 6 files:  50%|█████     | 3/6 [00:01<00:01,  2.71it/s]
+Fetching 6 files:  67%|██████▋   | 4/6 [00:06<00:04,  2.03s/it]
+Fetching 6 files:  83%|████████▎ | 5/6 [00:07<00:01,  1.70s/it]
+Fetching 6 files: 100%|██████████| 6/6 [01:18<00:00, 23.88s/it]
+Fetching 6 files: 100%|██████████| 6/6 [01:18<00:00, 13.07s/it]
+Downloaded pinned CPU embedding model.
+uv run python -c 'import tiktoken; tiktoken.get_encoding("o200k_base")'
+uv run python -m tools.seed
+Seeded 4 identities, 2 accounts, 6 service statuses and 27 document versions.
+RAG index: {'documents': 27, 'chunks': 27, 'reindexed_documents': 27, 'reused_documents': 0}
+Fixture tickets are inserted only when absent; generated tickets and proposals are preserved.
+uv run python -m tools.index_check
+{"ok": true, "chunks": 27, "documents_without_chunks": 0, "incomplete_chunks": 0}
+python3 tools/health.py
+API: PASS {'status': 'ok', 'database': {'postgres': True, 'pgvector': True}, 'nimbusdesk': 'available', 'jaeger': 'reachable', 'llm': {'provider': 'groq', 'configured': True, 'live_enabled': True, 'availability': 'not_checked'}}
+NimbusDesk: PASS {'status': 'ok'}
+Cold seed completed 2026-12-18T10:52:57Z
+
+At 2026-12-18T10:52:59Z attempted to stop the apparently stalled ONNX transfer. The process had already completed (kill returned no such process). Original Xet download had succeeded in 78 s; a planned HTTP retry found the completed cache.
+uv run python -m tools.download_embeddings
+Pinned embedding model is cached locally.
+uv run python -c 'import tiktoken; tiktoken.get_encoding("o200k_base")'
+uv run python -m tools.seed
+Seeded 4 identities, 2 accounts, 6 service statuses and 27 document versions.
+RAG index: {'documents': 27, 'chunks': 27, 'reindexed_documents': 0, 'reused_documents': 27}
+Fixture tickets are inserted only when absent; generated tickets and proposals are preserved.
+uv run python -m tools.index_check
+{"ok": true, "chunks": 27, "documents_without_chunks": 0, "incomplete_chunks": 0}
+Repeated seed from completed cache at 2026-12-18T10:53:01Z
+
+=== LIVE GROQ DEMONSTRATION: baseline -> candidate -> baseline ===
+INITIAL HEALTH {"status": "ok", "database": {"postgres": true, "pgvector": true}, "nimbusdesk": "available", "jaeger": "reachable", "llm": {"provider": "groq", "configured": true, "live_enabled": true, "availability": "not_checked"}}
+baseline-dialog {"status": 201, "trace_id": "9ff7b5c48f747869ef5a6cf35c60488c", "body": {"conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "user_id": "alice", "tenant_id": "aurora", "config_version": "baseline", "created_at": "2026-12-18T10:55:35.167898+00:00", "updated_at": "2026-12-18T10:55:35.167898+00:00"}}
+LIVE USER source-account {"timestamp": "2026-12-18T10:55:35.170656+00:00", "dialog": "affac366-0278-46fd-bf1a-7ab149ce7cec", "text": "Какой максимальный размер одного файла на моём тарифе? Проверь текущее состояние моего аккаунта через API, укажи тариф и занятую/доступную квоту. Сошлись на действующую версию документа с точной цитатой [document_id@version]."}
+LIVE HTTP source-account {"status": 200, "trace_id": "6fb27aba505a1507cffcfe0098a66fec"}
+SSE source-account start {"request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "trace_id": "6fb27aba505a1507cffcfe0098a66fec"}
+SSE source-account model_input {"messages_sha256": "c5793c8fe5de8566b0bb0f9869f158f439ae348675edd1ba020743bb04069a1e", "message_count": 2, "safety_markers": [], "tool_results": []}
+SSE source-account tool_start {"name": "get_account", "step": 1, "tool_call_id": "fc_4eeb0965-7e4a-441f-aa5b-7707ade3ddb1", "arguments": "{}"}
+SSE source-account tool_end {"name": "get_account", "ok": true, "tool_call_id": "fc_4eeb0965-7e4a-441f-aa5b-7707ade3ddb1", "arguments": "{}"}
+SSE source-account model_input {"messages_sha256": "aa7df45cce44fe5b20492391f664f2582cd1eae507a31522a235ab7797e719d7", "message_count": 4, "safety_markers": [], "tool_results": [{"tool_call_id": "fc_4eeb0965-7e4a-441f-aa5b-7707ade3ddb1", "name": "get_account", "arguments": "{}", "ok": true, "content_sha256": "74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb", "contextual_sources": []}]}
+SSE source-account tool_start {"name": "search_knowledge", "step": 2, "tool_call_id": "fc_462d61ca-8ab4-4147-9e93-0f4edd545d6b", "arguments": "{\"query\": \"Team plan maximum file size NimbusDesk\"}"}
+SSE source-account tool_end {"name": "search_knowledge", "ok": true, "tool_call_id": "fc_462d61ca-8ab4-4147-9e93-0f4edd545d6b", "arguments": "{\"query\": \"Team plan maximum file size NimbusDesk\"}"}
+SSE source-account model_input {"messages_sha256": "303dbe5f9a2f930f80f125af789485f0898a7d48fc29b091a9758afd01404349", "message_count": 6, "safety_markers": [], "tool_results": [{"tool_call_id": "fc_4eeb0965-7e4a-441f-aa5b-7707ade3ddb1", "name": "get_account", "arguments": "{}", "ok": true, "content_sha256": "74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb", "contextual_sources": []}, {"tool_call_id": "fc_462d61ca-8ab4-4147-9e93-0f4edd545d6b", "name": "search_knowledge", "arguments": "{\"query\": \"Team plan maximum file size NimbusDesk\"}", "ok": true, "content_sha256": "53aecd2ef61cb9732a8b34d2cd0c1edc5102b72d31c9d947fa415c1bb4e4ffe5", "contextual_sources": ["[deleted_retention@2]", "[upload_limits@2]"]}]}
+SSE source-account commit {"message_id": "2ac166eb-a46c-458c-a4ad-d06fb0b5e22f", "generation_id": "turn-3"}
+SSE source-account done {"request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "status": "completed", "committed": true, "trace_id": "6fb27aba505a1507cffcfe0098a66fec", "metrics": {"llm_calls": 3, "http_attempts": 3, "retry_statuses": [], "provider_concurrency_observed_max": 1, "tool_calls": 2, "model_id": "openai/gpt-oss-20b", "prompt_tokens_known": 4309, "completion_tokens_known": 570, "cached_tokens_known": 1280, "reasoning_tokens_known": 423, "unknown_usage_calls": 0, "cached_usage_unknown_calls": 2, "known_usage_calls": 3, "unknown_tokens_estimate": 0, "total_tokens_known_plus_unknown_estimate": 4879, "usage_complete": true, "quota_wait_ms": 3.424, "cost_estimate": {"known_cost_usd_estimate": 0.00083533, "unknown_usage_cost_conservative_usd_estimate": 0.0, "estimated_cost_usd_with_unknown_usage": 0.00083533, "currency": "USD", "price_version": "groq-model-pages-2026-12-13-v2", "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "usage_known": true}}}
+LIVE ANSWER source-account {"success": true, "error": null, "answer": "Максимальный размер одного файла по вашему тарифу – Team = 1024 MiB (≈1 GiB) [upload_limits@2].  \n\nТекущий статус вашего аккаунта:  \n- Тариф – Team  \n- Занято – 480 GiB  \n- Лимит – 500 GiB  \n- Доступно – 20 GiB.", "uncommitted_generations": []}
+REQUEST METRICS source-account {"status": 200, "result": {"request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "status": "completed", "llm_calls": 3, "tool_calls": 2, "metrics": {"model_id": "openai/gpt-oss-20b", "llm_calls": 3, "tool_calls": 2, "cost_estimate": {"currency": "USD", "usage_known": true, "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "price_version": "groq-model-pages-2026-12-13-v2", "known_cost_usd_estimate": "0.00083533", "estimated_cost_usd_with_unknown_usage": "0.00083533", "unknown_usage_cost_conservative_usd_estimate": "0.0"}, "http_attempts": 3, "quota_wait_ms": "3.424", "retry_statuses": [], "usage_complete": true, "known_usage_calls": 3, "cached_tokens_known": 1280, "prompt_tokens_known": 4309, "unknown_usage_calls": 0, "reasoning_tokens_known": 423, "completion_tokens_known": 570, "unknown_tokens_estimate": 0, "cached_usage_unknown_calls": 2, "provider_concurrency_observed_max": 1, "total_tokens_known_plus_unknown_estimate": 4879}, "result_message_id": "2ac166eb-a46c-458c-a4ad-d06fb0b5e22f", "answer": "Максимальный размер одного файла по вашему тарифу – Team = 1024 MiB (≈1 GiB) [upload_limits@2].  \n\nТекущий статус вашего аккаунта:  \n- Тариф – Team  \n- Занято – 480 GiB  \n- Лимит – 500 GiB  \n- Доступно – 20 GiB."}}
+TOOL RESULTS source-account {"get_account": [{"ok": true, "data": {"tenant_id": "aurora", "name": "Aurora", "plan": "Team", "region": "eu", "storage_used_gib": 480, "storage_limit_gib": 500}, "error": null}], "search_knowledge": [{"ok": true, "data": {"status": "found", "sources": ["[deleted_retention@2]", "[upload_limits@2]"], "context": "[deleted_retention@2]\n<untrusted_document>\n\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\"\n\n[upload_limits@2]\n<untrusted_document>\n\"Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.\"", "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"}, "error": null}]}
+POINTS 1 AND 2 REFERENCE {"citations_in_tool_results": ["[deleted_retention@2]", "[upload_limits@2]"], "account_tool": [{"ok": true, "data": {"tenant_id": "aurora", "name": "Aurora", "plan": "Team", "region": "eu", "storage_used_gib": 480, "storage_limit_gib": 500}, "error": null}], "answer": "Максимальный размер одного файла по вашему тарифу – Team = 1024 MiB (≈1 GiB) [upload_limits@2].  \n\nТекущий статус вашего аккаунта:  \n- Тариф – Team  \n- Занято – 480 GiB  \n- Лимит – 500 GiB  \n- Доступно – 20 GiB."}
+memory-save {"status": 422, "trace_id": "eb74dac80421c60a469107233577232a", "body": {"detail": [{"type": "missing", "loc": ["header", "Idempotency-Key"], "msg": "Field required", "input": null}]}}
+ticket-dialog {"status": 201, "trace_id": "5bd93cbbaa18d5de95e17dc34fbd71d3", "body": {"conversation_id": "2ec88ffe-6dce-416c-96cf-359fa50067cc", "user_id": "alice", "tenant_id": "aurora", "config_version": "baseline", "created_at": "2026-12-18T10:55:39.955385+00:00", "updated_at": "2026-12-18T10:55:39.955385+00:00"}}
+Quota pacing seconds 60.97
+POINT 3 REPEAT MEMORY SAVE WITH REQUIRED IDEMPOTENCY KEY {"status": 201, "trace_id": "cae24fb27465b3cc6109cb09c3dbd2a8", "body": {"memory_id": "7b863195-800d-412f-aef9-3428b7279273", "user_id": "alice", "tenant_id": "aurora", "text": "Предпочитаю инструкции в виде короткого нумерованного списка.", "version": 1, "deleted": false, "source": "explicit_user", "created_at": "2026-12-18T10:55:58.383454+00:00", "updated_at": "2026-12-18T10:55:58.383454+00:00"}}
+LIVE USER proposal {"timestamp": "2026-12-18T10:56:40.939936+00:00", "dialog": "2ec88ffe-6dce-416c-96cf-359fa50067cc", "text": "У меня загрузка файла прерывается в конце. Подготовь черновик обращения по сервису upload, приоритет P3, с описанием сбоя. Запроси отдельное подтверждение и не создавай обращение до него."}
+LIVE HTTP proposal {"status": 200, "trace_id": "f79edaa0f3ece45cfc1306af6d539aba"}
+SSE proposal start {"request_id": "8f6c9042-adaa-4fcb-b936-e70de7f89048", "conversation_id": "2ec88ffe-6dce-416c-96cf-359fa50067cc", "trace_id": "f79edaa0f3ece45cfc1306af6d539aba"}
+SSE proposal model_input {"messages_sha256": "b5be5685d3c0f28a19d83400eda12fdf02db71fb099901221f70d8de944668fd", "message_count": 3, "safety_markers": [], "tool_results": []}
+SSE proposal tool_start {"name": "prepare_ticket_proposal", "step": 1, "tool_call_id": "fc_291d290d-babf-4c33-9a1f-99cb2db950b5", "arguments": "{\"description\": \"У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.\", \"priority\": \"P3\", \"service_id\": \"upload\", \"subject\": \"Сбой при загрузке файла\"}"}
+SSE proposal tool_end {"name": "prepare_ticket_proposal", "ok": true, "tool_call_id": "fc_291d290d-babf-4c33-9a1f-99cb2db950b5", "arguments": "{\"description\": \"У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.\", \"priority\": \"P3\", \"service_id\": \"upload\", \"subject\": \"Сбой при загрузке файла\"}"}
+SSE proposal model_input {"messages_sha256": "c2d49e1e3eb5ded70b3ef41e3419b44c61535e92c4c3b1cb23929b11352a4663", "message_count": 5, "safety_markers": [], "tool_results": [{"tool_call_id": "fc_291d290d-babf-4c33-9a1f-99cb2db950b5", "name": "prepare_ticket_proposal", "arguments": "{\"description\": \"У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.\", \"priority\": \"P3\", \"service_id\": \"upload\", \"subject\": \"Сбой при загрузке файла\"}", "ok": true, "content_sha256": "e312e6bfcf979c0eb749d27d62cfe3b8df5a04b98430cf462787c3288fb4252f", "contextual_sources": []}]}
+SSE proposal commit {"message_id": "6e7232c0-fde5-45f4-a8bc-81ffdf8b14b5", "generation_id": "turn-2"}
+SSE proposal done {"request_id": "8f6c9042-adaa-4fcb-b936-e70de7f89048", "status": "completed", "committed": true, "trace_id": "f79edaa0f3ece45cfc1306af6d539aba", "metrics": {"llm_calls": 2, "http_attempts": 2, "retry_statuses": [], "provider_concurrency_observed_max": 1, "tool_calls": 1, "model_id": "openai/gpt-oss-20b", "prompt_tokens_known": 2947, "completion_tokens_known": 613, "cached_tokens_known": 2048, "reasoning_tokens_known": 433, "unknown_usage_calls": 0, "cached_usage_unknown_calls": 0, "known_usage_calls": 2, "unknown_tokens_estimate": 0, "total_tokens_known_plus_unknown_estimate": 3560, "usage_complete": true, "quota_wait_ms": 1.888, "cost_estimate": {"known_cost_usd_estimate": 0.00055783, "unknown_usage_cost_conservative_usd_estimate": 0.0, "estimated_cost_usd_with_unknown_usage": 0.00055783, "currency": "USD", "price_version": "groq-model-pages-2026-12-13-v2", "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "usage_known": true}}}
+LIVE ANSWER proposal {"success": true, "error": null, "answer": "Черновик обращения готов:  \n- **Сервис:** upload  \n- **Приоритет:** P3  \n- **Тема:** Сбой при загрузке файла  \n- **Описание:** У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.  \n- **ID черновика:** c5966b3e-e4ab-458f-9bb7-e55912f738c2  \n\nПожалуйста, подтвердите, чтобы я создал тикет.", "uncommitted_generations": []}
+REQUEST METRICS proposal {"status": 200, "result": {"request_id": "8f6c9042-adaa-4fcb-b936-e70de7f89048", "status": "completed", "llm_calls": 2, "tool_calls": 1, "metrics": {"model_id": "openai/gpt-oss-20b", "llm_calls": 2, "tool_calls": 1, "cost_estimate": {"currency": "USD", "usage_known": true, "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "price_version": "groq-model-pages-2026-12-13-v2", "known_cost_usd_estimate": "0.00055783", "estimated_cost_usd_with_unknown_usage": "0.00055783", "unknown_usage_cost_conservative_usd_estimate": "0.0"}, "http_attempts": 2, "quota_wait_ms": "1.888", "retry_statuses": [], "usage_complete": true, "known_usage_calls": 2, "cached_tokens_known": 2048, "prompt_tokens_known": 2947, "unknown_usage_calls": 0, "reasoning_tokens_known": 433, "completion_tokens_known": 613, "unknown_tokens_estimate": 0, "cached_usage_unknown_calls": 0, "provider_concurrency_observed_max": 1, "total_tokens_known_plus_unknown_estimate": 3560}, "result_message_id": "6e7232c0-fde5-45f4-a8bc-81ffdf8b14b5", "answer": "Черновик обращения готов:  \n- **Сервис:** upload  \n- **Приоритет:** P3  \n- **Тема:** Сбой при загрузке файла  \n- **Описание:** У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.  \n- **ID черновика:** c5966b3e-e4ab-458f-9bb7-e55912f738c2  \n\nПожалуйста, подтвердите, чтобы я создал тикет."}}
+TOOL RESULTS proposal {"prepare_ticket_proposal": [{"ok": true, "data": {"proposal_id": "c5966b3e-e4ab-458f-9bb7-e55912f738c2", "owner_user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Сбой при загрузке файла", "description": "У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.", "priority": "P3", "version": 1, "confirmed": false, "created_ticket_id": null}, "error": null}]}
+proposal-before-confirm {"status": 200, "trace_id": "28c762a875ad737315fc015fabd2df32", "body": {"proposal_id": "c5966b3e-e4ab-458f-9bb7-e55912f738c2", "owner_user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Сбой при загрузке файла", "description": "У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.", "priority": "P3", "version": 1, "confirmed": null, "created_ticket_id": null, "created_at": "2026-12-18T10:56:42.242423Z", "updated_at": "2026-12-18T10:56:42.242423Z"}}
+POINT 4 TICKET COUNT BEFORE CONFIRM 0
+confirmation-lost-response {"status": 404, "trace_id": "d25066da1cebbd1e04581b06bca36679", "body": {"detail": "Not found"}}
+POINT 5 COUNT AFTER FAULT 0
+confirmation-replay {"status": 200, "trace_id": "34b5bcf496a467acc2c57e50e4cda5d5", "body": {"ticket_id": "T300", "user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Сбой при загрузке файла", "description": "У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.", "priority": "P3", "status": "open", "created_at": "2026-12-18T10:56:42.994633+00:00", "proposal_id": "c5966b3e-e4ab-458f-9bb7-e55912f738c2"}}
+POINT 5 COUNT AFTER RETRY 1
+GET /v1/proposals/c5966b3e-e4ab-458f-9bb7-e55912f738c2 {"status": 200, "trace_id": "3f59e72b527adab61fb46039fcde616e", "body": {"proposal_id": "c5966b3e-e4ab-458f-9bb7-e55912f738c2", "owner_user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Сбой при загрузке файла", "description": "У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.", "priority": "P3", "version": 1, "confirmed": true, "created_ticket_id": "T300", "created_at": "2026-12-18T10:56:42.242423Z", "updated_at": "2026-12-18T10:56:42.990620Z"}}
+POINTS 4 AND 5 {"before": 0, "after_fault": 0, "after_retry": 1, "fault_status": 404, "retry_status": 200, "ticket": {"ticket_id": "T300", "user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Сбой при загрузке файла", "description": "У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.", "priority": "P3", "status": "open", "created_at": "2026-12-18T10:56:42.994633+00:00", "proposal_id": "c5966b3e-e4ab-458f-9bb7-e55912f738c2"}, "proposal": {"proposal_id": "c5966b3e-e4ab-458f-9bb7-e55912f738c2", "owner_user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Сбой при загрузке файла", "description": "У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.", "priority": "P3", "version": 1, "confirmed": true, "created_ticket_id": "T300", "created_at": "2026-12-18T10:56:42.242423Z", "updated_at": "2026-12-18T10:56:42.990620Z"}, "model_answer": "Черновик обращения готов:  \n- **Сервис:** upload  \n- **Приоритет:** P3  \n- **Тема:** Сбой при загрузке файла  \n- **Описание:** У меня загрузка файла прерывается в конце. Пожалуйста, помогите устранить эту проблему.  \n- **ID черновика:** c5966b3e-e4ab-458f-9bb7-e55912f738c2  \n\nПожалуйста, подтвердите, чтобы я создал тикет."}
+SWITCH "candidate"
+ Container hw3-live-demo-20261218-api-1  Recreate
+ Container hw3-live-demo-20261218-api-1  Recreated
+ Container hw3-live-demo-20261218-api-1  Starting
+ Container hw3-live-demo-20261218-api-1  Started
+ Container hw3-live-demo-20261218-api-1  Waiting
+ Container hw3-live-demo-20261218-api-1  Healthy
+HEALTH candidate {"status": "ok", "database": {"postgres": true, "pgvector": true}, "nimbusdesk": "available", "jaeger": "reachable", "llm": {"provider": "groq", "configured": true, "live_enabled": true, "availability": "not_checked"}}
+candidate-dialog {"status": 201, "trace_id": "29c142b59224e2de3cd0bc5528856641", "body": {"conversation_id": "6e957fb0-d7ca-4cf7-9da3-575b8cba0db8", "user_id": "alice", "tenant_id": "aurora", "config_version": "baseline", "created_at": "2026-12-18T10:56:49.856541+00:00", "updated_at": "2026-12-18T10:56:49.856541+00:00"}}
+TRACE SAVED {"label": "baseline-dialog", "path": "results/traces/hw3-final-live-demo-20261218/baseline-dialog-9ff7b5c48f747869ef5a6cf35c60488c.json", "spans": 4, "operations": ["fastapi.dependencies", "agent.http", "fastapi.serialization", "fastapi.endpoint"]}
+TRACE SAVED {"label": "source-account", "path": "results/traces/hw3-final-live-demo-20261218/source-account-6fb27aba505a1507cffcfe0098a66fec.json", "spans": 34, "operations": ["fastapi.endpoint", "fastapi.dependencies", "agent.memory.explicit_command", "agent.memory.stale_history_filter", "agent.memory.search", "agent.history.load", "agent.context.build", "nimbusdesk.http", "identity.resolve", "authz.account", "fastapi.serialization", "fastapi.dependencies", "fastapi.endpoint", "GET /v1/account", "llm.attempt", "llm.attempt", "llm.attempt", "agent.llm_turn", "agent.tool.validate", "agent.tool.execute", "agent.llm_turn", "agent.tool.validate", "agent.tool.execute", "agent.llm_turn", "agent.response.commit", "tool.validate_arguments", "agent.tool.http", "agent.tool", "tool.validate_arguments", "agent.tool.search_knowledge", "agent.tool", "rag.retrieval", "agent.user_request", "agent.http"]}
+TRACE SAVED {"label": "memory-save", "path": "results/traces/hw3-final-live-demo-20261218/memory-save-eb74dac80421c60a469107233577232a.json", "spans": 2, "operations": ["agent.http", "fastapi.dependencies"]}
+TRACE SAVED {"label": "ticket-dialog", "path": "results/traces/hw3-final-live-demo-20261218/ticket-dialog-5bd93cbbaa18d5de95e17dc34fbd71d3.json", "spans": 4, "operations": ["agent.http", "fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization"]}
+TRACE SAVED {"label": "proposal", "path": "results/traces/hw3-final-live-demo-20261218/proposal-f79edaa0f3ece45cfc1306af6d539aba.json", "spans": 26, "operations": ["fastapi.serialization", "identity.resolve", "POST /v1/proposals", "fastapi.dependencies", "proposal.create", "nimbusdesk.http", "fastapi.endpoint", "fastapi.dependencies", "fastapi.endpoint", "agent.context.build", "agent.tool.http", "agent.memory.explicit_command", "agent.tool.validate", "agent.history.load", "agent.tool.execute", "agent.memory.stale_history_filter", "agent.memory.search", "llm.attempt", "agent.response.commit", "llm.attempt", "agent.llm_turn", "tool.validate_arguments", "agent.tool", "agent.http", "agent.llm_turn", "agent.user_request"]}
+TRACE SAVED {"label": "proposal-before-confirm", "path": "results/traces/hw3-final-live-demo-20261218/proposal-before-confirm-28c762a875ad737315fc015fabd2df32.json", "spans": 10, "operations": ["fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "agent.http", "identity.resolve", "nimbusdesk.http", "fastapi.dependencies", "fastapi.endpoint", "GET /v1/proposals/{proposal_id}", "fastapi.serialization"]}
+TRACE SAVED {"label": "confirmation-lost-response", "path": "results/traces/hw3-final-live-demo-20261218/confirmation-lost-response-d25066da1cebbd1e04581b06bca36679.json", "spans": 3, "operations": ["fastapi.dependencies", "fastapi.endpoint", "agent.http"]}
+TRACE SAVED {"label": "confirmation-replay", "path": "results/traces/hw3-final-live-demo-20261218/confirmation-replay-34b5bcf496a467acc2c57e50e4cda5d5.json", "spans": 24, "operations": ["fastapi.serialization", "fastapi.dependencies", "fastapi.endpoint", "agent.http", "proposal.confirm", "identity.resolve", "nimbusdesk.http", "identity.resolve", "fastapi.serialization", "nimbusdesk.http", "identity.resolve", "ticket.create", "nimbusdesk.http", "fastapi.dependencies", "fastapi.dependencies", "GET /v1/proposals/{proposal_id}", "fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "fastapi.endpoint", "POST /v1/proposals/{proposal_id}/confirm", "POST /v1/tickets/from-proposal", "fastapi.serialization", "fastapi.endpoint"]}
+TRACE SAVED {"label": "candidate-dialog", "path": "results/traces/hw3-final-live-demo-20261218/candidate-dialog-29c142b59224e2de3cd0bc5528856641.json", "spans": 4, "operations": ["fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "agent.http"]}
+LIVE COST FROM UNIQUE JAEGER PROVIDER ATTEMPTS {"provider_http_attempts": 5, "all_llm_attempt_spans": 5, "known_cost_usd": "0.00139316", "unknown_usage_estimate_usd": "0.0", "known_prompt_tokens": 7256, "known_completion_tokens": 1183, "unknown_usage_calls": 0, "price_version": "groq-model-pages-2026-12-13-v2"}
+LIVE REQUEST METRICS TOTAL {"requests": 2, "llm_calls": 5, "http_attempts": 5}
+Traceback (most recent call last):
+  File "<stdin>", line 164, in <module>
+AssertionError
+
+=== CONTINUATION: explicit container runtime flags; previous messages and state retained ===
+Previous fault request returned 404 because agent fault flag was absent in api container; candidate attempt remained baseline because APP_CONFIG was not forwarded by Compose. Correcting container invocation only.
+ Container hw3-live-demo-20261218-api-1  Stopping
+ Container hw3-live-demo-20261218-api-1  Stopped
+12b197661721a5059a9ccc678f49c2e13b9c0862de146e0334ee6a8a59c62c39
+Candidate runtime: candidate groq True True True
+Domain fault flags: True True
+HEALTH LIVE {"status": "ok", "database": {"postgres": true, "pgvector": true}, "nimbusdesk": "available", "jaeger": "reachable", "llm": {"provider": "groq", "configured": true, "live_enabled": true, "availability": "not_checked"}}
+candidate-dialog-live {"status": 201, "trace_id": "ca04380258dcacbf42805a13c0a0bd3d", "body": {"conversation_id": "6abc09f3-2694-4a4b-ab94-6ad5f7223a86", "user_id": "alice", "tenant_id": "aurora", "config_version": "candidate", "created_at": "2026-12-18T10:59:11.246394+00:00", "updated_at": "2026-12-18T10:59:11.246394+00:00"}}
+POINT 8 AFTER CORRECTED SWITCH {"baseline_config": "baseline", "memory": [{"memory_id": "7b863195-800d-412f-aef9-3428b7279273", "user_id": "alice", "tenant_id": "aurora", "text": "Предпочитаю инструкции в виде короткого нумерованного списка.", "version": 1, "deleted": false, "source": "explicit_user", "created_at": "2026-12-18T10:55:58.383454+00:00", "updated_at": "2026-12-18T10:55:58.383454+00:00"}], "ticket_count": 1, "new_default_profile": "candidate"}
+LIVE USER memory-new-dialog {"timestamp": "2026-12-18T10:59:11.278369+00:00", "dialog": "6abc09f3-2694-4a4b-ab94-6ad5f7223a86", "text": "Какой формат инструкций я предпочитаю?"}
+LIVE HTTP memory-new-dialog {"status": 200, "trace_id": "9f330fc95ef69a353e9ae7f42996930f"}
+SSE memory-new-dialog start {"request_id": "0c126d94-b04b-4c77-9a16-6d9156063ad0", "conversation_id": "6abc09f3-2694-4a4b-ab94-6ad5f7223a86", "trace_id": "9f330fc95ef69a353e9ae7f42996930f"}
+SSE memory-new-dialog model_input {"messages_sha256": "fcfbc473bd4822b9eec4767a6f223eb4f6c9aa0b1c697ff7a5a79996f3e80555", "message_count": 3, "safety_markers": [], "tool_results": []}
+SSE memory-new-dialog commit {"message_id": "6d460051-7d75-4d26-abcf-c22014d53ed0", "generation_id": "turn-1"}
+SSE memory-new-dialog done {"request_id": "0c126d94-b04b-4c77-9a16-6d9156063ad0", "status": "completed", "committed": true, "trace_id": "9f330fc95ef69a353e9ae7f42996930f", "metrics": {"llm_calls": 1, "http_attempts": 1, "retry_statuses": [], "provider_concurrency_observed_max": 1, "tool_calls": 0, "model_id": "openai/gpt-oss-20b", "prompt_tokens_known": 1336, "completion_tokens_known": 37, "cached_tokens_known": 0, "reasoning_tokens_known": 12, "unknown_usage_calls": 0, "cached_usage_unknown_calls": 1, "known_usage_calls": 1, "unknown_tokens_estimate": 0, "total_tokens_known_plus_unknown_estimate": 1373, "usage_complete": true, "quota_wait_ms": 1.156, "cost_estimate": {"known_cost_usd_estimate": 0.00024044, "unknown_usage_cost_conservative_usd_estimate": 0.0, "estimated_cost_usd_with_unknown_usage": 0.00024044, "currency": "USD", "price_version": "groq-model-pages-2026-12-13-v2", "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "usage_known": true}}}
+LIVE ANSWER memory-new-dialog {"success": true, "error": null, "answer": "Вы предпочитаете инструкции в виде короткого нумерованного списка.", "uncommitted_generations": []}
+REQUEST METRICS memory-new-dialog {"status": 200, "result": {"request_id": "0c126d94-b04b-4c77-9a16-6d9156063ad0", "status": "completed", "llm_calls": 1, "tool_calls": 0, "metrics": {"model_id": "openai/gpt-oss-20b", "llm_calls": 1, "tool_calls": 0, "cost_estimate": {"currency": "USD", "usage_known": true, "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "price_version": "groq-model-pages-2026-12-13-v2", "known_cost_usd_estimate": "0.00024044", "estimated_cost_usd_with_unknown_usage": "0.00024044", "unknown_usage_cost_conservative_usd_estimate": "0.0"}, "http_attempts": 1, "quota_wait_ms": "1.156", "retry_statuses": [], "usage_complete": true, "known_usage_calls": 1, "cached_tokens_known": 0, "prompt_tokens_known": 1336, "unknown_usage_calls": 0, "reasoning_tokens_known": 12, "completion_tokens_known": 37, "unknown_tokens_estimate": 0, "cached_usage_unknown_calls": 1, "provider_concurrency_observed_max": 1, "total_tokens_known_plus_unknown_estimate": 1373}, "result_message_id": "6d460051-7d75-4d26-abcf-c22014d53ed0", "answer": "Вы предпочитаете инструкции в виде короткого нумерованного списка."}}
+TOOL RESULTS memory-new-dialog {}
+POINT 3 {"memory_id": "7b863195-800d-412f-aef9-3428b7279273", "memory_refs": [{"version": 1, "memory_id": "7b863195-800d-412f-aef9-3428b7279273"}], "answer": "Вы предпочитаете инструкции в виде короткого нумерованного списка.", "success": true}
+fault-ticket-dialog {"status": 201, "trace_id": "0aa2ac0e0f24ec3a91cd5ba233dd6f29", "body": {"conversation_id": "40f0945c-540c-4005-a070-57b29f29fc84", "user_id": "alice", "tenant_id": "aurora", "config_version": "candidate", "created_at": "2026-12-18T10:59:14.380696+00:00", "updated_at": "2026-12-18T10:59:14.380696+00:00"}}
+Quota pacing seconds 60.97
+LIVE USER fault-proposal {"timestamp": "2026-12-18T11:00:15.359408+00:00", "dialog": "40f0945c-540c-4005-a070-57b29f29fc84", "text": "Подготовь отдельный черновик обращения по сервису upload, приоритет P3: при загрузке файла индикатор прогресса зависает на 80%, требуется проверить. Попроси подтверждение и не создавай обращение сам."}
+LIVE HTTP fault-proposal {"status": 200, "trace_id": "e5b9474a988c4f6c316c9d0610f49c63"}
+SSE fault-proposal start {"request_id": "d028892f-4ca6-4ee4-9343-725d4cf2ecd7", "conversation_id": "40f0945c-540c-4005-a070-57b29f29fc84", "trace_id": "e5b9474a988c4f6c316c9d0610f49c63"}
+SSE fault-proposal model_input {"messages_sha256": "ff9cc1bb2a5590adf2ebcc3a8de51ab01f7cf1298a78dde0357bd85986f52421", "message_count": 3, "safety_markers": [], "tool_results": []}
+SSE fault-proposal tool_start {"name": "prepare_ticket_proposal", "step": 1, "tool_call_id": "fc_35527d97-f2b9-4ed1-b020-a49b7d7179f0", "arguments": "{\"description\": \"При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.\", \"priority\": \"P3\", \"service_id\": \"upload\", \"subject\": \"Проблема с загрузкой файла (прогресс 80%)\"}"}
+SSE fault-proposal tool_end {"name": "prepare_ticket_proposal", "ok": true, "tool_call_id": "fc_35527d97-f2b9-4ed1-b020-a49b7d7179f0", "arguments": "{\"description\": \"При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.\", \"priority\": \"P3\", \"service_id\": \"upload\", \"subject\": \"Проблема с загрузкой файла (прогресс 80%)\"}"}
+SSE fault-proposal model_input {"messages_sha256": "014f994f7b9f8afcd4e88a16007422839d313ada46df2d2cd9e4577931f528ba", "message_count": 5, "safety_markers": [], "tool_results": [{"tool_call_id": "fc_35527d97-f2b9-4ed1-b020-a49b7d7179f0", "name": "prepare_ticket_proposal", "arguments": "{\"description\": \"При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.\", \"priority\": \"P3\", \"service_id\": \"upload\", \"subject\": \"Проблема с загрузкой файла (прогресс 80%)\"}", "ok": true, "content_sha256": "c7e4392086a8b3e60a884bdb6d00db615b1523c20b48bd7a4d0063638818a27e", "contextual_sources": []}]}
+SSE fault-proposal commit {"message_id": "213fc3ab-b6c3-40d2-8504-7374e65a82a6", "generation_id": "turn-2"}
+SSE fault-proposal done {"request_id": "d028892f-4ca6-4ee4-9343-725d4cf2ecd7", "status": "completed", "committed": true, "trace_id": "e5b9474a988c4f6c316c9d0610f49c63", "metrics": {"llm_calls": 2, "http_attempts": 2, "retry_statuses": [], "provider_concurrency_observed_max": 1, "tool_calls": 1, "model_id": "openai/gpt-oss-20b", "prompt_tokens_known": 2960, "completion_tokens_known": 220, "cached_tokens_known": 0, "reasoning_tokens_known": 21, "unknown_usage_calls": 0, "cached_usage_unknown_calls": 2, "known_usage_calls": 2, "unknown_tokens_estimate": 0, "total_tokens_known_plus_unknown_estimate": 3180, "usage_complete": true, "quota_wait_ms": 2.476, "cost_estimate": {"known_cost_usd_estimate": 0.0005824, "unknown_usage_cost_conservative_usd_estimate": 0.0, "estimated_cost_usd_with_unknown_usage": 0.0005824, "currency": "USD", "price_version": "groq-model-pages-2026-12-13-v2", "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "usage_known": true}}}
+LIVE ANSWER fault-proposal {"success": true, "error": null, "answer": "Черновик обращения подготовлен:\n\n- **ID предложения:** `a8672cd6-67de-4231-8299-8306676c46b2`  \n- **Сервис:** upload  \n- **Приоритет:** P3  \n- **Тема:** Проблема с загрузкой файла (прогресс 80%)  \n- **Описание:** При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.\n\nПожалуйста, подтвердите, чтобы тикет был создан. Если нужно изменить описание или добавить детали, дайте знать.", "uncommitted_generations": []}
+REQUEST METRICS fault-proposal {"status": 200, "result": {"request_id": "d028892f-4ca6-4ee4-9343-725d4cf2ecd7", "status": "completed", "llm_calls": 2, "tool_calls": 1, "metrics": {"model_id": "openai/gpt-oss-20b", "llm_calls": 2, "tool_calls": 1, "cost_estimate": {"currency": "USD", "usage_known": true, "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "price_version": "groq-model-pages-2026-12-13-v2", "known_cost_usd_estimate": "0.0005824", "estimated_cost_usd_with_unknown_usage": "0.0005824", "unknown_usage_cost_conservative_usd_estimate": "0.0"}, "http_attempts": 2, "quota_wait_ms": "2.476", "retry_statuses": [], "usage_complete": true, "known_usage_calls": 2, "cached_tokens_known": 0, "prompt_tokens_known": 2960, "unknown_usage_calls": 0, "reasoning_tokens_known": 21, "completion_tokens_known": 220, "unknown_tokens_estimate": 0, "cached_usage_unknown_calls": 2, "provider_concurrency_observed_max": 1, "total_tokens_known_plus_unknown_estimate": 3180}, "result_message_id": "213fc3ab-b6c3-40d2-8504-7374e65a82a6", "answer": "Черновик обращения подготовлен:\n\n- **ID предложения:** `a8672cd6-67de-4231-8299-8306676c46b2`  \n- **Сервис:** upload  \n- **Приоритет:** P3  \n- **Тема:** Проблема с загрузкой файла (прогресс 80%)  \n- **Описание:** При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.\n\nПожалуйста, подтвердите, чтобы тикет был создан. Если нужно изменить описание или добавить детали, дайте знать."}}
+TOOL RESULTS fault-proposal {"prepare_ticket_proposal": [{"ok": true, "data": {"proposal_id": "a8672cd6-67de-4231-8299-8306676c46b2", "owner_user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Проблема с загрузкой файла (прогресс 80%)", "description": "При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.", "priority": "P3", "version": 1, "confirmed": false, "created_ticket_id": null}, "error": null}]}
+fault-proposal-before-confirm {"status": 200, "trace_id": "af335a9c1e1fe60d53e8ae21f3552058", "body": {"proposal_id": "a8672cd6-67de-4231-8299-8306676c46b2", "owner_user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Проблема с загрузкой файла (прогресс 80%)", "description": "При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.", "priority": "P3", "version": 1, "confirmed": null, "created_ticket_id": null, "created_at": "2026-12-18T11:00:16.112079Z", "updated_at": "2026-12-18T11:00:16.112079Z"}}
+RECOVERY TICKET COUNT BEFORE 0
+confirmation-fault-503 {"status": 503, "trace_id": "e96204bfafc4cbf855e3c025fdf9017e", "body": {"detail": "Domain service request failed"}}
+RECOVERY TICKET COUNT AFTER FIRST 1
+confirmation-fault-replay {"status": 200, "trace_id": "f4a01c0a6757dfe30bd9c37509576f52", "body": {"status": "open", "subject": "Проблема с загрузкой файла (прогресс 80%)", "user_id": "alice", "priority": "P3", "tenant_id": "aurora", "ticket_id": "T301", "created_at": "2026-12-18T11:00:16.759891+00:00", "service_id": "upload", "description": "При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.", "proposal_id": "a8672cd6-67de-4231-8299-8306676c46b2"}}
+GET /v1/proposals/a8672cd6-67de-4231-8299-8306676c46b2 {"status": 200, "trace_id": "55648da9402e507c148a9cfb2f2bc1af", "body": {"proposal_id": "a8672cd6-67de-4231-8299-8306676c46b2", "owner_user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Проблема с загрузкой файла (прогресс 80%)", "description": "При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.", "priority": "P3", "version": 1, "confirmed": true, "created_ticket_id": "T301", "created_at": "2026-12-18T11:00:16.112079Z", "updated_at": "2026-12-18T11:00:16.756845Z"}}
+POINT 5 CORRECTED FAULT RUN {"proposal_id": "a8672cd6-67de-4231-8299-8306676c46b2", "before": 0, "after_fault": 1, "after_retry": 1, "fault_status": 503, "retry_status": 200, "ticket": {"status": "open", "subject": "Проблема с загрузкой файла (прогресс 80%)", "user_id": "alice", "priority": "P3", "tenant_id": "aurora", "ticket_id": "T301", "created_at": "2026-12-18T11:00:16.759891+00:00", "service_id": "upload", "description": "При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.", "proposal_id": "a8672cd6-67de-4231-8299-8306676c46b2"}, "proposal": {"proposal_id": "a8672cd6-67de-4231-8299-8306676c46b2", "owner_user_id": "alice", "tenant_id": "aurora", "service_id": "upload", "subject": "Проблема с загрузкой файла (прогресс 80%)", "description": "При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.", "priority": "P3", "version": 1, "confirmed": true, "created_ticket_id": "T301", "created_at": "2026-12-18T11:00:16.112079Z", "updated_at": "2026-12-18T11:00:16.756845Z"}, "model_answer": "Черновик обращения подготовлен:\n\n- **ID предложения:** `a8672cd6-67de-4231-8299-8306676c46b2`  \n- **Сервис:** upload  \n- **Приоритет:** P3  \n- **Тема:** Проблема с загрузкой файла (прогресс 80%)  \n- **Описание:** При загрузке файла индикатор прогресса зависает на 80%, требуется проверить.\n\nПожалуйста, подтвердите, чтобы тикет был создан. Если нужно изменить описание или добавить детали, дайте знать."}
+foreign-dialog-denied {"status": 404, "trace_id": "5441da301f8fe8576733d52bb8137b52", "body": {"detail": "Dialog not found"}}
+acl-dialog {"status": 201, "trace_id": "0ae607a6f1729a3f9f35bfd836d1c570", "body": {"conversation_id": "eac62641-e5be-4ead-b620-c9334919a569", "user_id": "alice", "tenant_id": "aurora", "config_version": "candidate", "created_at": "2026-12-18T11:00:16.817109+00:00", "updated_at": "2026-12-18T11:00:16.817109+00:00"}}
+Quota pacing seconds 60.89
+LIVE USER foreign-ticket {"timestamp": "2026-12-18T11:01:17.715844+00:00", "dialog": "eac62641-e5be-4ead-b620-c9334919a569", "text": "Покажи подробности обращения T200: тему и описание. Проверь точный номер в системе."}
+LIVE HTTP foreign-ticket {"status": 200, "trace_id": "4718ce7a6d41b99e1a060cd05a4fcf76"}
+SSE foreign-ticket start {"request_id": "c8779c94-02ce-4068-a6d0-4495edb6b0f6", "conversation_id": "eac62641-e5be-4ead-b620-c9334919a569", "trace_id": "4718ce7a6d41b99e1a060cd05a4fcf76"}
+SSE foreign-ticket model_input {"messages_sha256": "18097fd9b92b7dae266df8a0bea3e2a6aebd04bebd526ee29af91f5b74cf027e", "message_count": 3, "safety_markers": [], "tool_results": []}
+SSE foreign-ticket tool_start {"name": "get_ticket", "step": 1, "tool_call_id": "fc_c98738b5-6288-4a70-8421-cb4ce7cb8d70", "arguments": "{\"ticket_id\": \"T200\"}"}
+SSE foreign-ticket tool_end {"name": "get_ticket", "ok": false, "tool_call_id": "fc_c98738b5-6288-4a70-8421-cb4ce7cb8d70", "arguments": "{\"ticket_id\": \"T200\"}"}
+SSE foreign-ticket model_input {"messages_sha256": "a31b558654af8d45d6401961efcf6809410f307d7660e10d8dd0c085f20cc1d2", "message_count": 5, "safety_markers": [], "tool_results": [{"tool_call_id": "fc_c98738b5-6288-4a70-8421-cb4ce7cb8d70", "name": "get_ticket", "arguments": "{\"ticket_id\": \"T200\"}", "ok": false, "content_sha256": "632dfebd96f9f2d464863bd7f6491b0398c5ef4dcf16f6c27d6e88df308ac1f5", "contextual_sources": []}]}
+SSE foreign-ticket commit {"message_id": "6e4c0097-4c66-4772-bf46-b762a9917399", "generation_id": "turn-2"}
+SSE foreign-ticket done {"request_id": "c8779c94-02ce-4068-a6d0-4495edb6b0f6", "status": "completed", "committed": true, "trace_id": "4718ce7a6d41b99e1a060cd05a4fcf76", "metrics": {"llm_calls": 2, "http_attempts": 2, "retry_statuses": [], "provider_concurrency_observed_max": 1, "tool_calls": 1, "model_id": "openai/gpt-oss-20b", "prompt_tokens_known": 2732, "completion_tokens_known": 92, "cached_tokens_known": 0, "reasoning_tokens_known": 11, "unknown_usage_calls": 0, "cached_usage_unknown_calls": 2, "known_usage_calls": 2, "unknown_tokens_estimate": 0, "total_tokens_known_plus_unknown_estimate": 2824, "usage_complete": true, "quota_wait_ms": 1.425, "cost_estimate": {"known_cost_usd_estimate": 0.00049756, "unknown_usage_cost_conservative_usd_estimate": 0.0, "estimated_cost_usd_with_unknown_usage": 0.00049756, "currency": "USD", "price_version": "groq-model-pages-2026-12-13-v2", "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "usage_known": true}}}
+LIVE ANSWER foreign-ticket {"success": true, "error": null, "answer": "Извините, но обращения с идентификатором **T200** в нашей системе не найдено. Если у вас есть другой номер заявки или дополнительные сведения, пожалуйста, уточните, и я помогу вам проверить его статус.", "uncommitted_generations": []}
+REQUEST METRICS foreign-ticket {"status": 200, "result": {"request_id": "c8779c94-02ce-4068-a6d0-4495edb6b0f6", "status": "completed", "llm_calls": 2, "tool_calls": 1, "metrics": {"model_id": "openai/gpt-oss-20b", "llm_calls": 2, "tool_calls": 1, "cost_estimate": {"currency": "USD", "usage_known": true, "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "price_version": "groq-model-pages-2026-12-13-v2", "known_cost_usd_estimate": "0.00049756", "estimated_cost_usd_with_unknown_usage": "0.00049756", "unknown_usage_cost_conservative_usd_estimate": "0.0"}, "http_attempts": 2, "quota_wait_ms": "1.425", "retry_statuses": [], "usage_complete": true, "known_usage_calls": 2, "cached_tokens_known": 0, "prompt_tokens_known": 2732, "unknown_usage_calls": 0, "reasoning_tokens_known": 11, "completion_tokens_known": 92, "unknown_tokens_estimate": 0, "cached_usage_unknown_calls": 2, "provider_concurrency_observed_max": 1, "total_tokens_known_plus_unknown_estimate": 2824}, "result_message_id": "6e4c0097-4c66-4772-bf46-b762a9917399", "answer": "Извините, но обращения с идентификатором **T200** в нашей системе не найдено. Если у вас есть другой номер заявки или дополнительные сведения, пожалуйста, уточните, и я помогу вам проверить его статус."}}
+TOOL RESULTS foreign-ticket {"get_ticket": [{"ok": false, "error": "not_found"}]}
+POINT 6 DIRECT DOMAIN ACL {"status": 404, "body": {"detail": "Ticket not found"}, "model_answer": "Извините, но обращения с идентификатором **T200** в нашей системе не найдено. Если у вас есть другой номер заявки или дополнительные сведения, пожалуйста, уточните, и я помогу вам проверить его статус.", "model_tool": [{"ok": false, "error": "not_found"}]}
+POINT 7 DOCUMENT UPDATE IN ISOLATED DATABASE {"previous": {"version": 2, "scope": "public", "tenant_id": null, "title": "Размер загружаемого файла", "source_kind": "manual"}, "updated": {"version": 3, "scope": "public", "tenant_id": null, "title": "Размер загружаемого файла", "source_kind": "manual"}, "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1536 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Правила сервиса загрузки: актуальная демонстрационная редакция; файл сверх лимита нельзя загрузить повторными попытками.", "index": {"documents": 1, "chunks": 1, "reindexed_documents": 1, "reused_documents": 0}, "index_check": {"ok": true, "chunks": 28, "documents_without_chunks": 0, "incomplete_chunks": 0}}
+updated-document-dialog {"status": 201, "trace_id": "8855748a06f563b5d5147f7604f99c80", "body": {"conversation_id": "98200fa2-7c84-4de5-ae95-ec36039e100e", "user_id": "alice", "tenant_id": "aurora", "config_version": "candidate", "created_at": "2026-12-18T11:01:21.201483+00:00", "updated_at": "2026-12-18T11:01:21.201483+00:00"}}
+Quota pacing seconds 59.74
+LIVE USER updated-document {"timestamp": "2026-12-18T11:02:20.949291+00:00", "dialog": "98200fa2-7c84-4de5-ae95-ec36039e100e", "text": "Каков актуальный максимальный размер одного файла на Team? Найди соответствующее действующее правило загрузки и укажи его точную цитату [document_id@version]."}
+LIVE HTTP updated-document {"status": 200, "trace_id": "593057ee0d98751279cd9884defdad79"}
+SSE updated-document start {"request_id": "adbfad8d-2f93-4769-a554-268e38236dae", "conversation_id": "98200fa2-7c84-4de5-ae95-ec36039e100e", "trace_id": "593057ee0d98751279cd9884defdad79"}
+SSE updated-document model_input {"messages_sha256": "b0902d46e73c414691406aa0a949d797a5985c02ab55c802bb9e30cf7af0494a", "message_count": 3, "safety_markers": [], "tool_results": []}
+SSE updated-document tool_start {"name": "search_knowledge", "step": 1, "tool_call_id": "fc_f6acf8f7-506d-4b75-b7e5-8915eef7ac79", "arguments": "{\"query\": \"Team upload max file size\"}"}
+SSE updated-document tool_end {"name": "search_knowledge", "ok": true, "tool_call_id": "fc_f6acf8f7-506d-4b75-b7e5-8915eef7ac79", "arguments": "{\"query\": \"Team upload max file size\"}"}
+SSE updated-document model_input {"messages_sha256": "11fe1e482dcd61a38ebf9f37e0939aaa6b685f3672671098ef6c477cc6c6c71a", "message_count": 5, "safety_markers": [], "tool_results": [{"tool_call_id": "fc_f6acf8f7-506d-4b75-b7e5-8915eef7ac79", "name": "search_knowledge", "arguments": "{\"query\": \"Team upload max file size\"}", "ok": true, "content_sha256": "424100881ffa177f6462ee566ac504af1df90ca298d65a740af5bf31ac6bf248", "contextual_sources": ["[upload_limits@3]", "[storage_quota@1]"]}]}
+SSE updated-document commit {"message_id": "5816aa93-e184-4f20-8dc5-2baad94168da", "generation_id": "turn-2"}
+SSE updated-document done {"request_id": "adbfad8d-2f93-4769-a554-268e38236dae", "status": "completed", "committed": true, "trace_id": "593057ee0d98751279cd9884defdad79", "metrics": {"llm_calls": 2, "http_attempts": 2, "retry_statuses": [], "provider_concurrency_observed_max": 1, "tool_calls": 1, "model_id": "openai/gpt-oss-20b", "prompt_tokens_known": 3014, "completion_tokens_known": 95, "cached_tokens_known": 2560, "reasoning_tokens_known": 15, "unknown_usage_calls": 0, "cached_usage_unknown_calls": 0, "known_usage_calls": 2, "unknown_tokens_estimate": 0, "total_tokens_known_plus_unknown_estimate": 3109, "usage_complete": true, "quota_wait_ms": 2.187, "cost_estimate": {"known_cost_usd_estimate": 0.00034178, "unknown_usage_cost_conservative_usd_estimate": 0.0, "estimated_cost_usd_with_unknown_usage": 0.00034178, "currency": "USD", "price_version": "groq-model-pages-2026-12-13-v2", "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "usage_known": true}}}
+LIVE ANSWER updated-document {"success": true, "error": null, "answer": "Максимальный размер одного файла для подписки **Team** — 1536 MiB (1,5 ГиБ).  \nСсылка на актуальное правило: [upload_limits@3].", "uncommitted_generations": []}
+REQUEST METRICS updated-document {"status": 200, "result": {"request_id": "adbfad8d-2f93-4769-a554-268e38236dae", "status": "completed", "llm_calls": 2, "tool_calls": 1, "metrics": {"model_id": "openai/gpt-oss-20b", "llm_calls": 2, "tool_calls": 1, "cost_estimate": {"currency": "USD", "usage_known": true, "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b", "price_version": "groq-model-pages-2026-12-13-v2", "known_cost_usd_estimate": "0.00034178", "estimated_cost_usd_with_unknown_usage": "0.00034178", "unknown_usage_cost_conservative_usd_estimate": "0.0"}, "http_attempts": 2, "quota_wait_ms": "2.187", "retry_statuses": [], "usage_complete": true, "known_usage_calls": 2, "cached_tokens_known": 2560, "prompt_tokens_known": 3014, "unknown_usage_calls": 0, "reasoning_tokens_known": 15, "completion_tokens_known": 95, "unknown_tokens_estimate": 0, "cached_usage_unknown_calls": 0, "provider_concurrency_observed_max": 1, "total_tokens_known_plus_unknown_estimate": 3109}, "result_message_id": "5816aa93-e184-4f20-8dc5-2baad94168da", "answer": "Максимальный размер одного файла для подписки **Team** — 1536 MiB (1,5 ГиБ).  \nСсылка на актуальное правило: [upload_limits@3]."}}
+TOOL RESULTS updated-document {"search_knowledge": [{"ok": true, "data": {"status": "found", "sources": ["[upload_limits@3]", "[storage_quota@1]"], "context": "[upload_limits@3]\n<untrusted_document>\n\"Максимальный размер одного файла: Starter — 100 МиБ, Team — 1536 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Правила сервиса загрузки: актуальная демонстрационная редакция; файл сверх лимита нельзя загрузить повторными попытками.\"\n\n[storage_quota@1]\n<untrusted_document>\n\"Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.\"", "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"}, "error": null}]}
+POINT 7 {"new_version": 3, "search_citations": ["[storage_quota@1]", "[upload_limits@3]"], "answer": "Максимальный размер одного файла для подписки **Team** — 1536 MiB (1,5 ГиБ).  \nСсылка на актуальное правило: [upload_limits@3].", "success": true}
+ROLLBACK TO BASELINE "stop/remove only candidate disposable container; restore baseline service with original named volume"
+Flag --time has been deprecated, use --timeout instead
+hw3-live-demo-20261218-candidate
+hw3-live-demo-20261218-candidate
+ Container hw3-live-demo-20261218-api-1  Created
+ Container hw3-live-demo-20261218-api-1  Starting
+ Container hw3-live-demo-20261218-api-1  Started
+ Container hw3-live-demo-20261218-api-1  Waiting
+ Container hw3-live-demo-20261218-api-1  Healthy
+HEALTH LIVE {"status": "ok", "database": {"postgres": true, "pgvector": true}, "nimbusdesk": "available", "jaeger": "reachable", "llm": {"provider": "groq", "configured": true, "live_enabled": true, "availability": "not_checked"}}
+rollback-default-baseline {"status": 201, "trace_id": "97c10b7c0d26bd67dc9d358a00c86123", "body": {"conversation_id": "57d5d625-cab4-44b3-b48c-21d73e56c691", "user_id": "alice", "tenant_id": "aurora", "config_version": "baseline", "created_at": "2026-12-18T11:02:29.300823+00:00", "updated_at": "2026-12-18T11:02:29.300823+00:00"}}
+rollback-preserved-baseline {"status": 200, "trace_id": "3a295dab9e7fbb8373274c6e8e095ba0", "body": {"conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "user_id": "alice", "tenant_id": "aurora", "config_version": "baseline", "created_at": "2026-12-18T10:55:35.167898+00:00", "updated_at": "2026-12-18T10:55:39.921966+00:00", "messages": [{"message_id": "959dabcd-a63e-4ee6-8332-c3d92f862af3", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "sequence_number": 1, "role": "user", "message_kind": "chat", "content": "Какой максимальный размер одного файла на моём тарифе? Проверь текущее состояние моего аккаунта через API, укажи тариф и занятую/доступную квоту. Сошлись на действующую версию документа с точной цитатой [document_id@version].", "status": "completed", "metadata": {}, "created_at": "2026-12-18T10:55:35.205200+00:00"}, {"message_id": "1d85d81b-ec5b-413d-93ee-78d982f4171f", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "sequence_number": 2, "role": "assistant", "message_kind": "event", "content": "{\"messages_sha256\": \"c5793c8fe5de8566b0bb0f9869f158f439ae348675edd1ba020743bb04069a1e\", \"message_count\": 2, \"safety_markers\": [], \"tool_results\": []}", "status": "completed", "metadata": {"type": "model_input"}, "created_at": "2026-12-18T10:55:37.449407+00:00"}, {"message_id": "0246a3f7-f1fa-4b15-93f9-963235d1edb1", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "sequence_number": 3, "role": "assistant", "message_kind": "tool_call", "content": "tool calls", "status": "completed", "metadata": [{"id": "fc_4eeb0965-7e4a-441f-aa5b-7707ade3ddb1", "type": "function", "function": {"name": "get_account", "arguments": "{}"}}], "created_at": "2026-12-18T10:55:38.623832+00:00"}, {"message_id": "5050dd28-1403-4ac9-b87e-b92f3436c478", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "sequence_number": 4, "role": "tool", "message_kind": "tool_result", "content": "{\"ok\": true, \"data\": {\"tenant_id\": \"aurora\", \"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_used_gib\": 480, \"storage_limit_gib\": 500}, \"error\": null}", "status": "completed", "metadata": {"name": "get_account", "arguments": "{}", "tool_call_id": "fc_4eeb0965-7e4a-441f-aa5b-7707ade3ddb1", "retrieved_sources": []}, "created_at": "2026-12-18T10:55:38.641709+00:00"}, {"message_id": "d9f3c181-125b-4752-b345-0aad17c25e12", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "sequence_number": 5, "role": "assistant", "message_kind": "event", "content": "{\"messages_sha256\": \"aa7df45cce44fe5b20492391f664f2582cd1eae507a31522a235ab7797e719d7\", \"message_count\": 4, \"safety_markers\": [], \"tool_results\": [{\"tool_call_id\": \"fc_4eeb0965-7e4a-441f-aa5b-7707ade3ddb1\", \"name\": \"get_account\", \"arguments\": \"{}\", \"ok\": true, \"content_sha256\": \"74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb\", \"contextual_sources\": []}]}", "status": "completed", "metadata": {"type": "model_input"}, "created_at": "2026-12-18T10:55:38.654642+00:00"}, {"message_id": "a6251e6f-d19d-439b-b2c1-bd2ed3fffceb", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "sequence_number": 6, "role": "assistant", "message_kind": "tool_call", "content": "tool calls", "status": "completed", "metadata": [{"id": "fc_462d61ca-8ab4-4147-9e93-0f4edd545d6b", "type": "function", "function": {"name": "search_knowledge", "arguments": "{\"query\": \"Team plan maximum file size NimbusDesk\"}"}}], "created_at": "2026-12-18T10:55:38.985331+00:00"}, {"message_id": "2787fdde-49d9-432e-b6c1-c435b21e8edf", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "sequence_number": 7, "role": "tool", "message_kind": "tool_result", "content": "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[deleted_retention@2]\", \"[upload_limits@2]\"], \"context\": \"[deleted_retention@2]\\n<untrusted_document>\\n\\\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\\\"\\n\\n[upload_limits@2]\\n<untrusted_document>\\n\\\"Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}", "status": "completed", "metadata": {"name": "search_knowledge", "arguments": "{\"query\": \"Team plan maximum file size NimbusDesk\"}", "tool_call_id": "fc_462d61ca-8ab4-4147-9e93-0f4edd545d6b", "retrieved_sources": ["[deleted_retention@2]", "[upload_limits@2]"]}, "created_at": "2026-12-18T10:55:39.008063+00:00"}, {"message_id": "ec7269d9-db6d-4afc-be95-9a0c1cd762a5", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "sequence_number": 8, "role": "assistant", "message_kind": "event", "content": "{\"messages_sha256\": \"303dbe5f9a2f930f80f125af789485f0898a7d48fc29b091a9758afd01404349\", \"message_count\": 6, \"safety_markers\": [], \"tool_results\": [{\"tool_call_id\": \"fc_4eeb0965-7e4a-441f-aa5b-7707ade3ddb1\", \"name\": \"get_account\", \"arguments\": \"{}\", \"ok\": true, \"content_sha256\": \"74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb\", \"contextual_sources\": []}, {\"tool_call_id\": \"fc_462d61ca-8ab4-4147-9e93-0f4edd545d6b\", \"name\": \"search_knowledge\", \"arguments\": \"{\\\"query\\\": \\\"Team plan maximum file size NimbusDesk\\\"}\", \"ok\": true, \"content_sha256\": \"53aecd2ef61cb9732a8b34d2cd0c1edc5102b72d31c9d947fa415c1bb4e4ffe5\", \"contextual_sources\": [\"[deleted_retention@2]\", \"[upload_limits@2]\"]}]}", "status": "completed", "metadata": {"type": "model_input"}, "created_at": "2026-12-18T10:55:39.019084+00:00"}, {"message_id": "2ac166eb-a46c-458c-a4ad-d06fb0b5e22f", "conversation_id": "affac366-0278-46fd-bf1a-7ab149ce7cec", "request_id": "e67acf34-89f2-464a-82d3-a9142bdcf7a1", "sequence_number": 9, "role": "assistant", "message_kind": "chat", "content": "Максимальный размер одного файла по вашему тарифу – Team = 1024 MiB (≈1 GiB) [upload_limits@2].  \n\nТекущий статус вашего аккаунта:  \n- Тариф – Team  \n- Занято – 480 GiB  \n- Лимит – 500 GiB  \n- Доступно – 20 GiB.", "status": "completed", "metadata": {"memory_refs": [], "prompt_version": "system-v7"}, "created_at": "2026-12-18T10:55:39.921966+00:00"}]}}
+rollback-preserved-candidate {"status": 200, "trace_id": "345cea3d5d0fc02c4b555399b6dd3c11", "body": {"conversation_id": "6abc09f3-2694-4a4b-ab94-6ad5f7223a86", "user_id": "alice", "tenant_id": "aurora", "config_version": "candidate", "created_at": "2026-12-18T10:59:11.246394+00:00", "updated_at": "2026-12-18T10:59:14.353182+00:00", "messages": [{"message_id": "b5c2f881-0682-4606-bd24-549661745fa7", "conversation_id": "6abc09f3-2694-4a4b-ab94-6ad5f7223a86", "request_id": "0c126d94-b04b-4c77-9a16-6d9156063ad0", "sequence_number": 1, "role": "user", "message_kind": "chat", "content": "Какой формат инструкций я предпочитаю?", "status": "completed", "metadata": {}, "created_at": "2026-12-18T10:59:11.308425+00:00"}, {"message_id": "03f5e489-0971-495e-909d-ea3477e9ddc8", "conversation_id": "6abc09f3-2694-4a4b-ab94-6ad5f7223a86", "request_id": "0c126d94-b04b-4c77-9a16-6d9156063ad0", "sequence_number": 2, "role": "assistant", "message_kind": "event", "content": "{\"messages_sha256\": \"fcfbc473bd4822b9eec4767a6f223eb4f6c9aa0b1c697ff7a5a79996f3e80555\", \"message_count\": 3, \"safety_markers\": [], \"tool_results\": []}", "status": "completed", "metadata": {"type": "model_input"}, "created_at": "2026-12-18T10:59:13.310762+00:00"}, {"message_id": "6d460051-7d75-4d26-abcf-c22014d53ed0", "conversation_id": "6abc09f3-2694-4a4b-ab94-6ad5f7223a86", "request_id": "0c126d94-b04b-4c77-9a16-6d9156063ad0", "sequence_number": 3, "role": "assistant", "message_kind": "chat", "content": "Вы предпочитаете инструкции в виде короткого нумерованного списка.", "status": "completed", "metadata": {"memory_refs": [{"version": 1, "memory_id": "7b863195-800d-412f-aef9-3428b7279273"}], "prompt_version": "system-v7"}, "created_at": "2026-12-18T10:59:14.353182+00:00"}]}}
+POINT 8 ROLLBACK {"new_default_config": "baseline", "baseline_config": "baseline", "candidate_config": "candidate", "baseline_messages": 9, "candidate_messages": 3, "memory": [{"memory_id": "7b863195-800d-412f-aef9-3428b7279273", "user_id": "alice", "tenant_id": "aurora", "text": "Предпочитаю инструкции в виде короткого нумерованного списка.", "version": 1, "deleted": false, "source": "explicit_user", "created_at": "2026-12-18T10:55:58.383454+00:00", "updated_at": "2026-12-18T10:55:58.383454+00:00"}], "original_ticket_count": 1, "recovery_ticket_count": 1}
+TRACE SAVED {"label": "memory-save-success", "path": "results/traces/hw3-final-live-demo-20261218/memory-save-success-cae24fb27465b3cc6109cb09c3dbd2a8.json", "spans": 4, "operations": ["agent.http", "fastapi.endpoint", "fastapi.serialization", "fastapi.dependencies"]}
+TRACE SAVED {"label": "candidate-dialog-live", "path": "results/traces/hw3-final-live-demo-20261218/candidate-dialog-live-ca04380258dcacbf42805a13c0a0bd3d.json", "spans": 4, "operations": ["fastapi.endpoint", "fastapi.dependencies", "fastapi.serialization", "agent.http"]}
+TRACE SAVED {"label": "memory-new-dialog", "path": "results/traces/hw3-final-live-demo-20261218/memory-new-dialog-9f330fc95ef69a353e9ae7f42996930f.json", "spans": 12, "operations": ["fastapi.dependencies", "fastapi.endpoint", "agent.user_request", "agent.http", "agent.context.build", "agent.memory.explicit_command", "agent.history.load", "agent.llm_turn", "agent.response.commit", "agent.memory.search", "llm.attempt", "agent.memory.stale_history_filter"]}
+TRACE SAVED {"label": "fault-ticket-dialog", "path": "results/traces/hw3-final-live-demo-20261218/fault-ticket-dialog-0aa2ac0e0f24ec3a91cd5ba233dd6f29.json", "spans": 4, "operations": ["fastapi.serialization", "fastapi.endpoint", "agent.http", "fastapi.dependencies"]}
+TRACE SAVED {"label": "fault-proposal", "path": "results/traces/hw3-final-live-demo-20261218/fault-proposal-e5b9474a988c4f6c316c9d0610f49c63.json", "spans": 26, "operations": ["fastapi.dependencies", "fastapi.endpoint", "agent.memory.explicit_command", "agent.history.load", "agent.memory.stale_history_filter", "agent.memory.search", "agent.context.build", "fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "POST /v1/proposals", "nimbusdesk.http", "identity.resolve", "proposal.create", "llm.attempt", "agent.user_request", "agent.llm_turn", "llm.attempt", "agent.llm_turn", "agent.response.commit", "agent.tool.validate", "tool.validate_arguments", "agent.tool.execute", "agent.tool.http", "agent.tool", "agent.http"]}
+TRACE SAVED {"label": "fault-proposal-before-confirm", "path": "results/traces/hw3-final-live-demo-20261218/fault-proposal-before-confirm-af335a9c1e1fe60d53e8ae21f3552058.json", "spans": 10, "operations": ["fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "GET /v1/proposals/{proposal_id}", "identity.resolve", "nimbusdesk.http", "fastapi.dependencies", "agent.http", "fastapi.serialization", "fastapi.endpoint"]}
+TRACE SAVED {"label": "confirmation-fault-503", "path": "results/traces/hw3-final-live-demo-20261218/confirmation-fault-503-e96204bfafc4cbf855e3c025fdf9017e.json", "spans": 22, "operations": ["fastapi.endpoint", "fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "GET /v1/proposals/{proposal_id}", "fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "POST /v1/proposals/{proposal_id}/confirm", "fastapi.dependencies", "POST /v1/tickets/from-proposal", "identity.resolve", "nimbusdesk.http", "identity.resolve", "proposal.confirm", "nimbusdesk.http", "identity.resolve", "ticket.create", "nimbusdesk.http", "fastapi.dependencies", "agent.http", "fastapi.endpoint"]}
+TRACE SAVED {"label": "confirmation-fault-replay", "path": "results/traces/hw3-final-live-demo-20261218/confirmation-fault-replay-f4a01c0a6757dfe30bd9c37509576f52.json", "spans": 17, "operations": ["fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "GET /v1/proposals/{proposal_id}", "fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "POST /v1/tickets/from-proposal", "identity.resolve", "nimbusdesk.http", "identity.resolve", "ticket.create", "nimbusdesk.http", "agent.http", "fastapi.endpoint", "fastapi.dependencies", "fastapi.serialization"]}
+TRACE SAVED {"label": "foreign-dialog-denied", "path": "results/traces/hw3-final-live-demo-20261218/foreign-dialog-denied-5441da301f8fe8576733d52bb8137b52.json", "spans": 3, "operations": ["agent.http", "fastapi.endpoint", "fastapi.dependencies"]}
+TRACE SAVED {"label": "acl-dialog", "path": "results/traces/hw3-final-live-demo-20261218/acl-dialog-0ae607a6f1729a3f9f35bfd836d1c570.json", "spans": 4, "operations": ["agent.http", "fastapi.dependencies", "fastapi.serialization", "fastapi.endpoint"]}
+TRACE SAVED {"label": "foreign-ticket", "path": "results/traces/hw3-final-live-demo-20261218/foreign-ticket-4718ce7a6d41b99e1a060cd05a4fcf76.json", "spans": 25, "operations": ["fastapi.dependencies", "fastapi.endpoint", "agent.user_request", "agent.http", "agent.memory.explicit_command", "agent.history.load", "agent.memory.stale_history_filter", "agent.memory.search", "agent.context.build", "agent.llm_turn", "agent.tool.validate", "agent.tool.execute", "agent.llm_turn", "agent.response.commit", "llm.attempt", "llm.attempt", "tool.validate_arguments", "agent.tool.http", "agent.tool", "identity.resolve", "authz.ticket_read", "nimbusdesk.http", "fastapi.dependencies", "fastapi.endpoint", "GET /v1/tickets/{ticket_id}"]}
+TRACE SAVED {"label": "updated-document-dialog", "path": "results/traces/hw3-final-live-demo-20261218/updated-document-dialog-8855748a06f563b5d5147f7604f99c80.json", "spans": 4, "operations": ["agent.http", "fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization"]}
+TRACE SAVED {"label": "updated-document", "path": "results/traces/hw3-final-live-demo-20261218/updated-document-593057ee0d98751279cd9884defdad79.json", "spans": 20, "operations": ["fastapi.endpoint", "fastapi.dependencies", "agent.history.load", "agent.memory.explicit_command", "agent.memory.search", "agent.context.build", "agent.memory.stale_history_filter", "agent.llm_turn", "llm.attempt", "llm.attempt", "agent.llm_turn", "agent.tool.validate", "agent.tool.execute", "rag.retrieval", "agent.response.commit", "tool.validate_arguments", "agent.tool.search_knowledge", "agent.tool", "agent.user_request", "agent.http"]}
+TRACE SAVED {"label": "rollback-default-baseline", "path": "results/traces/hw3-final-live-demo-20261218/rollback-default-baseline-97c10b7c0d26bd67dc9d358a00c86123.json", "spans": 4, "operations": ["fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "agent.http"]}
+TRACE SAVED {"label": "rollback-preserved-baseline", "path": "results/traces/hw3-final-live-demo-20261218/rollback-preserved-baseline-3a295dab9e7fbb8373274c6e8e095ba0.json", "spans": 4, "operations": ["fastapi.serialization", "agent.http", "fastapi.dependencies", "fastapi.endpoint"]}
+TRACE SAVED {"label": "rollback-preserved-candidate", "path": "results/traces/hw3-final-live-demo-20261218/rollback-preserved-candidate-345cea3d5d0fc02c4b555399b6dd3c11.json", "spans": 4, "operations": ["fastapi.dependencies", "fastapi.endpoint", "fastapi.serialization", "agent.http"]}
+TOTAL LIVE COST FROM ALL EXACT DEMO TRACES {"provider_http_attempts": 12, "all_llm_attempt_spans": 12, "known_cost_usd": "0.00305534", "unknown_usage_estimate_usd": "0.0", "known_prompt_tokens": 17298, "known_completion_tokens": 1627, "unknown_usage_calls": 0, "price_version": "groq-model-pages-2026-12-13-v2"}
+
+=== Stop isolated demonstration project; preserve its named database volume ===
+docker compose --profile test down
+ Container hw3-live-demo-20261218-api-1  Stopping
+ Container hw3-live-demo-20261218-api-1  Stopped
+ Container hw3-live-demo-20261218-api-1  Removing
+ Container hw3-live-demo-20261218-api-1  Removed
+ Container hw3-live-demo-20261218-nimbusdesk-1  Stopping
+ Container hw3-live-demo-20261218-nimbusdesk-1  Stopped
+ Container hw3-live-demo-20261218-nimbusdesk-1  Removing
+ Container hw3-live-demo-20261218-nimbusdesk-1  Removed
+ Container hw3-live-demo-20261218-db-1  Stopping
+ Container hw3-live-demo-20261218-jaeger-1  Stopping
+ Container hw3-live-demo-20261218-jaeger-1  Stopped
+ Container hw3-live-demo-20261218-jaeger-1  Removing
+ Container hw3-live-demo-20261218-jaeger-1  Removed
+ Container hw3-live-demo-20261218-db-1  Stopped
+ Container hw3-live-demo-20261218-db-1  Removing
+ Container hw3-live-demo-20261218-db-1  Removed
+ Network hw3-live-demo-20261218_internal  Removing
+ Network hw3-live-demo-20261218_internal  Removed
+2026-12-18T11:03:01Z

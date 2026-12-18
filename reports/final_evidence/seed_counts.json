@@ -1,0 +1,43 @@
+{
+  "first": {
+    "agent_requests": 0,
+    "alembic_version": 1,
+    "conversations": 0,
+    "document_chunks": 27,
+    "documents": 27,
+    "llm_quota_windows": 0,
+    "memories": 0,
+    "memory_operations": 0,
+    "messages": 0,
+    "nimbus_accounts": 2,
+    "nimbus_fault_events": 0,
+    "nimbus_idempotency": 0,
+    "nimbus_identities": 4,
+    "nimbus_proposal_idempotency": 0,
+    "nimbus_proposals": 0,
+    "nimbus_service_statuses": 6,
+    "nimbus_tickets": 3,
+    "users": 4
+  },
+  "second": {
+    "agent_requests": 0,
+    "alembic_version": 1,
+    "conversations": 0,
+    "document_chunks": 27,
+    "documents": 27,
+    "llm_quota_windows": 0,
+    "memories": 0,
+    "memory_operations": 0,
+    "messages": 0,
+    "nimbus_accounts": 2,
+    "nimbus_fault_events": 0,
+    "nimbus_idempotency": 0,
+    "nimbus_identities": 4,
+    "nimbus_proposal_idempotency": 0,
+    "nimbus_proposals": 0,
+    "nimbus_service_statuses": 6,
+    "nimbus_tickets": 3,
+    "users": 4
+  },
+  "identical": true
+}

@@ -1,0 +1,12 @@
+attempt_index,request_id,trace_id,server_status,error_code,provider_http_statuses,provider_http_attempts,client_sse_record_saved,trace_export_status
+0,95d7b3be-f93e-4328-935b-186c290d655f,67c07086f60e0b4eba2ec4a5957d5861,failed,ProviderError,401,1,false,PASS
+1,0b30f34c-6855-49ef-90cd-7164d672c7e2,5a8cc9c223330cb4e5d03810348a0e00,failed,ProviderError,401,1,true,PASS
+1,bf1bf2a5-542b-4c9b-9dd5-3b81fc91e050,5a8cc9c223330cb4e5d03810348a0e00,failed,ProviderError,401,1,true,PASS
+2,d081792e-d43b-4c6f-ba51-9a4fb4c9a19b,3ef27c513ce16dee4250a0740aed2057,failed,ProviderError,401,1,false,PASS
+3,7bb07af5-e69d-425d-90f9-388d67d0e58f,8207d8dd5fa17a5afe4d18f0e494a3e4,failed,ProviderError,401,1,true,PASS
+4,3d9a4228-142b-47fc-9f9b-dfa6fcf471e3,45d2a8db58b48fae29c36da7700508e8,failed,QuotaExceeded,,0,false,PASS
+5,2415801f-a444-4527-8152-3b5cd046c2c5,41f57f40aa89cbdc3f0f891c39833aa9,failed,QuotaExceeded,,0,false,PASS
+6,d3b014bc-ff2d-4293-b123-8e73d67e6194,4a0e58d58445d387af1b95355a0af357,cancelled,cancelled,,0,false,PASS
+7,9168dfea-4280-4d72-8f4c-505e95b05475,f67e08a9697fba8c734b460fb7a2c646,cancelled,cancelled,,0,false,PASS
+8,2ecbce57-f5cd-404a-9417-cc3cb47921a5,b671a6d0feb90e69e49ee30f71a6d7d4,cancelled,cancelled,,0,false,PASS
+9,2de2fb6b-b34c-4b37-a301-3909ce69a59f,21b8a44017e737fc54fefbcf89c29523,cancelled,cancelled,,0,false,PASS

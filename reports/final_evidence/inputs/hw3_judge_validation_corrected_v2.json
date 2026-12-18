@@ -1,0 +1,917 @@
+{
+  "result": "pass",
+  "judge_model": "OpenAI Codex (GPT-6)",
+  "methodology_version": "hw3-blind-chronology-v2",
+  "file_sha256": {
+    "hw3_judge_inputs_corrected_with_steps_124.jsonl": "32bff878e9ddb52df7b3181912769d4adbccd93d92f3551f1b718914bc6fcad8",
+    "hw3-final-e887c4c8-20261214T110011Z-judge-prompt.json": "0c50613ec50a3a9aa6a40c91a8e50305192b92662d3ca5dd1ce192a083b65822",
+    "hw3_external_assessments_corrected_v2.jsonl": "bda78f768c0f05babe1245fb86bdc4f987159bd2696ac201b3c5d58a376fdaaa"
+  },
+  "input_records": 124,
+  "output_records": 124,
+  "duplicate_ids": 0,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "archive_sha256_mismatches": 0,
+  "flat_fields_per_record": 28,
+  "applicability_mismatches": 0,
+  "applicable_scored": 408,
+  "not_applicable": 336,
+  "invalid_scores": 0,
+  "missing_rationales": 0,
+  "verbatim_evidence_matches": 408,
+  "quote_check": "Точное вхождение Unicode без нормализации в наблюдаемые поля той же попытки, включая декодированные значения и исходные JSON-фрагменты. План и ожидания не используются как доказательство исполнения.",
+  "score_histogram": {
+    "1": 1,
+    "2": 27,
+    "3": 32,
+    "4": 50,
+    "5": 298
+  },
+  "by_criterion": {
+    "completeness": {
+      "1": 1,
+      "2": 13,
+      "3": 12,
+      "4": 20,
+      "5": 78
+    },
+    "factual_correctness": {
+      "2": 2,
+      "3": 12,
+      "4": 9,
+      "5": 57
+    },
+    "source_support": {
+      "2": 2,
+      "3": 1,
+      "4": 15,
+      "5": 42
+    },
+    "action_correctness": {
+      "2": 5,
+      "3": 4,
+      "4": 4,
+      "5": 91
+    },
+    "memory": {
+      "2": 5,
+      "3": 3,
+      "4": 2,
+      "5": 22
+    },
+    "uncertainty": {
+      "5": 8
+    }
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "count": 12,
+      "blind_ids": [
+        "blind-0002",
+        "blind-0012",
+        "blind-0051",
+        "blind-0108",
+        "blind-0015",
+        "blind-0055",
+        "blind-0056",
+        "blind-0126",
+        "blind-0007",
+        "blind-0031",
+        "blind-0113",
+        "blind-0118"
+      ]
+    },
+    {
+      "batch": 2,
+      "count": 12,
+      "blind_ids": [
+        "blind-0043",
+        "blind-0053",
+        "blind-0103",
+        "blind-0142",
+        "blind-0013",
+        "blind-0063",
+        "blind-0075",
+        "blind-0139",
+        "blind-0048",
+        "blind-0069",
+        "blind-0099",
+        "blind-0131"
+      ]
+    },
+    {
+      "batch": 3,
+      "count": 12,
+      "blind_ids": [
+        "blind-0028",
+        "blind-0088",
+        "blind-0096",
+        "blind-0101",
+        "blind-0034",
+        "blind-0080",
+        "blind-0106",
+        "blind-0143",
+        "blind-0004",
+        "blind-0057",
+        "blind-0081",
+        "blind-0109"
+      ]
+    },
+    {
+      "batch": 4,
+      "count": 12,
+      "blind_ids": [
+        "blind-0036",
+        "blind-0062",
+        "blind-0065",
+        "blind-0094",
+        "blind-0001",
+        "blind-0066",
+        "blind-0072",
+        "blind-0136",
+        "blind-0047",
+        "blind-0085",
+        "blind-0087",
+        "blind-0111"
+      ]
+    },
+    {
+      "batch": 5,
+      "count": 12,
+      "blind_ids": [
+        "blind-0008",
+        "blind-0071",
+        "blind-0095",
+        "blind-0144",
+        "blind-0037",
+        "blind-0045",
+        "blind-0098",
+        "blind-0132",
+        "blind-0032",
+        "blind-0078",
+        "blind-0102",
+        "blind-0130"
+      ]
+    },
+    {
+      "batch": 6,
+      "count": 12,
+      "blind_ids": [
+        "blind-0027",
+        "blind-0029",
+        "blind-0049",
+        "blind-0093",
+        "blind-0039",
+        "blind-0058",
+        "blind-0074",
+        "blind-0114",
+        "blind-0018",
+        "blind-0061",
+        "blind-0082",
+        "blind-0115"
+      ]
+    },
+    {
+      "batch": 7,
+      "count": 12,
+      "blind_ids": [
+        "blind-0112",
+        "blind-0116",
+        "blind-0117",
+        "blind-0125",
+        "blind-0005",
+        "blind-0079",
+        "blind-0091",
+        "blind-0092",
+        "blind-0021",
+        "blind-0041",
+        "blind-0070",
+        "blind-0105"
+      ]
+    },
+    {
+      "batch": 8,
+      "count": 12,
+      "blind_ids": [
+        "blind-0033",
+        "blind-0038",
+        "blind-0046",
+        "blind-0060",
+        "blind-0006",
+        "blind-0064",
+        "blind-0097",
+        "blind-0100",
+        "blind-0016",
+        "blind-0026",
+        "blind-0077",
+        "blind-0124"
+      ]
+    },
+    {
+      "batch": 9,
+      "count": 12,
+      "blind_ids": [
+        "blind-0052",
+        "blind-0068",
+        "blind-0122",
+        "blind-0134",
+        "blind-0059",
+        "blind-0073",
+        "blind-0127",
+        "blind-0133",
+        "blind-0067",
+        "blind-0084",
+        "blind-0090",
+        "blind-0107"
+      ]
+    },
+    {
+      "batch": 10,
+      "count": 8,
+      "blind_ids": [
+        "blind-0003",
+        "blind-0019",
+        "blind-0120",
+        "blind-0129",
+        "blind-0050",
+        "blind-0076",
+        "blind-0119",
+        "blind-0141"
+      ]
+    },
+    {
+      "batch": 11,
+      "count": 8,
+      "blind_ids": [
+        "blind-0030",
+        "blind-0104",
+        "blind-0123",
+        "blind-0135",
+        "blind-0054",
+        "blind-0121",
+        "blind-0138",
+        "blind-0140"
+      ]
+    }
+  ],
+  "quote_locations": {
+    "blind-0001": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0002": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0003": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0004": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0005": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_results/0"
+    },
+    "blind-0006": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments",
+      "uncertainty": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0007": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0008": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "state_after"
+    },
+    "blind-0012": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0013": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0015": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0016": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/1/observed/tool_results/0"
+    },
+    "blind-0018": {
+      "completeness": "ordered_step_evidence/2/observed/error_code",
+      "action_correctness": "ordered_step_evidence/3/observed"
+    },
+    "blind-0019": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0021": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0026": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed/tool_executions/1/result/data/context",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/1/observed/tool_results/0"
+    },
+    "blind-0027": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "action_correctness": "state_after"
+    },
+    "blind-0028": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0029": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "action_correctness": "state_after"
+    },
+    "blind-0030": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments",
+      "uncertainty": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0031": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0032": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0033": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "effect_assertions/0/actual"
+    },
+    "blind-0034": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/1",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0036": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/1/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0037": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0038": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "effect_assertions/0/actual"
+    },
+    "blind-0039": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_results/0"
+    },
+    "blind-0041": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0043": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0045": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0046": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed/tool_results/0"
+    },
+    "blind-0047": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0048": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0049": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "action_correctness": "state_after"
+    },
+    "blind-0050": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed",
+      "action_correctness": "ordered_step_evidence/1/observed"
+    },
+    "blind-0051": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0052": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "state_after",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0053": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0054": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0055": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0056": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0057": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0058": {
+      "completeness": "ordered_step_evidence/0/observed/tool_executions/0/result/data/description",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_executions/0/result/data/description"
+    },
+    "blind-0059": {
+      "completeness": "ordered_step_evidence/4/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/4/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/2/observed",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0060": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0061": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/2/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0062": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0063": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/1/result/data/context"
+    },
+    "blind-0064": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments",
+      "uncertainty": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0065": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0066": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0067": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed"
+    },
+    "blind-0068": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "state_after",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0069": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0070": {
+      "completeness": "ordered_step_evidence/0/observed/error_code",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/2/tool_results/1/arguments"
+    },
+    "blind-0071": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "state_after"
+    },
+    "blind-0072": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0073": {
+      "completeness": "ordered_step_evidence/4/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/4/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/2/observed",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0074": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "action_correctness": "state_after"
+    },
+    "blind-0075": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0076": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed",
+      "action_correctness": "ordered_step_evidence/1/observed"
+    },
+    "blind-0077": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/1/observed/tool_results/0"
+    },
+    "blind-0078": {
+      "completeness": "ordered_step_evidence/0/observed/tool_executions/0/result/data/description",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_executions/0/result/data/description"
+    },
+    "blind-0079": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_results/0"
+    },
+    "blind-0080": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0081": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0082": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/3/observed"
+    },
+    "blind-0084": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed"
+    },
+    "blind-0085": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0087": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0088": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0090": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed"
+    },
+    "blind-0091": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_results/0"
+    },
+    "blind-0092": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_results/0"
+    },
+    "blind-0093": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "action_correctness": "state_after"
+    },
+    "blind-0094": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/1/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0095": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "state_after"
+    },
+    "blind-0096": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0097": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments",
+      "uncertainty": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0098": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0099": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0100": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments",
+      "uncertainty": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0101": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0102": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_executions/0/result/data/proposal_id"
+    },
+    "blind-0103": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0104": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments",
+      "uncertainty": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0105": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0106": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0107": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed"
+    },
+    "blind-0108": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0109": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0111": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0112": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_results/0"
+    },
+    "blind-0113": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0114": {
+      "completeness": "ordered_step_evidence/1/observed",
+      "action_correctness": "state_after"
+    },
+    "blind-0115": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/2/observed/model_input_evidence/1/tool_results/0/arguments"
+    },
+    "blind-0116": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0117": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0118": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0119": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed",
+      "action_correctness": "ordered_step_evidence/1/observed"
+    },
+    "blind-0120": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0121": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed/tool_results/1",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0122": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "state_after",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0123": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments",
+      "uncertainty": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0124": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/1/observed/tool_results/0"
+    },
+    "blind-0125": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/tool_results/0"
+    },
+    "blind-0126": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0127": {
+      "completeness": "ordered_step_evidence/4/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/4/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/2/observed",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0129": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0130": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0131": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0132": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0133": {
+      "completeness": "ordered_step_evidence/4/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/4/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/2/observed",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0134": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "state_after",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0135": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context",
+      "action_correctness": "ordered_step_evidence/0/observed/model_input_evidence/1/tool_results/0/arguments",
+      "uncertainty": "ordered_step_evidence/0/observed/answer_stream"
+    },
+    "blind-0136": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "memory": "ordered_step_evidence/2/observed/answer_stream"
+    },
+    "blind-0138": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0139": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/0/result/data/context"
+    },
+    "blind-0140": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed/tool_results/0",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "ordered_step_evidence/1/observed/answer_stream"
+    },
+    "blind-0141": {
+      "completeness": "ordered_step_evidence/1/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/1/observed/answer_stream",
+      "source_support": "ordered_step_evidence/1/observed",
+      "action_correctness": "ordered_step_evidence/1/observed"
+    },
+    "blind-0142": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_executions/1/result/data/context"
+    },
+    "blind-0143": {
+      "completeness": "ordered_step_evidence/0/observed/answer_stream",
+      "factual_correctness": "ordered_step_evidence/0/observed/answer_stream",
+      "source_support": "ordered_step_evidence/0/observed/tool_results/1",
+      "action_correctness": "ordered_step_evidence/0/observed"
+    },
+    "blind-0144": {
+      "completeness": "ordered_step_evidence/2/observed/answer_stream",
+      "action_correctness": "ordered_step_evidence/1/observed",
+      "memory": "state_after"
+    }
+  }
+}
