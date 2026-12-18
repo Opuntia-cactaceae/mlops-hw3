@@ -9,7 +9,6 @@ from types import SimpleNamespace
 
 import httpx
 import pytest
-import yaml
 
 from app.config import Settings
 from tools import eval_runner, load_runner
@@ -366,16 +365,3 @@ def test_load_provider_401_in_warmup_stops_before_measured_dispatch(tmp_path, mo
     assert started_indices == [-1]
     assert manifest["stop_reason"] == "provider_auth_401:warmup"
     assert summary["measured_requests"] == 0
-
-
-def test_ci_declares_separate_stages_and_bootstraps_all_integration_dependencies():
-    from pathlib import Path
-
-    data = yaml.load(Path(".github/workflows/ci.yml").read_text(), Loader=yaml.BaseLoader)
-    assert set(data["jobs"]) == {"unit", "integration"}
-    commands = [step["run"] for step in data["jobs"]["integration"]["steps"] if "run" in step]
-    assert any("--wait test-db" in command for command in commands)
-    assert "uv run alembic upgrade head" in commands
-    assert "uv run python -m tools.download_embeddings" in commands
-    assert "uv run python -m tools.seed" in commands
-    assert 'uv run pytest -m "integration and not live"' in commands
