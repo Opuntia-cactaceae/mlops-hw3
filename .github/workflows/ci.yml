@@ -1,0 +1,48 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run pytest -m "not integration and not live"
+
+  integration:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: postgresql+psycopg://mlops:mlops@localhost:15433/mlops_hw3_test
+      LLM_QUOTA_DATABASE_URL: ""
+      LLM_PROVIDER: mock
+      LLM_ALLOW_LIVE: "false"
+      LLM_API_KEY: ""
+      GROQ_API_KEY: ""
+      OTEL_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: uv sync --locked
+      - run: docker compose --profile test up -d --wait test-db
+      - run: uv run alembic upgrade head
+      - run: uv run python -m tools.download_embeddings
+      - run: uv run python -m tools.seed
+      - run: uv run pytest -m "integration and not live"
+      - if: always()
+        run: docker compose --profile test stop test-db

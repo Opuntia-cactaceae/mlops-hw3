@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-12-15T15:06:48.056882+00:00",
+  "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c8r1",
+  "expected_instrumentation_fingerprint": "ef3531b5f28e017f68d734cadcf94a84bf85b833e5fce67bd0db3127b55e2c1c",
+  "actual_instrumentation_fingerprint": "ef3531b5f28e017f68d734cadcf94a84bf85b833e5fce67bd0db3127b55e2c1c",
+  "expected_config_sha256": "481d054b9327a81e0090dc1db5da48053d999e7bfc9e83053503f5ce5bb62b89",
+  "actual_config_sha256": "481d054b9327a81e0090dc1db5da48053d999e7bfc9e83053503f5ce5bb62b89",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "reasoning_effort": "low",
+  "compose_resolved_key_present": true,
+  "api_container_key_matches_compose": false,
+  "groq_get_models_status": 403,
+  "groq_safe_rate_limit_headers": {},
+  "groq_probe_error_type": null,
+  "running_services": [
+    "api",
+    "db",
+    "jaeger",
+    "nimbusdesk",
+    "test-db"
+  ],
+  "missing_required_services": [],
+  "database_pre_reset": {
+    "database": "mlops_hw3_test",
+    "request_status_counts": {
+      "completed": 4,
+      "failed": 27
+    },
+    "running_requests": 0,
+    "quota_windows": [
+      {
+        "window_start": "2026-12-15T00:00:00+00:00",
+        "requests_used": 93,
+        "tokens_used": 135008
+      },
+      {
+        "window_start": "2026-12-14T00:00:00+00:00",
+        "requests_used": 34,
+        "tokens_used": 49379
+      }
+    ]
+  },
+  "database_read_error_type": null,
+  "experiment_checkpoint_guard": "clear",
+  "admin_ledger_reset_performed": false,
+  "elapsed_minutes_since_c4r3_completion": 55.44,
+  "minute_window_wait_elapsed_before_series": true
+}

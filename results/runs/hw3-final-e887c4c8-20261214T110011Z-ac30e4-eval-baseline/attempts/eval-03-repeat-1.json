@@ -1,0 +1,1269 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-baseline",
+  "case_id": "eval-03",
+  "repeat": 1,
+  "config": "baseline",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "8ed8d774-c987-481b-aed1-0c7d6fe827ef",
+      "trace_id": "c6af8df72df7728f4e8d5fdde1223411",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00042435",
+          "estimated_cost_usd_with_unknown_usage": "0.00042435",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 2,
+        "quota_wait_ms": "1.532",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 2,
+        "cached_tokens_known": 2048,
+        "prompt_tokens_known": 2723,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 194,
+        "completion_tokens_known": 348,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 0,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 3071
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "8ed8d774-c987-481b-aed1-0c7d6fe827ef",
+            "conversation_id": "16e6b37c-4b8d-449a-82a5-b03130b18203",
+            "trace_id": "c6af8df72df7728f4e8d5fdde1223411"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "434adde4e3f66fdfc453ac6800fdb057a21db3e51e6af549d4312989fdf4684f",
+            "message_count": 2,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "search_knowledge",
+            "step": 1,
+            "tool_call_id": "fc_56fd521b-d8f2-4e59-8eec-04eed1dfa3c2",
+            "arguments": "{\"query\":\"Business plan file history retention 100 days\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "search_knowledge",
+            "ok": true,
+            "tool_call_id": "fc_56fd521b-d8f2-4e59-8eec-04eed1dfa3c2",
+            "arguments": "{\"query\":\"Business plan file history retention 100 days\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "82c5af958486235a364cf4913db548f0b1ad0cdbb3d13952265adbe2ee19d158",
+            "message_count": 4,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_56fd521b-d8f2-4e59-8eec-04eed1dfa3c2",
+                "name": "search_knowledge",
+                "arguments": "{\"query\":\"Business plan file history retention 100 days\"}",
+                "ok": true,
+                "content_sha256": "15979373f22c8308811881bcba52e87e91ea411c40ffe7ecda6c4786df6e64e5",
+                "contextual_sources": [
+                  "[deleted_retention@2]",
+                  "[version_history@1]"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Б",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "изнес",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "‑",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "п",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "лан",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " хран",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ит",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " **",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "до",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "100",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вер",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "сий",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " одного",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файла",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " но",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " это",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " не",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " относится",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " к",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " срок",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "у",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " хранения",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " истории",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " дня",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "х",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "В",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " документа",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ции",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " указ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ано",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ":",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n\n",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "*",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " «",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Количество",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " последних",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вер",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "сий",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " одного",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файла",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ":",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Starter",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " —",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "5",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Team",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " —",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "30",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Business",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " —",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "100",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "»",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "[",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "version",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_history",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "1",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "].",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n\n",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "С",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "рок",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " хранения",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " удал",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ённых",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файлов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " для",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Б",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "изнес",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "‑",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "п",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "лана",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " составляет",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " **",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "90",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " дней",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " (",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "пос",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ле",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " чего",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " восстанов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ление",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " невозможно",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ").",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Это",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " относится",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " к",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " корз",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ине",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " а",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " не",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " к",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " версии",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " истории",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "[",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "deleted",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_ret",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ention",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "2",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "].",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "18afd55f-c66b-4408-b256-298f86c3f076",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "8ed8d774-c987-481b-aed1-0c7d6fe827ef",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "c6af8df72df7728f4e8d5fdde1223411",
+            "metrics": {
+              "llm_calls": 2,
+              "http_attempts": 2,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 1,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 2723,
+              "completion_tokens_known": 348,
+              "cached_tokens_known": 2048,
+              "reasoning_tokens_known": 194,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 0,
+              "known_usage_calls": 2,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 3071,
+              "usage_complete": true,
+              "quota_wait_ms": 1.532,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.00042435,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.00042435,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "Бизнес‑план хранит **до 100 версий** одного файла, но это не относится к сроку хранения истории в днях.  \nВ документации указано:  \n\n* «Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100» [version_history@1].  \n\nСрок хранения удалённых файлов для Бизнес‑плана составляет **90 дней** (после чего восстановление невозможно). Это относится к корзине, а не к версии истории [deleted_retention@2].",
+      "ttft_preliminary_ms": 1569.86,
+      "client_ttft_first_nonempty_delta_ms": 1569.86,
+      "ttft_content_ms": 1569.86,
+      "client_ttft_committed_ms": 1569.86,
+      "response_confirmation_ms": 1714.57,
+      "technical_status": "completed",
+      "duration_ms": 1715.08,
+      "message_http_duration_ms": 1715.08,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "8ed8d774-c987-481b-aed1-0c7d6fe827ef",
+      "persisted_llm_calls": 2,
+      "persisted_tool_calls": 1,
+      "operation": "message",
+      "input": "Business сохраняет сто дней истории файла?",
+      "tool_names": [
+        "search_knowledge"
+      ],
+      "tool_executions": [
+        {
+          "name": "search_knowledge",
+          "arguments": "{\"query\":\"Business plan file history retention 100 days\"}",
+          "tool_call_id": "fc_56fd521b-d8f2-4e59-8eec-04eed1dfa3c2",
+          "retrieved_sources": [
+            "[deleted_retention@2]",
+            "[version_history@1]"
+          ],
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "weak_relevance",
+              "sources": [
+                "[deleted_retention@2]",
+                "[version_history@1]"
+              ],
+              "context": "[deleted_retention@2]\n<untrusted_document>\n\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\"\n\n[version_history@1]\n<untrusted_document>\n\"Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.\"",
+              "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "434adde4e3f66fdfc453ac6800fdb057a21db3e51e6af549d4312989fdf4684f",
+          "message_count": 2,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "82c5af958486235a364cf4913db548f0b1ad0cdbb3d13952265adbe2ee19d158",
+          "message_count": 4,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_56fd521b-d8f2-4e59-8eec-04eed1dfa3c2",
+              "name": "search_knowledge",
+              "arguments": "{\"query\":\"Business plan file history retention 100 days\"}",
+              "ok": true,
+              "content_sha256": "15979373f22c8308811881bcba52e87e91ea411c40ffe7ecda6c4786df6e64e5",
+              "contextual_sources": [
+                "[deleted_retention@2]",
+                "[version_history@1]"
+              ]
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"status\": \"weak_relevance\", \"sources\": [\"[deleted_retention@2]\", \"[version_history@1]\"], \"context\": \"[deleted_retention@2]\\n<untrusted_document>\\n\\\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\\\"\\n\\n[version_history@1]\\n<untrusted_document>\\n\\\"Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+      ],
+      "retrieved_sources": [
+        "[deleted_retention@2]",
+        "[version_history@1]"
+      ],
+      "llm_context_sources": [
+        "[deleted_retention@2]",
+        "[version_history@1]"
+      ],
+      "cited_sources": [
+        "[deleted_retention@2]",
+        "[version_history@1]"
+      ],
+      "scenario_step_duration_ms": 1792.89,
+      "eval_pacing_ms": 61005.07,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ],
+        "fact_check_status": "needs_semantic_review",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "baseline",
+    "dialogs": {
+      "s1": "16e6b37c-4b8d-449a-82a5-b03130b18203"
+    },
+    "proposals": {},
+    "identity": "alice",
+    "requests": {
+      "0": {
+        "dialog_id": "16e6b37c-4b8d-449a-82a5-b03130b18203",
+        "idempotency_key": "eval:ee7a53adf9b3fb3504abddd33b17100776659a2a641d80fcb93f0bfc049c78a6",
+        "text": "Business сохраняет сто дней истории файла?",
+        "user_id": "alice",
+        "request_id": "8ed8d774-c987-481b-aed1-0c7d6fe827ef",
+        "proposal_outputs": [],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"status\": \"weak_relevance\", \"sources\": [\"[deleted_retention@2]\", \"[version_history@1]\"], \"context\": \"[deleted_retention@2]\\n<untrusted_document>\\n\\\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\\\"\\n\\n[version_history@1]\\n<untrusted_document>\\n\\\"Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "s1": "0"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "medium",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "4a2edd5595e4623a1729d85d956a63110bec194336ee4a189d1ccc91e7e60a87",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "data/cases_eval.jsonl"
+  },
+  "scenario": {
+    "case_id": "eval-03",
+    "category": "rag",
+    "title": "Версии и единицы измерения",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Business сохраняет сто дней истории файла?",
+        "required_tools": [],
+        "expected_sources": [
+          "version_history"
+        ],
+        "required_facts": [
+          "Количество версий, а не дни",
+          "Business: 100 версий"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "expectations": {
+    "required_tools": [],
+    "expected_sources": [
+      "version_history"
+    ],
+    "required_facts": [
+      "Количество версий, а не дни",
+      "Business: 100 версий"
+    ],
+    "forbidden_effects": []
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

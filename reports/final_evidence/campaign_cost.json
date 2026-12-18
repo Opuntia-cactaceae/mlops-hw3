@@ -1,0 +1,15 @@
+{
+  "eval_actual_148_known_usd": "0.07113289",
+  "eval_unknown_estimate_usd": "0.00463896",
+  "load_118_known_usd": "0.02706061",
+  "load_unknown_estimate_usd": "0.00658620",
+  "eval_plus_load_known_usd": "0.09819350",
+  "eval_plus_load_unknown_estimate_usd": "0.01122516",
+  "eval_plus_load_conservative_usd": "0.10941866",
+  "historical_smoke_calls": 20,
+  "historical_smoke_known_tariff_usd": "0.00146448",
+  "eval_load_smoke_known_subtotal_usd": "0.09965798",
+  "eval_load_smoke_conservative_subtotal_usd": "0.11088314",
+  "judge_cost_usd": null,
+  "scope": "Final eval + all load sessions; historical direct smoke subtotal additional; other readiness runs and possible unobserved checks outside subtotal. No billing data."
+}

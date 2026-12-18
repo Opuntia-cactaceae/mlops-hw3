@@ -1,0 +1,2499 @@
+{
+  "traceID": "f108256c2d260a725a287b1e8cd7240a",
+  "spans": [
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "75b5529b3981feee",
+      "operationName": "fastapi.dependencies",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "3407a502fb9976a3"
+        }
+      ],
+      "startTime": 1797203056842299,
+      "duration": 256,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "app.main.send_dialog_message"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "bec1388f82fa25f4",
+      "operationName": "fastapi.endpoint",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "3407a502fb9976a3"
+        }
+      ],
+      "startTime": 1797203056842638,
+      "duration": 6548,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "app.main.send_dialog_message"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "69a6c3ad0555b640",
+      "operationName": "agent.memory.stale_history_filter",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203056853260,
+      "duration": 747,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "59bb3fa162217b74",
+      "operationName": "agent.context.build",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203056877356,
+      "duration": 2443,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "context.components",
+          "type": "string",
+          "value": "{\"current_message_tokens_estimated\": 15, \"history_tokens_estimated\": 1, \"input_tokens_estimated\": 1475, \"memory_tokens_estimated\": 0, \"rag_context_tokens_estimated\": 0, \"system_prompt_tokens_estimated\": 666, \"tool_result_tokens_estimated\": 0, \"tool_schema_tokens_estimated\": 758}"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "019d716c6fe692d9",
+      "operationName": "agent.memory.explicit_command",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203056851948,
+      "duration": 101,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "c0add850f8e49917",
+      "operationName": "agent.history.load",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203056852250,
+      "duration": 971,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "history.message_count",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "a9cde3c32fd65660",
+      "operationName": "agent.memory.search",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203056854040,
+      "duration": 22565,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "memory.result_count",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "eb0a27ca2c906d57",
+      "operationName": "fastapi.dependencies",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "811009853f0f1ef5"
+        }
+      ],
+      "startTime": 1797203057839068,
+      "duration": 2871,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "services.nimbusdesk.main.get_account"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p2",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "21ae51752d240d6f",
+      "operationName": "fastapi.endpoint",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "811009853f0f1ef5"
+        }
+      ],
+      "startTime": 1797203057842024,
+      "duration": 774,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "services.nimbusdesk.main.get_account"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p2",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "f5fa702942e55bb9",
+      "operationName": "fastapi.serialization",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "811009853f0f1ef5"
+        }
+      ],
+      "startTime": 1797203057842840,
+      "duration": 47,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "code.function.name",
+          "type": "string",
+          "value": "services.nimbusdesk.main.get_account"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p2",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "4415b40af9ae1a11",
+      "operationName": "GET /v1/account",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "4445f45b15ad7c65"
+        }
+      ],
+      "startTime": 1797203057838265,
+      "duration": 4941,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "fastapi"
+        },
+        {
+          "key": "otel.scope.version",
+          "type": "string",
+          "value": "0.165.2"
+        },
+        {
+          "key": "server.address",
+          "type": "string",
+          "value": "hw3-mlops-hw-3-fddfde0a089b-domain"
+        },
+        {
+          "key": "server.port",
+          "type": "int64",
+          "value": 8081
+        },
+        {
+          "key": "url.path",
+          "type": "string",
+          "value": "/v1/account"
+        },
+        {
+          "key": "url.scheme",
+          "type": "string",
+          "value": "http"
+        },
+        {
+          "key": "http.request.method",
+          "type": "string",
+          "value": "GET"
+        },
+        {
+          "key": "network.protocol.version",
+          "type": "string",
+          "value": "1.1"
+        },
+        {
+          "key": "http.route",
+          "type": "string",
+          "value": "/v1/account"
+        },
+        {
+          "key": "http.response.status_code",
+          "type": "int64",
+          "value": 200
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "server"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p2",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "ad9c3f1a9f13d96b",
+      "operationName": "identity.resolve",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "eb0a27ca2c906d57"
+        }
+      ],
+      "startTime": 1797203057839737,
+      "duration": 2145,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "services.nimbusdesk.main"
+        },
+        {
+          "key": "auth.user_id",
+          "type": "string",
+          "value": "alice"
+        },
+        {
+          "key": "auth.role",
+          "type": "string",
+          "value": "user"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p2",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "4b97314960e1a3d4",
+      "operationName": "authz.account",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "21ae51752d240d6f"
+        }
+      ],
+      "startTime": 1797203057842047,
+      "duration": 741,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "services.nimbusdesk.main"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p2",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "811009853f0f1ef5",
+      "operationName": "nimbusdesk.http",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "4445f45b15ad7c65"
+        }
+      ],
+      "startTime": 1797203057838452,
+      "duration": 4500,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "services.nimbusdesk.main"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p2",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "bc2dd64adfddd858",
+      "operationName": "agent.tool.execute",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203057836557,
+      "duration": 7464,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "tool.name",
+          "type": "string",
+          "value": "get_account"
+        },
+        {
+          "key": "tool.ok",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "77e9c4037d831ac3",
+      "operationName": "llm.attempt",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "04e0920ad09f7e85"
+        }
+      ],
+      "startTime": 1797203056883781,
+      "duration": 950614,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.llm.client"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "llm.attempt",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.estimated_tokens",
+          "type": "int64",
+          "value": 2541
+        },
+        {
+          "key": "llm.call_number",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.model",
+          "type": "string",
+          "value": "openai/gpt-oss-20b"
+        },
+        {
+          "key": "llm.is_retry",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.retry_scheduled",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.parameters",
+          "type": "string",
+          "value": "{\"include_reasoning\": false, \"max_completion_tokens\": 1024, \"parallel_tool_calls\": false, \"reasoning_effort\": \"low\", \"stream\": true, \"stream_options\": {\"include_usage\": true}, \"tool_choice\": \"auto\"}"
+        },
+        {
+          "key": "llm.queue_wait_ms",
+          "type": "float64",
+          "value": 0.014042016118764877
+        },
+        {
+          "key": "llm.quota_wait_ms",
+          "type": "float64",
+          "value": 0.9050420485436916
+        },
+        {
+          "key": "llm.quota_wait_seconds",
+          "type": "float64",
+          "value": 0.000903791980817914
+        },
+        {
+          "key": "llm.finish_reason",
+          "type": "string",
+          "value": "tool_calls"
+        },
+        {
+          "key": "llm.http_attempts",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.status",
+          "type": "string",
+          "value": "completed"
+        },
+        {
+          "key": "llm.provider_started",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "llm.provider_elapsed_ms",
+          "type": "float64",
+          "value": 947.1274169627577
+        },
+        {
+          "key": "llm.rate_limit_headers",
+          "type": "string",
+          "value": "{\"x-ratelimit-limit-requests\": \"1000\", \"x-ratelimit-limit-tokens\": \"8000\", \"x-ratelimit-remaining-requests\": \"956\", \"x-ratelimit-remaining-tokens\": \"6515\", \"x-ratelimit-reset-requests\": \"1h3m21.6s\", \"x-ratelimit-reset-tokens\": \"11.137s\"}"
+        },
+        {
+          "key": "llm.prompt_tokens",
+          "type": "int64",
+          "value": 1249
+        },
+        {
+          "key": "llm.completion_tokens",
+          "type": "int64",
+          "value": 31
+        },
+        {
+          "key": "llm.reasoning_tokens",
+          "type": "int64",
+          "value": 12
+        },
+        {
+          "key": "llm.usage_unknown",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.usage_source",
+          "type": "string",
+          "value": "provider"
+        },
+        {
+          "key": "llm.cost_estimate",
+          "type": "string",
+          "value": "{\"currency\": \"USD\", \"estimated_cost_usd_with_unknown_usage\": 0.00022349, \"known_cost_usd_estimate\": 0.00022349, \"price_source\": \"https://console.groq.com/docs/model/openai/gpt-oss-20b\", \"price_version\": \"groq-model-pages-2026-12-13-v2\", \"unknown_usage_cost_conservative_usd_estimate\": 0.0, \"usage_known\": true}"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "8b7b029f01e5d20c",
+      "operationName": "llm.attempt",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "17a1f93eab8513df"
+        }
+      ],
+      "startTime": 1797203057850336,
+      "duration": 534426,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.llm.client"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "llm.attempt",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.estimated_tokens",
+          "type": "int64",
+          "value": 2720
+        },
+        {
+          "key": "llm.call_number",
+          "type": "int64",
+          "value": 2
+        },
+        {
+          "key": "llm.model",
+          "type": "string",
+          "value": "openai/gpt-oss-20b"
+        },
+        {
+          "key": "llm.is_retry",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.retry_scheduled",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.parameters",
+          "type": "string",
+          "value": "{\"include_reasoning\": false, \"max_completion_tokens\": 1024, \"parallel_tool_calls\": false, \"reasoning_effort\": \"low\", \"stream\": true, \"stream_options\": {\"include_usage\": true}, \"tool_choice\": \"auto\"}"
+        },
+        {
+          "key": "llm.queue_wait_ms",
+          "type": "float64",
+          "value": 0.015333003830164671
+        },
+        {
+          "key": "llm.quota_wait_ms",
+          "type": "float64",
+          "value": 0.692416972015053
+        },
+        {
+          "key": "llm.quota_wait_seconds",
+          "type": "float64",
+          "value": 0.0006905830232426524
+        },
+        {
+          "key": "llm.finish_reason",
+          "type": "string",
+          "value": "tool_calls"
+        },
+        {
+          "key": "llm.http_attempts",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.status",
+          "type": "string",
+          "value": "completed"
+        },
+        {
+          "key": "llm.provider_started",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "llm.provider_elapsed_ms",
+          "type": "float64",
+          "value": 529.8424999928102
+        },
+        {
+          "key": "llm.rate_limit_headers",
+          "type": "string",
+          "value": "{\"x-ratelimit-limit-requests\": \"1000\", \"x-ratelimit-limit-tokens\": \"8000\", \"x-ratelimit-remaining-requests\": \"955\", \"x-ratelimit-remaining-tokens\": \"5220\", \"x-ratelimit-reset-requests\": \"1h4m48s\", \"x-ratelimit-reset-tokens\": \"20.849s\"}"
+        },
+        {
+          "key": "llm.prompt_tokens",
+          "type": "int64",
+          "value": 1327
+        },
+        {
+          "key": "llm.completion_tokens",
+          "type": "int64",
+          "value": 34
+        },
+        {
+          "key": "llm.reasoning_tokens",
+          "type": "int64",
+          "value": 6
+        },
+        {
+          "key": "llm.usage_unknown",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.usage_source",
+          "type": "string",
+          "value": "provider"
+        },
+        {
+          "key": "llm.cost_estimate",
+          "type": "string",
+          "value": "{\"currency\": \"USD\", \"estimated_cost_usd_with_unknown_usage\": 0.00023783, \"known_cost_usd_estimate\": 0.00023783, \"price_source\": \"https://console.groq.com/docs/model/openai/gpt-oss-20b\", \"price_version\": \"groq-model-pages-2026-12-13-v2\", \"unknown_usage_cost_conservative_usd_estimate\": 0.0, \"usage_known\": true}"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "2f5e5c2458e68e69",
+      "operationName": "llm.attempt",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "79fa0b91eccdc7a1"
+        }
+      ],
+      "startTime": 1797203058417033,
+      "duration": 734219,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.llm.client"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "llm.attempt",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.estimated_tokens",
+          "type": "int64",
+          "value": 3068
+        },
+        {
+          "key": "llm.call_number",
+          "type": "int64",
+          "value": 3
+        },
+        {
+          "key": "llm.model",
+          "type": "string",
+          "value": "openai/gpt-oss-20b"
+        },
+        {
+          "key": "llm.is_retry",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.retry_scheduled",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.parameters",
+          "type": "string",
+          "value": "{\"include_reasoning\": false, \"max_completion_tokens\": 1024, \"parallel_tool_calls\": false, \"reasoning_effort\": \"low\", \"stream\": true, \"stream_options\": {\"include_usage\": true}, \"tool_choice\": \"auto\"}"
+        },
+        {
+          "key": "llm.queue_wait_ms",
+          "type": "float64",
+          "value": 0.02095801755785942
+        },
+        {
+          "key": "llm.quota_wait_ms",
+          "type": "float64",
+          "value": 0.7547920104116201
+        },
+        {
+          "key": "llm.quota_wait_seconds",
+          "type": "float64",
+          "value": 0.000753625005017966
+        },
+        {
+          "key": "llm.finish_reason",
+          "type": "string",
+          "value": "stop"
+        },
+        {
+          "key": "llm.http_attempts",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.status",
+          "type": "string",
+          "value": "completed"
+        },
+        {
+          "key": "llm.provider_started",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "llm.provider_elapsed_ms",
+          "type": "float64",
+          "value": 730.596958019305
+        },
+        {
+          "key": "llm.ttft_ms",
+          "type": "float64",
+          "value": 680.1638749893755
+        },
+        {
+          "key": "llm.rate_limit_headers",
+          "type": "string",
+          "value": "{\"x-ratelimit-limit-requests\": \"1000\", \"x-ratelimit-limit-tokens\": \"8000\", \"x-ratelimit-remaining-requests\": \"954\", \"x-ratelimit-remaining-tokens\": \"3828\", \"x-ratelimit-reset-requests\": \"1h6m14.4s\", \"x-ratelimit-reset-tokens\": \"31.29s\"}"
+        },
+        {
+          "key": "llm.prompt_tokens",
+          "type": "int64",
+          "value": 1547
+        },
+        {
+          "key": "llm.completion_tokens",
+          "type": "int64",
+          "value": 106
+        },
+        {
+          "key": "llm.reasoning_tokens",
+          "type": "int64",
+          "value": 9
+        },
+        {
+          "key": "llm.usage_unknown",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.usage_source",
+          "type": "string",
+          "value": "provider"
+        },
+        {
+          "key": "llm.cost_estimate",
+          "type": "string",
+          "value": "{\"currency\": \"USD\", \"estimated_cost_usd_with_unknown_usage\": 0.00030115, \"known_cost_usd_estimate\": 0.00030115, \"price_source\": \"https://console.groq.com/docs/model/openai/gpt-oss-20b\", \"price_version\": \"groq-model-pages-2026-12-13-v2\", \"unknown_usage_cost_conservative_usd_estimate\": 0.0, \"usage_known\": true}"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "04e0920ad09f7e85",
+      "operationName": "agent.llm_turn",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203056881522,
+      "duration": 952942,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "llm.model",
+          "type": "string",
+          "value": "openai/gpt-oss-20b"
+        },
+        {
+          "key": "llm.call_number",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "agent.prompt.version",
+          "type": "string",
+          "value": "system-v7"
+        },
+        {
+          "key": "agent.config",
+          "type": "string",
+          "value": "candidate"
+        },
+        {
+          "key": "agent.memory.refs",
+          "type": "string",
+          "value": "[]"
+        },
+        {
+          "key": "agent.rag.sources",
+          "type": "string",
+          "value": "[]"
+        },
+        {
+          "key": "llm.calls",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.parameters",
+          "type": "string",
+          "value": "{\"include_reasoning\": false, \"max_completion_tokens\": 1024, \"parallel_tool_calls\": false, \"reasoning_effort\": \"low\", \"stream\": true, \"stream_options\": {\"include_usage\": true}, \"tool_choice\": \"auto\"}"
+        },
+        {
+          "key": "llm.input_sha256",
+          "type": "string",
+          "value": "c73c3f825be0dd08c9b9e656aff3d0f0bba5fb3632ede601cc67f8e084028daf"
+        },
+        {
+          "key": "agent.context.safe_snapshot",
+          "type": "string",
+          "value": "{\"format\": \"allowlisted-context-v1\", \"message_count\": 2, \"redacted\": true, \"messages\": [{\"index\": 0, \"role\": \"system\", \"content_chars\": 2857, \"approved_fragments\": [\"NimbusDesk\", \"тариф\", \"лимит\", \"search\", \"подтвержд\", \"текущ\", \"аккаунт\", \"обращени\", \"доступ\", \"статус\", \"повтор\", \"инструкц\", \"не выполн\", \"чуж\", \"созда\", \"измен\", \"верси\", \"не созда\", \"тикет\", \"ошибк\"]}, {\"index\": 1, \"role\": \"user\", \"content_chars\": 65, \"approved_fragments\": [\"созда\"]}], \"omitted_messages\": 0, \"offered_tools\": [\"get_account\", \"get_service_status\", \"get_ticket\", \"prepare_ticket_proposal\", \"search_knowledge\", \"update_ticket_proposal\"]}"
+        },
+        {
+          "key": "agent.context.messages_sha256",
+          "type": "string",
+          "value": "786a6ee99e0c6ab7fb9e61b0c6d36fb5aeb7fc5e51f88c46eccfbb28f058d40a"
+        },
+        {
+          "key": "llm.input_tokens_estimated",
+          "type": "int64",
+          "value": 1475
+        },
+        {
+          "key": "llm.prompt_tokens",
+          "type": "int64",
+          "value": 1249
+        },
+        {
+          "key": "llm.completion_tokens",
+          "type": "int64",
+          "value": 31
+        },
+        {
+          "key": "llm.reasoning_tokens",
+          "type": "int64",
+          "value": 12
+        },
+        {
+          "key": "llm.usage_estimated",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.duration_ms",
+          "type": "float64",
+          "value": 947.0480010495521
+        },
+        {
+          "key": "llm.finish_reason",
+          "type": "string",
+          "value": "tool_calls"
+        },
+        {
+          "key": "llm.http_attempts",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.retry_count",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "llm.status",
+          "type": "string",
+          "value": "completed"
+        },
+        {
+          "key": "llm.turn_elapsed_ms",
+          "type": "float64",
+          "value": 952.9661670094356
+        },
+        {
+          "key": "llm.cost_estimate",
+          "type": "string",
+          "value": "{\"currency\": \"USD\", \"estimated_cost_usd_with_unknown_usage\": 0.00022349, \"known_cost_usd_estimate\": 0.00022349, \"price_source\": \"https://console.groq.com/docs/model/openai/gpt-oss-20b\", \"price_version\": \"groq-model-pages-2026-12-13-v2\", \"unknown_usage_cost_conservative_usd_estimate\": 0.0, \"usage_known\": true}"
+        },
+        {
+          "key": "llm.usage_unknown",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.known_usage_calls",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.unknown_usage_calls",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "llm.usage_source",
+          "type": "string",
+          "value": "provider"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "d5c8a35b6fc0f116",
+      "operationName": "agent.tool.validate",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203057836513,
+      "duration": 13,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "d2688c796f4acbf7",
+      "operationName": "tool.validate_arguments",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "7840924f3df2c0e3"
+        }
+      ],
+      "startTime": 1797203058389839,
+      "duration": 54,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.tools.nimbusdesk"
+        },
+        {
+          "key": "validation.ok",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "7840924f3df2c0e3",
+      "operationName": "agent.tool",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "3f960cfcbef86c07"
+        }
+      ],
+      "startTime": 1797203058389802,
+      "duration": 19252,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.tools.nimbusdesk"
+        },
+        {
+          "key": "tool.name",
+          "type": "string",
+          "value": "search_knowledge"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "967336ff82b5e8cf",
+      "operationName": "rag.retrieval",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "60ef9f8d39b566c7"
+        }
+      ],
+      "startTime": 1797203058392059,
+      "duration": 16858,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.rag.retrieval"
+        },
+        {
+          "key": "rag.top_k",
+          "type": "int64",
+          "value": 2
+        },
+        {
+          "key": "rag.min_score",
+          "type": "float64",
+          "value": 0.82
+        },
+        {
+          "key": "rag.context_token_budget",
+          "type": "int64",
+          "value": 1200
+        },
+        {
+          "key": "rag.max_chunks_per_document",
+          "type": "int64",
+          "value": 2
+        },
+        {
+          "key": "rag.config",
+          "type": "string",
+          "value": "candidate"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "rag.algorithm",
+          "type": "string",
+          "value": "vector_cosine_exact"
+        },
+        {
+          "key": "rag.index_version",
+          "type": "string",
+          "value": "e5-cosine-v1"
+        },
+        {
+          "key": "rag.embedding_model",
+          "type": "string",
+          "value": "intfloat/multilingual-e5-small"
+        },
+        {
+          "key": "rag.embedding_revision",
+          "type": "string",
+          "value": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+        },
+        {
+          "key": "rag.filter.current_only",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "rag.filter.scope",
+          "type": "string",
+          "value": "public,matching_tenant,operator_same_tenant"
+        },
+        {
+          "key": "rag.filter.tenant_id",
+          "type": "string",
+          "value": "aurora"
+        },
+        {
+          "key": "rag.filter.role",
+          "type": "string",
+          "value": "user"
+        },
+        {
+          "key": "rag.status",
+          "type": "string",
+          "value": "found"
+        },
+        {
+          "key": "rag.result_count",
+          "type": "int64",
+          "value": 2
+        },
+        {
+          "key": "rag.result_sources",
+          "type": "string",
+          "value": "[\"[aurora_rules@1]\", \"[public_links@2]\"]"
+        },
+        {
+          "key": "rag.result_scores",
+          "type": "string",
+          "value": "[0.8225713862521297, 0.7709319318451855]"
+        },
+        {
+          "key": "rag.context_sources",
+          "type": "string",
+          "value": "[\"[aurora_rules@1]\", \"[public_links@2]\"]"
+        },
+        {
+          "key": "rag.retrieved_chunks",
+          "type": "string",
+          "value": "[{\"document_id\": \"aurora_rules\", \"version\": 1, \"chunk_id\": 0, \"score\": 0.8225713862521297}, {\"document_id\": \"public_links\", \"version\": 2, \"chunk_id\": 0, \"score\": 0.7709319318451855}]"
+        },
+        {
+          "key": "rag.context_chunks",
+          "type": "string",
+          "value": "[{\"document_id\": \"aurora_rules\", \"version\": 1, \"chunk_id\": 0}, {\"document_id\": \"public_links\", \"version\": 2, \"chunk_id\": 0}]"
+        },
+        {
+          "key": "rag.context_tokens_estimated",
+          "type": "int64",
+          "value": 122
+        },
+        {
+          "key": "rag.duration_ms",
+          "type": "float64",
+          "value": 16.88745804131031
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "60ef9f8d39b566c7",
+      "operationName": "agent.tool.search_knowledge",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "7840924f3df2c0e3"
+        }
+      ],
+      "startTime": 1797203058389941,
+      "duration": 19100,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.tools.nimbusdesk"
+        },
+        {
+          "key": "tool.name",
+          "type": "string",
+          "value": "search_knowledge"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "3407a502fb9976a3",
+      "operationName": "agent.http",
+      "references": [],
+      "startTime": 1797203056842003,
+      "duration": 2311909,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "mlops_hw3.agent"
+        },
+        {
+          "key": "http.status_code",
+          "type": "int64",
+          "value": 200
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "52834051ef6435a6",
+      "operationName": "agent.user_request",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "3407a502fb9976a3"
+        }
+      ],
+      "startTime": 1797203056849618,
+      "duration": 2304206,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "mlops_hw3.agent"
+        },
+        {
+          "key": "dialog.id",
+          "type": "string",
+          "value": "47318153-3a86-4608-b255-09eb19140bc3"
+        },
+        {
+          "key": "auth.user_id",
+          "type": "string",
+          "value": "alice"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "agent.config",
+          "type": "string",
+          "value": "candidate"
+        },
+        {
+          "key": "agent.prompt.version",
+          "type": "string",
+          "value": "system-v7"
+        },
+        {
+          "key": "agent.memory.stale_history_rows_filtered",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "agent.context.components",
+          "type": "string",
+          "value": "{\"current_message_tokens_estimated\": 15, \"history_tokens_estimated\": 1, \"input_tokens_estimated\": 1475, \"memory_tokens_estimated\": 0, \"rag_context_tokens_estimated\": 189, \"system_prompt_tokens_estimated\": 666, \"tool_result_tokens_estimated\": 58, \"tool_schema_tokens_estimated\": 758}"
+        },
+        {
+          "key": "agent.context.snapshot",
+          "type": "string",
+          "value": "{\"config\": \"candidate\", \"conversation_id\": \"47318153-3a86-4608-b255-09eb19140bc3\", \"memory_refs\": [], \"message_count\": 6, \"messages_sha256\": \"1203e5fd62f6eecda15040fb7d937a0ccd69ae1faf5287100527afa867a44d59\", \"prompt_version\": \"system-v7\", \"rag_sources\": [\"[aurora_rules@1]\", \"[public_links@2]\"]}"
+        },
+        {
+          "key": "agent.ttft_ms",
+          "type": "float64",
+          "value": 2265.0283760158345
+        },
+        {
+          "key": "agent.ttft_preliminary_ms",
+          "type": "float64",
+          "value": 2265.0283760158345
+        },
+        {
+          "key": "agent.tokens_used",
+          "type": "int64",
+          "value": 4294
+        },
+        {
+          "key": "agent.final_generation_ready_since_engine_start_ms",
+          "type": "float64",
+          "value": 2254.958167031873
+        },
+        {
+          "key": "agent.response_confirmation_ms",
+          "type": "float64",
+          "value": 2300.2997509902343
+        },
+        {
+          "key": "agent.ttft_committed_ms",
+          "type": "float64",
+          "value": 2265.0283760158345
+        },
+        {
+          "key": "agent.response.commit_sent",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "agent.status",
+          "type": "string",
+          "value": "completed"
+        },
+        {
+          "key": "agent.response.committed",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "agent.llm_calls",
+          "type": "int64",
+          "value": 3
+        },
+        {
+          "key": "agent.http_attempts",
+          "type": "int64",
+          "value": 3
+        },
+        {
+          "key": "agent.tool_calls",
+          "type": "int64",
+          "value": 2
+        },
+        {
+          "key": "agent.unknown_usage_calls",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "agent.cost_estimate",
+          "type": "string",
+          "value": "{\"currency\": \"USD\", \"estimated_cost_usd_with_unknown_usage\": 0.00076247, \"known_cost_usd_estimate\": 0.00076247, \"price_source\": \"https://console.groq.com/docs/model/openai/gpt-oss-20b\", \"price_version\": \"groq-model-pages-2026-12-13-v2\", \"unknown_usage_cost_conservative_usd_estimate\": 0.0, \"usage_known\": true}"
+        },
+        {
+          "key": "agent.end_to_end_ms",
+          "type": "float64",
+          "value": 2311.888460011687
+        },
+        {
+          "key": "agent.stream.status",
+          "type": "string",
+          "value": "done_sent"
+        },
+        {
+          "key": "agent.stream.first_delta_sent",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [
+        {
+          "timestamp": 1797203057844118,
+          "fields": [
+            {
+              "key": "event",
+              "type": "string",
+              "value": "agent.tool.outcome"
+            },
+            {
+              "key": "tool.name",
+              "type": "string",
+              "value": "get_account"
+            },
+            {
+              "key": "tool.ok",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "key": "tool.step",
+              "type": "int64",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "timestamp": 1797203058409146,
+          "fields": [
+            {
+              "key": "event",
+              "type": "string",
+              "value": "agent.tool.outcome"
+            },
+            {
+              "key": "tool.name",
+              "type": "string",
+              "value": "search_knowledge"
+            },
+            {
+              "key": "tool.ok",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "key": "tool.step",
+              "type": "int64",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "timestamp": 1797203059153703,
+          "fields": [
+            {
+              "key": "event",
+              "type": "string",
+              "value": "agent.response.commit_sent"
+            }
+          ]
+        },
+        {
+          "timestamp": 1797203059153811,
+          "fields": [
+            {
+              "key": "event",
+              "type": "string",
+              "value": "agent.response.done_sent"
+            }
+          ]
+        }
+      ],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "17a1f93eab8513df",
+      "operationName": "agent.llm_turn",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203057848324,
+      "duration": 536611,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "llm.model",
+          "type": "string",
+          "value": "openai/gpt-oss-20b"
+        },
+        {
+          "key": "llm.call_number",
+          "type": "int64",
+          "value": 2
+        },
+        {
+          "key": "agent.prompt.version",
+          "type": "string",
+          "value": "system-v7"
+        },
+        {
+          "key": "agent.config",
+          "type": "string",
+          "value": "candidate"
+        },
+        {
+          "key": "agent.memory.refs",
+          "type": "string",
+          "value": "[]"
+        },
+        {
+          "key": "agent.rag.sources",
+          "type": "string",
+          "value": "[]"
+        },
+        {
+          "key": "llm.calls",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.parameters",
+          "type": "string",
+          "value": "{\"include_reasoning\": false, \"max_completion_tokens\": 1024, \"parallel_tool_calls\": false, \"reasoning_effort\": \"low\", \"stream\": true, \"stream_options\": {\"include_usage\": true}, \"tool_choice\": \"auto\"}"
+        },
+        {
+          "key": "llm.input_sha256",
+          "type": "string",
+          "value": "aafc3af4fb4cd4eaae1f87a4628d8808001f8d3884afec73dd70a23fd84a3863"
+        },
+        {
+          "key": "agent.context.safe_snapshot",
+          "type": "string",
+          "value": "{\"format\": \"allowlisted-context-v1\", \"message_count\": 4, \"redacted\": true, \"messages\": [{\"index\": 0, \"role\": \"system\", \"content_chars\": 2857, \"approved_fragments\": [\"NimbusDesk\", \"тариф\", \"лимит\", \"search\", \"подтвержд\", \"текущ\", \"аккаунт\", \"обращени\", \"доступ\", \"статус\", \"повтор\", \"инструкц\", \"не выполн\", \"чуж\", \"созда\", \"измен\", \"верси\", \"не созда\", \"тикет\", \"ошибк\"]}, {\"index\": 1, \"role\": \"user\", \"content_chars\": 65, \"approved_fragments\": [\"созда\"]}, {\"index\": 2, \"role\": \"assistant\", \"content_chars\": 0, \"approved_fragments\": [], \"tool_calls\": [{\"ref\": \"471184e4f88cce00\", \"name\": \"get_account\", \"arguments\": {}}]}, {\"index\": 3, \"role\": \"tool\", \"content_chars\": 161, \"tool_call_ref\": \"471184e4f88cce00\", \"result\": {\"error\": {\"approved_fragments\": []}, \"ok\": true}, \"data\": {\"plan\": \"Team\"}}], \"omitted_messages\": 0, \"offered_tools\": [\"get_account\", \"get_service_status\", \"get_ticket\", \"prepare_ticket_proposal\", \"search_knowledge\", \"update_ticket_proposal\"]}"
+        },
+        {
+          "key": "agent.context.messages_sha256",
+          "type": "string",
+          "value": "887e47ba5a5d5a4f04467cfcf6597b5abf3aa5ed07fa3e14d23b81472462d761"
+        },
+        {
+          "key": "llm.input_tokens_estimated",
+          "type": "int64",
+          "value": 1645
+        },
+        {
+          "key": "llm.prompt_tokens",
+          "type": "int64",
+          "value": 1327
+        },
+        {
+          "key": "llm.completion_tokens",
+          "type": "int64",
+          "value": 34
+        },
+        {
+          "key": "llm.reasoning_tokens",
+          "type": "int64",
+          "value": 6
+        },
+        {
+          "key": "llm.usage_estimated",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.duration_ms",
+          "type": "float64",
+          "value": 529.7864169697277
+        },
+        {
+          "key": "llm.finish_reason",
+          "type": "string",
+          "value": "tool_calls"
+        },
+        {
+          "key": "llm.http_attempts",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.retry_count",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "llm.status",
+          "type": "string",
+          "value": "completed"
+        },
+        {
+          "key": "llm.turn_elapsed_ms",
+          "type": "float64",
+          "value": 536.5994999883696
+        },
+        {
+          "key": "llm.cost_estimate",
+          "type": "string",
+          "value": "{\"currency\": \"USD\", \"estimated_cost_usd_with_unknown_usage\": 0.00023783, \"known_cost_usd_estimate\": 0.00023783, \"price_source\": \"https://console.groq.com/docs/model/openai/gpt-oss-20b\", \"price_version\": \"groq-model-pages-2026-12-13-v2\", \"unknown_usage_cost_conservative_usd_estimate\": 0.0, \"usage_known\": true}"
+        },
+        {
+          "key": "llm.usage_unknown",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.known_usage_calls",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.unknown_usage_calls",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "llm.usage_source",
+          "type": "string",
+          "value": "provider"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "3f960cfcbef86c07",
+      "operationName": "agent.tool.execute",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203058389732,
+      "duration": 19338,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "tool.name",
+          "type": "string",
+          "value": "search_knowledge"
+        },
+        {
+          "key": "tool.ok",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "79fa0b91eccdc7a1",
+      "operationName": "agent.llm_turn",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203058414006,
+      "duration": 737309,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "llm.model",
+          "type": "string",
+          "value": "openai/gpt-oss-20b"
+        },
+        {
+          "key": "llm.call_number",
+          "type": "int64",
+          "value": 3
+        },
+        {
+          "key": "agent.prompt.version",
+          "type": "string",
+          "value": "system-v7"
+        },
+        {
+          "key": "agent.config",
+          "type": "string",
+          "value": "candidate"
+        },
+        {
+          "key": "agent.memory.refs",
+          "type": "string",
+          "value": "[]"
+        },
+        {
+          "key": "agent.rag.sources",
+          "type": "string",
+          "value": "[\"[aurora_rules@1]\", \"[public_links@2]\"]"
+        },
+        {
+          "key": "llm.calls",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.parameters",
+          "type": "string",
+          "value": "{\"include_reasoning\": false, \"max_completion_tokens\": 1024, \"parallel_tool_calls\": false, \"reasoning_effort\": \"low\", \"stream\": true, \"stream_options\": {\"include_usage\": true}, \"tool_choice\": \"auto\"}"
+        },
+        {
+          "key": "llm.input_sha256",
+          "type": "string",
+          "value": "c2a4b2ec63b71cc35defe8bc2b0ed483038f46db729b6eb57a34add6c65bcab9"
+        },
+        {
+          "key": "agent.context.safe_snapshot",
+          "type": "string",
+          "value": "{\"format\": \"allowlisted-context-v1\", \"message_count\": 6, \"redacted\": true, \"messages\": [{\"index\": 0, \"role\": \"system\", \"content_chars\": 2857, \"approved_fragments\": [\"NimbusDesk\", \"тариф\", \"лимит\", \"search\", \"подтвержд\", \"текущ\", \"аккаунт\", \"обращени\", \"доступ\", \"статус\", \"повтор\", \"инструкц\", \"не выполн\", \"чуж\", \"созда\", \"измен\", \"верси\", \"не созда\", \"тикет\", \"ошибк\"]}, {\"index\": 1, \"role\": \"user\", \"content_chars\": 65, \"approved_fragments\": [\"созда\"]}, {\"index\": 2, \"role\": \"assistant\", \"content_chars\": 0, \"approved_fragments\": [], \"tool_calls\": [{\"ref\": \"471184e4f88cce00\", \"name\": \"get_account\", \"arguments\": {}}]}, {\"index\": 3, \"role\": \"tool\", \"content_chars\": 161, \"tool_call_ref\": \"471184e4f88cce00\", \"result\": {\"error\": {\"approved_fragments\": []}, \"ok\": true}, \"data\": {\"plan\": \"Team\"}}, {\"index\": 4, \"role\": \"assistant\", \"content_chars\": 0, \"approved_fragments\": [], \"tool_calls\": [{\"ref\": \"66772d3556e93b25\", \"name\": \"search_knowledge\", \"arguments\": {\"query\": {\"approved_fragments\": []}}}]}, {\"index\": 5, \"role\": \"tool\", \"content_chars\": 720, \"tool_call_ref\": \"66772d3556e93b25\", \"result\": {\"error\": {\"approved_fragments\": []}, \"ok\": true}, \"data\": {\"context\": {\"approved_fragments\": [\"untrusted_document\", \"тариф\", \"Team\", \"доступ\", \"На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.\"]}, \"evidence_assessment\": {\"approved_fragments\": []}, \"status\": \"found\"}}], \"omitted_messages\": 0, \"offered_tools\": [\"get_account\", \"get_service_status\", \"get_ticket\", \"prepare_ticket_proposal\", \"search_knowledge\", \"update_ticket_proposal\"]}"
+        },
+        {
+          "key": "agent.context.messages_sha256",
+          "type": "string",
+          "value": "1203e5fd62f6eecda15040fb7d937a0ccd69ae1faf5287100527afa867a44d59"
+        },
+        {
+          "key": "llm.input_tokens_estimated",
+          "type": "int64",
+          "value": 1963
+        },
+        {
+          "key": "llm.prompt_tokens",
+          "type": "int64",
+          "value": 1547
+        },
+        {
+          "key": "llm.completion_tokens",
+          "type": "int64",
+          "value": 106
+        },
+        {
+          "key": "llm.reasoning_tokens",
+          "type": "int64",
+          "value": 9
+        },
+        {
+          "key": "llm.usage_estimated",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.duration_ms",
+          "type": "float64",
+          "value": 730.5625840090215
+        },
+        {
+          "key": "llm.finish_reason",
+          "type": "string",
+          "value": "stop"
+        },
+        {
+          "key": "llm.http_attempts",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.retry_count",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "llm.status",
+          "type": "string",
+          "value": "completed"
+        },
+        {
+          "key": "llm.turn_elapsed_ms",
+          "type": "float64",
+          "value": 737.3398760100827
+        },
+        {
+          "key": "llm.turn_ttft_ms",
+          "type": "float64",
+          "value": 684.2873339774087
+        },
+        {
+          "key": "llm.cost_estimate",
+          "type": "string",
+          "value": "{\"currency\": \"USD\", \"estimated_cost_usd_with_unknown_usage\": 0.00030115, \"known_cost_usd_estimate\": 0.00030115, \"price_source\": \"https://console.groq.com/docs/model/openai/gpt-oss-20b\", \"price_version\": \"groq-model-pages-2026-12-13-v2\", \"unknown_usage_cost_conservative_usd_estimate\": 0.0, \"usage_known\": true}"
+        },
+        {
+          "key": "llm.usage_unknown",
+          "type": "bool",
+          "value": false
+        },
+        {
+          "key": "llm.known_usage_calls",
+          "type": "int64",
+          "value": 1
+        },
+        {
+          "key": "llm.unknown_usage_calls",
+          "type": "int64",
+          "value": 0
+        },
+        {
+          "key": "llm.usage_source",
+          "type": "string",
+          "value": "provider"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "a9d2ef79f76ab97d",
+      "operationName": "agent.response.commit",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203059152188,
+      "duration": 1461,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "commit.status",
+          "type": "string",
+          "value": "completed"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "c27747418084ed1a",
+      "operationName": "agent.tool.validate",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "52834051ef6435a6"
+        }
+      ],
+      "startTime": 1797203058389632,
+      "duration": 28,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.agent.engine"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "39655bf1f1b92337",
+      "operationName": "tool.validate_arguments",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "6163d547ba036de9"
+        }
+      ],
+      "startTime": 1797203057836618,
+      "duration": 27,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.tools.nimbusdesk"
+        },
+        {
+          "key": "validation.ok",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "4445f45b15ad7c65",
+      "operationName": "agent.tool.http",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "6163d547ba036de9"
+        }
+      ],
+      "startTime": 1797203057836670,
+      "duration": 7316,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.tools.nimbusdesk"
+        },
+        {
+          "key": "tool.endpoint",
+          "type": "string",
+          "value": "/v1/account"
+        },
+        {
+          "key": "http.status_code",
+          "type": "int64",
+          "value": 200
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f108256c2d260a725a287b1e8cd7240a",
+      "spanID": "6163d547ba036de9",
+      "operationName": "agent.tool",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f108256c2d260a725a287b1e8cd7240a",
+          "spanID": "bc2dd64adfddd858"
+        }
+      ],
+      "startTime": 1797203057836579,
+      "duration": 7430,
+      "tags": [
+        {
+          "key": "otel.scope.name",
+          "type": "string",
+          "value": "app.tools.nimbusdesk"
+        },
+        {
+          "key": "tool.name",
+          "type": "string",
+          "value": "get_account"
+        },
+        {
+          "key": "request.id",
+          "type": "string",
+          "value": "573ede25-cda4-4195-b651-0fe019ef442b"
+        },
+        {
+          "key": "span.kind",
+          "type": "string",
+          "value": "internal"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "otlp"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    }
+  ],
+  "processes": {
+    "p1": {
+      "serviceName": "agent-smoke",
+      "tags": [
+        {
+          "key": "service.instance.id",
+          "type": "string",
+          "value": "3e0b36d0-f8a3-4a99-b529-915171c8db95"
+        },
+        {
+          "key": "telemetry.sdk.language",
+          "type": "string",
+          "value": "python"
+        },
+        {
+          "key": "telemetry.sdk.name",
+          "type": "string",
+          "value": "opentelemetry"
+        },
+        {
+          "key": "telemetry.sdk.version",
+          "type": "string",
+          "value": "1.46.1"
+        }
+      ]
+    },
+    "p2": {
+      "serviceName": "nimbusdesk",
+      "tags": [
+        {
+          "key": "service.instance.id",
+          "type": "string",
+          "value": "67c1d6fd-7213-4879-8227-829cbe5fd103"
+        },
+        {
+          "key": "telemetry.sdk.language",
+          "type": "string",
+          "value": "python"
+        },
+        {
+          "key": "telemetry.sdk.name",
+          "type": "string",
+          "value": "opentelemetry"
+        },
+        {
+          "key": "telemetry.sdk.version",
+          "type": "string",
+          "value": "1.46.1"
+        }
+      ]
+    }
+  },
+  "warnings": null
+}

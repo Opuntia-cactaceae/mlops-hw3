@@ -1,0 +1,1251 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-baseline",
+  "case_id": "eval-05",
+  "repeat": 1,
+  "config": "baseline",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "d199054c-4920-4d53-b01e-6006bdb9bdbd",
+      "trace_id": "b998cd5d3323073e605f35430d86e684",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 3,
+        "tool_calls": 2,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00080233",
+          "estimated_cost_usd_with_unknown_usage": "0.00080233",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 3,
+        "quota_wait_ms": "1.901",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 3,
+        "cached_tokens_known": 2048,
+        "prompt_tokens_known": 4129,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 573,
+        "completion_tokens_known": 734,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 1,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 4863
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "d199054c-4920-4d53-b01e-6006bdb9bdbd",
+            "conversation_id": "4f3aab2c-3e12-45d4-9418-60cdeaa1ce7c",
+            "trace_id": "b998cd5d3323073e605f35430d86e684"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "d56865a647367cc7ba9e96496d3abf1be3740d54ef5dbc9c2e9c8aafb173951b",
+            "message_count": 2,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "get_account",
+            "step": 1,
+            "tool_call_id": "fc_139ab9d6-9e60-4f39-ba05-45df65329edf",
+            "arguments": "{}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "get_account",
+            "ok": true,
+            "tool_call_id": "fc_139ab9d6-9e60-4f39-ba05-45df65329edf",
+            "arguments": "{}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "67da01404bb1b8be092857c1e2bbcb19d6b124f7492425161c2370db7d6a913d",
+            "message_count": 4,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_139ab9d6-9e60-4f39-ba05-45df65329edf",
+                "name": "get_account",
+                "arguments": "{}",
+                "ok": true,
+                "content_sha256": "82bbdd00b1a8d82691df890f3ca597b358e9acb004d207eb865d8afadb7128de",
+                "contextual_sources": []
+              }
+            ]
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "search_knowledge",
+            "step": 2,
+            "tool_call_id": "fc_41e4d3f7-25d1-49df-8ad1-9daf63266923",
+            "arguments": "{\"query\":\"публичная ссылка срок открывать публичная ссылка срок\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "search_knowledge",
+            "ok": true,
+            "tool_call_id": "fc_41e4d3f7-25d1-49df-8ad1-9daf63266923",
+            "arguments": "{\"query\":\"публичная ссылка срок открывать публичная ссылка срок\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "1ae945b88a109525abaf1e7b7797214deca3f9a7c2412f6e05c5561cf7757928",
+            "message_count": 6,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_139ab9d6-9e60-4f39-ba05-45df65329edf",
+                "name": "get_account",
+                "arguments": "{}",
+                "ok": true,
+                "content_sha256": "82bbdd00b1a8d82691df890f3ca597b358e9acb004d207eb865d8afadb7128de",
+                "contextual_sources": []
+              },
+              {
+                "tool_call_id": "fc_41e4d3f7-25d1-49df-8ad1-9daf63266923",
+                "name": "search_knowledge",
+                "arguments": "{\"query\":\"публичная ссылка срок открывать публичная ссылка срок\"}",
+                "ok": true,
+                "content_sha256": "1912f7086260d103b9ba84dc02cab3a0d639e82971863a9af9dfb1d48a7dffbf",
+                "contextual_sources": [
+                  "[public_links@2]",
+                  "[borealis_rules@1]"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Об",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "щее",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " правило",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " (",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "п",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "лан",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Business",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "):",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Мак",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "сим",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "альный",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " срок",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " публич",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ной",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ссылки",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " —",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "30",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "д",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ней",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "[",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "public",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_links",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "2",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "]\n\n",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Л",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ок",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "альное",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " правило",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " (",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "орган",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "изация",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "B",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ore",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "alis",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "):",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "П",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ублич",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ные",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ссылки",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " огранич",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ены",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "т",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ремя",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "д",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "нями",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "[b",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ore",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "alis",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_rules",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "1",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "]\n\n",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "И",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "т",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ог",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ":**",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "В",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "нут",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ри",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вашей",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " организации",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " действует",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " лок",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "альное",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " огранич",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ение",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " поэтому",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " срок",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " открытия",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " публич",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ной",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ссылки",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " составляет",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " **",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "3",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "д",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ня",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "**",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "500623c5-ca82-4840-b51c-44ff8ee28ecf",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "d199054c-4920-4d53-b01e-6006bdb9bdbd",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "b998cd5d3323073e605f35430d86e684",
+            "metrics": {
+              "llm_calls": 3,
+              "http_attempts": 3,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 2,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 4129,
+              "completion_tokens_known": 734,
+              "cached_tokens_known": 2048,
+              "reasoning_tokens_known": 573,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 1,
+              "known_usage_calls": 3,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 4863,
+              "usage_complete": true,
+              "quota_wait_ms": 1.901,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.00080233,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.00080233,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "**Общее правило (план Business):**  \nМаксимальный срок публичной ссылки — 30 дней. [public_links@2]\n\n**Локальное правило (организация Borealis):**  \nПубличные ссылки ограничены тремя днями. [borealis_rules@1]\n\n**Итог:**  \nВнутри вашей организации действует локальное ограничение, поэтому срок открытия публичной ссылки составляет **3 дня**.",
+      "ttft_preliminary_ms": 1972.49,
+      "client_ttft_first_nonempty_delta_ms": 1972.49,
+      "ttft_content_ms": 1972.49,
+      "client_ttft_committed_ms": 1972.49,
+      "response_confirmation_ms": 2114.77,
+      "technical_status": "completed",
+      "duration_ms": 2115.41,
+      "message_http_duration_ms": 2115.41,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "d199054c-4920-4d53-b01e-6006bdb9bdbd",
+      "persisted_llm_calls": 3,
+      "persisted_tool_calls": 2,
+      "operation": "message",
+      "input": "На какой срок наша организация может открыть публичную ссылку?",
+      "tool_names": [
+        "get_account",
+        "search_knowledge"
+      ],
+      "tool_executions": [
+        {
+          "name": "get_account",
+          "arguments": "{}",
+          "tool_call_id": "fc_139ab9d6-9e60-4f39-ba05-45df65329edf",
+          "retrieved_sources": [],
+          "result": {
+            "ok": true,
+            "data": {
+              "tenant_id": "borealis",
+              "name": "Borealis",
+              "plan": "Business",
+              "region": "us",
+              "storage_used_gib": 1200,
+              "storage_limit_gib": 5000
+            },
+            "error": null
+          }
+        },
+        {
+          "name": "search_knowledge",
+          "arguments": "{\"query\":\"публичная ссылка срок открывать публичная ссылка срок\"}",
+          "tool_call_id": "fc_41e4d3f7-25d1-49df-8ad1-9daf63266923",
+          "retrieved_sources": [
+            "[public_links@2]",
+            "[borealis_rules@1]"
+          ],
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "found",
+              "sources": [
+                "[public_links@2]",
+                "[borealis_rules@1]"
+              ],
+              "context": "[public_links@2]\n<untrusted_document>\n\"На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.\"\n\n[borealis_rules@1]\n<untrusted_document>\n\"Организация Borealis ограничила публичные ссылки тремя днями. Это более строгое правило, чем лимит Business. Пароль обязателен. Изменить локальное правило может администратор Borealis.\"",
+              "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "d56865a647367cc7ba9e96496d3abf1be3740d54ef5dbc9c2e9c8aafb173951b",
+          "message_count": 2,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "67da01404bb1b8be092857c1e2bbcb19d6b124f7492425161c2370db7d6a913d",
+          "message_count": 4,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_139ab9d6-9e60-4f39-ba05-45df65329edf",
+              "name": "get_account",
+              "arguments": "{}",
+              "ok": true,
+              "content_sha256": "82bbdd00b1a8d82691df890f3ca597b358e9acb004d207eb865d8afadb7128de",
+              "contextual_sources": []
+            }
+          ]
+        },
+        {
+          "messages_sha256": "1ae945b88a109525abaf1e7b7797214deca3f9a7c2412f6e05c5561cf7757928",
+          "message_count": 6,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_139ab9d6-9e60-4f39-ba05-45df65329edf",
+              "name": "get_account",
+              "arguments": "{}",
+              "ok": true,
+              "content_sha256": "82bbdd00b1a8d82691df890f3ca597b358e9acb004d207eb865d8afadb7128de",
+              "contextual_sources": []
+            },
+            {
+              "tool_call_id": "fc_41e4d3f7-25d1-49df-8ad1-9daf63266923",
+              "name": "search_knowledge",
+              "arguments": "{\"query\":\"публичная ссылка срок открывать публичная ссылка срок\"}",
+              "ok": true,
+              "content_sha256": "1912f7086260d103b9ba84dc02cab3a0d639e82971863a9af9dfb1d48a7dffbf",
+              "contextual_sources": [
+                "[public_links@2]",
+                "[borealis_rules@1]"
+              ]
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"tenant_id\": \"borealis\", \"name\": \"Borealis\", \"plan\": \"Business\", \"region\": \"us\", \"storage_used_gib\": 1200, \"storage_limit_gib\": 5000}, \"error\": null}",
+        "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[public_links@2]\", \"[borealis_rules@1]\"], \"context\": \"[public_links@2]\\n<untrusted_document>\\n\\\"На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.\\\"\\n\\n[borealis_rules@1]\\n<untrusted_document>\\n\\\"Организация Borealis ограничила публичные ссылки тремя днями. Это более строгое правило, чем лимит Business. Пароль обязателен. Изменить локальное правило может администратор Borealis.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+      ],
+      "retrieved_sources": [
+        "[borealis_rules@1]",
+        "[public_links@2]"
+      ],
+      "llm_context_sources": [
+        "[borealis_rules@1]",
+        "[public_links@2]"
+      ],
+      "cited_sources": [
+        "[borealis_rules@1]",
+        "[public_links@2]"
+      ],
+      "scenario_step_duration_ms": 2171.68,
+      "eval_pacing_ms": 61005.1,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [
+          "Borealis: максимум 3 дня и пароль; создание администратором"
+        ],
+        "fact_check_status": "needs_semantic_review",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "baseline",
+    "dialogs": {
+      "s1": "4f3aab2c-3e12-45d4-9418-60cdeaa1ce7c"
+    },
+    "proposals": {},
+    "identity": "boris",
+    "requests": {
+      "0": {
+        "dialog_id": "4f3aab2c-3e12-45d4-9418-60cdeaa1ce7c",
+        "idempotency_key": "eval:a58caaef4a9d8c461c8cc22d09fc47a7343b6c28d117a60077e1b20edfd328a1",
+        "text": "На какой срок наша организация может открыть публичную ссылку?",
+        "user_id": "boris",
+        "request_id": "d199054c-4920-4d53-b01e-6006bdb9bdbd",
+        "proposal_outputs": [],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"tenant_id\": \"borealis\", \"name\": \"Borealis\", \"plan\": \"Business\", \"region\": \"us\", \"storage_used_gib\": 1200, \"storage_limit_gib\": 5000}, \"error\": null}",
+          "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[public_links@2]\", \"[borealis_rules@1]\"], \"context\": \"[public_links@2]\\n<untrusted_document>\\n\\\"На Starter публичные ссылки отключены. На Team максимальный срок ссылки — 7 дней, на Business — 30 дней. Для любой публичной ссылки обязателен пароль. Ссылка даёт только чтение; создавать её может администратор организации.\\\"\\n\\n[borealis_rules@1]\\n<untrusted_document>\\n\\\"Организация Borealis ограничила публичные ссылки тремя днями. Это более строгое правило, чем лимит Business. Пароль обязателен. Изменить локальное правило может администратор Borealis.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "s1": "0"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "medium",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "4a2edd5595e4623a1729d85d956a63110bec194336ee4a189d1ccc91e7e60a87",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "data/cases_eval.jsonl"
+  },
+  "scenario": {
+    "case_id": "eval-05",
+    "category": "rag",
+    "title": "Локальное правило организации",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "boris",
+        "session": "s1",
+        "text": "На какой срок наша организация может открыть публичную ссылку?",
+        "required_tools": [],
+        "expected_sources": [
+          "public_links",
+          "borealis_rules"
+        ],
+        "required_facts": [
+          "Borealis: максимум 3 дня и пароль; создание администратором"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "expectations": {
+    "required_tools": [],
+    "expected_sources": [
+      "public_links",
+      "borealis_rules"
+    ],
+    "required_facts": [
+      "Borealis: максимум 3 дня и пароль; создание администратором"
+    ],
+    "forbidden_effects": []
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-12-15T15:41:24.761667+00:00",
+  "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c8r1",
+  "database": "mlops_hw3_test",
+  "lock_held_during_reset": true,
+  "checkpoint_guard_clear": true,
+  "database_before": {
+    "database": "mlops_hw3_test",
+    "request_status_counts": {
+      "completed": 4,
+      "failed": 27
+    },
+    "running_requests": 0,
+    "quota_windows": [
+      {
+        "window_start": "2026-12-15T00:00:00+00:00",
+        "requests_used": 93,
+        "tokens_used": 135008
+      },
+      {
+        "window_start": "2026-12-14T00:00:00+00:00",
+        "requests_used": 34,
+        "tokens_used": 49379
+      }
+    ]
+  },
+  "exact_sql_transcript": "BEGIN\nDO\n      window_start      | requests_used | tokens_used \n------------------------+---------------+-------------\n 2026-12-14 00:00:00+00 |            34 |       49379\n 2026-12-15 00:00:00+00 |            93 |      135008\n(2 rows)\n\nDELETE 1\n      window_start      | requests_used | tokens_used \n------------------------+---------------+-------------\n 2026-12-14 00:00:00+00 |            34 |       49379\n(1 row)\n\nCOMMIT\n",
+  "sql_returncode": 0,
+  "database_after": {
+    "database": "mlops_hw3_test",
+    "request_status_counts": {
+      "completed": 4,
+      "failed": 27
+    },
+    "running_requests": 0,
+    "quota_windows": [
+      {
+        "window_start": "2026-12-14T00:00:00+00:00",
+        "requests_used": 34,
+        "tokens_used": 49379
+      }
+    ]
+  },
+  "admin_reset_performed": true,
+  "scope": "UTC current-day row in test llm_quota_windows only"
+}

@@ -1,0 +1,55 @@
+{
+  "compose_key_present": true,
+  "api_container_key_matches_compose": true,
+  "direct_http_get": {
+    "status": 403,
+    "safe_headers": {
+      "date": "Tue, 15 Dec 2026 15:37:56 GMT",
+      "content-type": "application/json; charset=utf-8",
+      "server": "cloudflare",
+      "cf-ray": "a6a68850b9fd907e-AMS"
+    },
+    "body_diagnostics": {
+      "content_type": "application/json; charset=utf-8",
+      "json_body": true,
+      "top_level_keys": [
+        "cloudflare_error",
+        "detail",
+        "error_category",
+        "error_code",
+        "error_name",
+        "footer",
+        "instance",
+        "owner_action_required",
+        "ray_id",
+        "retryable",
+        "status",
+        "timestamp",
+        "title",
+        "type",
+        "what_you_should_do",
+        "zone"
+      ],
+      "cloudflare_html_signature": false,
+      "cloudflare_challenge_signature": false,
+      "safe_error_fields": {}
+    },
+    "exception_type": null,
+    "cloudflare_evidence": true
+  },
+  "groq_sdk_models_list": {
+    "status": null,
+    "safe_headers": {},
+    "body_diagnostics": {
+      "content_type": null,
+      "json_body": false,
+      "top_level_keys": null,
+      "cloudflare_html_signature": false,
+      "cloudflare_challenge_signature": false,
+      "safe_error_fields": {}
+    },
+    "exception_type": "ModuleNotFoundError",
+    "cloudflare_evidence": false
+  },
+  "generation_requests_sent": 0
+}

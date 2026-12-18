@@ -1,0 +1,124 @@
+{
+  "hw3-final-e887c4c8-load-candidate-20261215-c4r3": {
+    "trace_exports": 31,
+    "trace_pass_count": 31,
+    "trace_json_files": 31,
+    "exact_pass_files": 31,
+    "llm_attempt_spans": {
+      "llm_attempt_spans": 58,
+      "status:completed": 31,
+      "provider_started:True": 32,
+      "usage_unknown:False": 31,
+      "status:failed": 27,
+      "provider_started:False": 26,
+      "usage_unknown:True": 27,
+      "error:QuotaExceeded": 24,
+      "error:TimeoutError": 3
+    },
+    "prompt_tokens": 39572,
+    "completion_tokens": 1716,
+    "reasoning_tokens": 216,
+    "cached_prompt_tokens": 13312,
+    "http_attempts_sum_from_spans": 31,
+    "known_cost_sum_usd": "0.00628004",
+    "unknown_cost_increment_usd": "0.0009738",
+    "unknown_usage_estimated_tokens": 2705,
+    "price_versions": {
+      "groq-model-pages-2026-12-13-v2": 32
+    },
+    "currencies": {
+      "USD": 32
+    },
+    "unique_generation_parameter_sets": 1,
+    "latest_safe_rate_limit_headers": {
+      "x-ratelimit-limit-requests": "100",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "68",
+      "x-ratelimit-remaining-tokens": "3985",
+      "x-ratelimit-reset-requests": "7h40m48s",
+      "x-ratelimit-reset-tokens": "30.112s"
+    },
+    "latest_rate_limit_request_id": "f38f559a-fe46-45bb-8d60-1a0ce32d0335",
+    "latest_rate_limit_trace_id": "3bcd7c90e780abdfea6394b56661dd9f",
+    "unknown_attempts": [
+      {
+        "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c4r3",
+        "request_id": "870c51c6-afb2-4fee-9dde-e1d61b2d065e",
+        "trace_id": "077f03f64cc1e6fd3d65a033ac30e395",
+        "call_number": 2,
+        "attempt": 1,
+        "status": "failed",
+        "provider_started": true,
+        "usage_unknown": true,
+        "error_type": "TimeoutError",
+        "estimated_tokens": 2705,
+        "cost_unavailable_reason": "provider_usage_missing_estimate_only",
+        "known_cost_usd": 0.0,
+        "total_cost_estimate_usd": 0.0009738,
+        "price_version": "groq-model-pages-2026-12-13-v2",
+        "currency": "USD"
+      }
+    ]
+  },
+  "hw3-final-e887c4c8-load-candidate-20261215-c8r1": {
+    "trace_exports": 31,
+    "trace_pass_count": 31,
+    "trace_json_files": 31,
+    "exact_pass_files": 31,
+    "llm_attempt_spans": {
+      "llm_attempt_spans": 50,
+      "status:completed": 20,
+      "provider_started:True": 21,
+      "usage_unknown:False": 20,
+      "status:failed": 30,
+      "provider_started:False": 29,
+      "usage_unknown:True": 30,
+      "error:QuotaExceeded": 26,
+      "error:TimeoutError": 4
+    },
+    "prompt_tokens": 25133,
+    "completion_tokens": 744,
+    "reasoning_tokens": 122,
+    "cached_prompt_tokens": 2048,
+    "http_attempts_sum_from_spans": 20,
+    "known_cost_sum_usd": "0.00437661",
+    "unknown_cost_increment_usd": "0.00104544",
+    "unknown_usage_estimated_tokens": 2904,
+    "price_versions": {
+      "groq-model-pages-2026-12-13-v2": 21
+    },
+    "currencies": {
+      "USD": 21
+    },
+    "unique_generation_parameter_sets": 1,
+    "latest_safe_rate_limit_headers": {
+      "x-ratelimit-limit-requests": "100",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "80",
+      "x-ratelimit-remaining-tokens": "6711",
+      "x-ratelimit-reset-requests": "4h48m0s",
+      "x-ratelimit-reset-tokens": "9.667s"
+    },
+    "latest_rate_limit_request_id": "310234a6-d043-47c1-ad0c-be50d555c8d8",
+    "latest_rate_limit_trace_id": "598d5d83c5d72636e18d40ce605b8383",
+    "unknown_attempts": [
+      {
+        "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c8r1",
+        "request_id": "310234a6-d043-47c1-ad0c-be50d555c8d8",
+        "trace_id": "598d5d83c5d72636e18d40ce605b8383",
+        "call_number": 2,
+        "attempt": 1,
+        "status": "failed",
+        "provider_started": true,
+        "usage_unknown": true,
+        "error_type": "TimeoutError",
+        "estimated_tokens": 2904,
+        "cost_unavailable_reason": "provider_usage_missing_estimate_only",
+        "known_cost_usd": 0.0,
+        "total_cost_estimate_usd": 0.00104544,
+        "price_version": "groq-model-pages-2026-12-13-v2",
+        "currency": "USD"
+      }
+    ]
+  }
+}

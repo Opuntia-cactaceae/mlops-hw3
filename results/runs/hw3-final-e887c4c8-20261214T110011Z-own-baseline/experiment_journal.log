@@ -1,0 +1,23 @@
+--- local test quota reset preflight 2026-12-14 ---
+experiment_lock=available
+checkpoint_guard_resume=false
+latest_provider_headers: x-ratelimit-limit-requests=100; x-ratelimit-remaining-requests=35; x-ratelimit-reset-requests=15h7m12s (from trace 45227b53b609a025be640333d57bbcb7)
+SQL output follows; secrets excluded
+BEGIN
+DO
+    database    |      window_start      | requests_used | tokens_used 
+----------------+------------------------+---------------+-------------
+ mlops_hw3_test | 2026-12-14 00:00:00+00 |            65 |       95559
+(1 row)
+
+  status   | count 
+-----------+-------
+ completed |     2
+(1 row)
+
+DELETE 1
+ database | window_start | requests_used | tokens_used 
+----------+--------------+---------------+-------------
+(0 rows)
+
+COMMIT

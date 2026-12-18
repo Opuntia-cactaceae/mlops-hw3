@@ -1,0 +1,135 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg16
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-mlops_hw3}
+      POSTGRES_USER: ${POSTGRES_USER:-mlops}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mlops}
+    ports:
+      - "127.0.0.1:${HW3_DB_PORT:-15432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    networks: [internal]
+
+  test-db:
+    image: pgvector/pgvector:0.8.0-pg16
+    profiles: [test]
+    environment:
+      POSTGRES_DB: mlops_hw3_test
+      POSTGRES_USER: mlops
+      POSTGRES_PASSWORD: mlops
+    ports:
+      - "127.0.0.1:${HW3_TEST_DB_PORT:-15433}:5432"
+    volumes:
+      - postgres_test_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    networks: [internal]
+
+  api:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-mlops}:${POSTGRES_PASSWORD:-mlops}@db:5432/${POSTGRES_DB:-mlops_hw3}
+      LLM_PROVIDER: ${LLM_PROVIDER:-mock}
+      LLM_ALLOW_LIVE: ${LLM_ALLOW_LIVE:-false}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4317
+      OTEL_ENABLED: "true"
+      EMBEDDING_CACHE_DIR: /models
+      TIKTOKEN_CACHE_DIR: /tokenizers
+      NIMBUSDESK_BASE_URL: http://nimbusdesk:8081
+      NIMBUSDESK_TOKEN_ALICE: ${NIMBUSDESK_TOKEN_ALICE:-}
+      NIMBUSDESK_TOKEN_ANTON: ${NIMBUSDESK_TOKEN_ANTON:-}
+      NIMBUSDESK_TOKEN_OLGA: ${NIMBUSDESK_TOKEN_OLGA:-}
+      NIMBUSDESK_TOKEN_BORIS: ${NIMBUSDESK_TOKEN_BORIS:-}
+      FAULT_INJECTION_ENABLED: ${FAULT_INJECTION_ENABLED:-false}
+      TRACE_APPROVED_FRAGMENTS: "${TRACE_APPROVED_FRAGMENTS:-}"
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1", "--timeout-graceful-shutdown", "95"]
+    stop_grace_period: 110s
+    ports:
+      - "127.0.0.1:${HW3_API_PORT:-8000}:8000"
+    volumes:
+      - "${EMBEDDING_CACHE_DIR:-./.cache/embeddings}:/models"
+      - "${TIKTOKEN_CACHE_DIR:-./.cache/tiktoken}:/tokenizers"
+    depends_on:
+      db:
+        condition: service_healthy
+      jaeger:
+        condition: service_started
+      nimbusdesk:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+      start_period: 20s
+    restart: unless-stopped
+    networks: [internal]
+
+  nimbusdesk:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-mlops}:${POSTGRES_PASSWORD:-mlops}@db:5432/${POSTGRES_DB:-mlops_hw3}
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4317
+      OTEL_ENABLED: "true"
+      NIMBUSDESK_TOKEN_ALICE: ${NIMBUSDESK_TOKEN_ALICE:-}
+      NIMBUSDESK_TOKEN_ANTON: ${NIMBUSDESK_TOKEN_ANTON:-}
+      NIMBUSDESK_TOKEN_OLGA: ${NIMBUSDESK_TOKEN_OLGA:-}
+      NIMBUSDESK_TOKEN_BORIS: ${NIMBUSDESK_TOKEN_BORIS:-}
+      FAULT_INJECTION_ENABLED: ${FAULT_INJECTION_ENABLED:-false}
+      NIMBUSDESK_FAULT_LOST_RESPONSE: ${NIMBUSDESK_FAULT_LOST_RESPONSE:-false}
+      LLM_PROVIDER: mock
+      LLM_ALLOW_LIVE: "false"
+    # Run migrations once, before either HTTP service can become ready.
+    command: ["sh", "-c", "alembic upgrade head && exec uvicorn services.nimbusdesk.main:app --host 0.0.0.0 --port 8081 --workers 1 --timeout-graceful-shutdown 15"]
+    stop_grace_period: 25s
+    ports:
+      - "127.0.0.1:${HW3_DOMAIN_PORT:-18081}:8081"
+    volumes:
+      - ./data:/app/data:ro
+    depends_on:
+      db:
+        condition: service_healthy
+      jaeger:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8081/health', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+    networks: [internal]
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.61.0
+    environment:
+      COLLECTOR_OTLP_ENABLED: "true"
+    ports:
+      - "127.0.0.1:${HW3_JAEGER_PORT:-16686}:16686"
+    restart: unless-stopped
+    networks: [internal]
+
+networks:
+  internal:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  postgres_test_data:

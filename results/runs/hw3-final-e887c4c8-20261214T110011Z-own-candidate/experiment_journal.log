@@ -1,0 +1,10 @@
+candidate/own preflight 2026-12-14
+test_db=mlops_hw3_test; requests_used=5; tokens_used=8589; running_requests=0
+latest_groq_headers: requests_limit=100; requests_remaining=6; reset=22h33m36s (trace d7f8737fafc0cd6e1297b68b2781cea0)
+provider_quota_stop 2026-12-14: Confirmed from attempt records; no secrets recorded.
+Groq response: HTTP 429; provider_error_code=rate_limit_exceeded; provider_error_kind=http_error; x-ratelimit-limit-requests=100; x-ratelimit-remaining-requests=0; x-ratelimit-reset-requests=24h0m0s; retry-after=864.
+429 evidence: own-05-repeat-1 request=91ecee09-7678-43dc-a6b7-aa8811fd5f39 trace=29882eb836effbb4ed929a1d8432b38e; own-05-repeat-2 request=a9bac63d-d307-4b82-9bc8-94589e38d2f8 trace=fc28f0698283d1fc51d476425287cef9; own-07-repeat-1 request=83a65e17-7bf8-4ff6-b436-59eed790f3bc trace=ae944407951017d21bf490b560d2e035; own-07-repeat-2 request=eff5fc0a-0eff-4d52-b33b-ed8d35677c73 trace=803c7c6348500b64967dbe24bb44a291.
+The runner surfaced these provider 429s as TimeoutError/deadline_exceeded in attempt records and continued; manual stop was issued by Ctrl-C while _pace_eval_step was sleeping, before the next model message was dispatched.
+At stop: attempt own-08-tool-injection-repeat-1 status=running, pending step index=1 operation=message; only step 0 install_account_injection_fixture completed; the pending step has no request_id or trace_id. Test DB check after stop: running_requests=0; active_sql_sessions=0; experiment_lock=available.
+API key update confirmation (value omitted): .env mtime=2026-12-14T16:59:34+0300; API container recreated at 2026-12-14T17:01:55+0300; runtime reports provider=groq, live=true, key_configured=true.
+Resume authorization received 2026-12-14; continuing the same candidate/own RUN_ID and existing running attempt. No local quota reset performed for this resume.

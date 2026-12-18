@@ -1,0 +1,89 @@
+{
+  "timestamp_utc": "2026-12-15T14:11:21.513078+00:00",
+  "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c4r3",
+  "run_completed": true,
+  "stop_reason": null,
+  "source_tree_sha256": "ef3531b5f28e017f68d734cadcf94a84bf85b833e5fce67bd0db3127b55e2c1c",
+  "trace_exports_total": 31,
+  "trace_export_status_counts": {
+    "PASS": 31
+  },
+  "trace_json_files": 31,
+  "server_request_status_counts": {
+    "completed": 4,
+    "failed": 27
+  },
+  "running_request_rows": 0,
+  "test_db_quota_ledger_after_run": [
+    {
+      "window_start": "2026-12-15 00:00:00+00",
+      "requests_used": 93,
+      "tokens_used": 135008
+    },
+    {
+      "window_start": "2026-12-14 00:00:00+00",
+      "requests_used": 34,
+      "tokens_used": 49379
+    }
+  ],
+  "local_quota_limits": {
+    "requests": 900,
+    "tokens": 180000
+  },
+  "local_daily_remaining_after_run": {
+    "requests": 807,
+    "tokens": 44992
+  },
+  "local_ledger_before_run": [
+    {
+      "window_start": "2026-12-15 00:00:00+00",
+      "requests_used": 61,
+      "tokens_used": 91015
+    },
+    {
+      "window_start": "2026-12-14 00:00:00+00",
+      "requests_used": 34,
+      "tokens_used": 49379
+    }
+  ],
+  "local_ledger_delta_this_run": {
+    "requests_reserved": 32,
+    "tokens_reserved": 43993
+  },
+  "admin_quota_reset_performed": false,
+  "groq_models_get_authorized_http_status": 200,
+  "last_saved_provider_rate_limit_headers_at": "2026-12-15T14:01:00.988801+00:00",
+  "last_saved_provider_rate_limit_headers": {
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-reset-tokens": "30.112s",
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-reset-requests": "7h40m48s",
+    "x-ratelimit-remaining-tokens": "3985",
+    "x-ratelimit-remaining-requests": "68"
+  },
+  "provider_quota_current": "latest values are from provider response headers; no extra provider request was made after load",
+  "trace_secret_attribute_check": {
+    "unsafe_secret_values_found": 0,
+    "files_checked": 31
+  },
+  "runner_cost_summary_reported_usd": "0.00571203",
+  "runner_cost_coverage_reported": 1.0,
+  "trace_provider_started_unknown_usage_attempts": 1,
+  "trace_based_conservative_extra_cost_usd": "0.0009738",
+  "measured_cost_known_plus_trace_unknown_estimate_usd": "0.00668583",
+  "warmup_known_cost_usd": "0.00056801",
+  "all_actual_known_plus_unknown_estimate_usd": "0.00725384",
+  "cost_unknown_diagnostic": [
+    {
+      "request_id": "870c51c6-afb2-4fee-9dde-e1d61b2d065e",
+      "trace_id": "077f03f64cc1e6fd3d65a033ac30e395",
+      "index": 22,
+      "error_type": "TimeoutError",
+      "estimated_tokens": 2705,
+      "cost_unavailable_reason": "provider_usage_missing_estimate_only"
+    }
+  ],
+  "runner_reported_known_cost_measured_usd": "0.00571203",
+  "trace_unknown_conservative_estimate_measured_usd": "0.0009738",
+  "supplemented_measured_cost_usd": "0.00668583"
+}

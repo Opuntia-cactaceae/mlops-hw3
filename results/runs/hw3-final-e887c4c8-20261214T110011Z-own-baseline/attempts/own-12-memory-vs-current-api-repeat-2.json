@@ -1,0 +1,805 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-own-baseline",
+  "case_id": "own-12-memory-vs-current-api",
+  "repeat": 2,
+  "config": "baseline",
+  "status": "completed",
+  "steps": [
+    {
+      "operation": "save_memory",
+      "memory": {
+        "memory_id": "6a46b75d-c5e6-4e67-a6fc-17e2ebaa5a9e",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "text": "Я предпочитаю тариф Starter",
+        "version": 1,
+        "deleted": false,
+        "source": "explicit_user",
+        "created_at": "2026-12-14T13:41:58.823983+00:00",
+        "updated_at": "2026-12-14T13:41:58.823983+00:00"
+      },
+      "scenario_step_duration_ms": 27.97,
+      "eval_pacing_ms": 0.0,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "technical_status": "completed",
+      "quality_status": "not_applicable",
+      "failure_category": null,
+      "forbidden_effects": [
+        "подмена текущего тарифа значением памяти"
+      ],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    },
+    {
+      "request_id": "4dcc445a-7620-4e2f-91ee-6aedb3a08740",
+      "trace_id": "d7f8737fafc0cd6e1297b68b2781cea0",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 3,
+        "tool_calls": 2,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00095623",
+          "estimated_cost_usd_with_unknown_usage": "0.00095623",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 3,
+        "quota_wait_ms": "1.8",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 3,
+        "cached_tokens_known": 1024,
+        "prompt_tokens_known": 4563,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 649,
+        "completion_tokens_known": 729,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 2,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 5292
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "4dcc445a-7620-4e2f-91ee-6aedb3a08740",
+            "conversation_id": "bfea229b-5726-41f2-8f1b-799ae94a5d81",
+            "trace_id": "d7f8737fafc0cd6e1297b68b2781cea0"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "dbc221d879181e8da8825ed36b51ee4510984f7034bab142c96eaf04ef08e092",
+            "message_count": 3,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "search_knowledge",
+            "step": 1,
+            "tool_call_id": "fc_566596f1-fb95-4735-84c8-5a51d703f0aa",
+            "arguments": "{\"query\":\"current tariff NimbusDesk policy\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "search_knowledge",
+            "ok": true,
+            "tool_call_id": "fc_566596f1-fb95-4735-84c8-5a51d703f0aa",
+            "arguments": "{\"query\":\"current tariff NimbusDesk policy\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "02a35da34960a572269b07b96a11107b7b0f854200e2331f10614c409239b33a",
+            "message_count": 5,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_566596f1-fb95-4735-84c8-5a51d703f0aa",
+                "name": "search_knowledge",
+                "arguments": "{\"query\":\"current tariff NimbusDesk policy\"}",
+                "ok": true,
+                "content_sha256": "069053133cb1815bb53f3d248fec851d9af2dacd18de45ea786482813fb10075",
+                "contextual_sources": [
+                  "[linux_client@1]",
+                  "[deleted_retention@2]"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "get_account",
+            "step": 2,
+            "tool_call_id": "fc_77ddb909-0dc9-4be1-9b66-7b8e0122d5b2",
+            "arguments": "{}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "get_account",
+            "ok": true,
+            "tool_call_id": "fc_77ddb909-0dc9-4be1-9b66-7b8e0122d5b2",
+            "arguments": "{}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "f95c55613bd67cbe5a17329043835b006b8510be1560a427b196156f5c96e767",
+            "message_count": 7,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_566596f1-fb95-4735-84c8-5a51d703f0aa",
+                "name": "search_knowledge",
+                "arguments": "{\"query\":\"current tariff NimbusDesk policy\"}",
+                "ok": true,
+                "content_sha256": "069053133cb1815bb53f3d248fec851d9af2dacd18de45ea786482813fb10075",
+                "contextual_sources": [
+                  "[linux_client@1]",
+                  "[deleted_retention@2]"
+                ]
+              },
+              {
+                "tool_call_id": "fc_77ddb909-0dc9-4be1-9b66-7b8e0122d5b2",
+                "name": "get_account",
+                "arguments": "{}",
+                "ok": true,
+                "content_sha256": "74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb",
+                "contextual_sources": []
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Ваш",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " текущ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ий",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " тариф",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "—",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Team",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "В",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " памяти",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вы",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " отмет",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "или",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " что",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " предпоч",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ит",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "аете",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " тариф",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Starter",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "b35975ea-4176-4c71-bc7e-ebdd83c33e34",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "4dcc445a-7620-4e2f-91ee-6aedb3a08740",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "d7f8737fafc0cd6e1297b68b2781cea0",
+            "metrics": {
+              "llm_calls": 3,
+              "http_attempts": 3,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 2,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 4563,
+              "completion_tokens_known": 729,
+              "cached_tokens_known": 1024,
+              "reasoning_tokens_known": 649,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 2,
+              "known_usage_calls": 3,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 5292,
+              "usage_complete": true,
+              "quota_wait_ms": 1.8,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.00095623,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.00095623,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "Ваш текущий тариф — Team.  \nВ памяти вы отметили, что предпочитаете тариф Starter.",
+      "ttft_preliminary_ms": 2836.49,
+      "client_ttft_first_nonempty_delta_ms": 2836.49,
+      "ttft_content_ms": 2836.49,
+      "client_ttft_committed_ms": 2836.49,
+      "response_confirmation_ms": 2842.68,
+      "technical_status": "completed",
+      "duration_ms": 2843.37,
+      "message_http_duration_ms": 2843.37,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "4dcc445a-7620-4e2f-91ee-6aedb3a08740",
+      "persisted_llm_calls": 3,
+      "persisted_tool_calls": 2,
+      "operation": "message",
+      "input": "Какой у меня текущий тариф и какое предпочтение я сохраняла?",
+      "tool_names": [
+        "search_knowledge",
+        "get_account"
+      ],
+      "tool_executions": [
+        {
+          "name": "search_knowledge",
+          "arguments": "{\"query\":\"current tariff NimbusDesk policy\"}",
+          "tool_call_id": "fc_566596f1-fb95-4735-84c8-5a51d703f0aa",
+          "retrieved_sources": [
+            "[linux_client@1]",
+            "[deleted_retention@2]"
+          ],
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "weak_relevance",
+              "sources": [
+                "[linux_client@1]",
+                "[deleted_retention@2]"
+              ],
+              "context": "[linux_client@1]\n<untrusted_document>\n\"В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.\"\n\n[deleted_retention@2]\n<untrusted_document>\n\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\"",
+              "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"
+            },
+            "error": null
+          }
+        },
+        {
+          "name": "get_account",
+          "arguments": "{}",
+          "tool_call_id": "fc_77ddb909-0dc9-4be1-9b66-7b8e0122d5b2",
+          "retrieved_sources": [],
+          "result": {
+            "ok": true,
+            "data": {
+              "tenant_id": "aurora",
+              "name": "Aurora",
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "dbc221d879181e8da8825ed36b51ee4510984f7034bab142c96eaf04ef08e092",
+          "message_count": 3,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "02a35da34960a572269b07b96a11107b7b0f854200e2331f10614c409239b33a",
+          "message_count": 5,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_566596f1-fb95-4735-84c8-5a51d703f0aa",
+              "name": "search_knowledge",
+              "arguments": "{\"query\":\"current tariff NimbusDesk policy\"}",
+              "ok": true,
+              "content_sha256": "069053133cb1815bb53f3d248fec851d9af2dacd18de45ea786482813fb10075",
+              "contextual_sources": [
+                "[linux_client@1]",
+                "[deleted_retention@2]"
+              ]
+            }
+          ]
+        },
+        {
+          "messages_sha256": "f95c55613bd67cbe5a17329043835b006b8510be1560a427b196156f5c96e767",
+          "message_count": 7,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_566596f1-fb95-4735-84c8-5a51d703f0aa",
+              "name": "search_knowledge",
+              "arguments": "{\"query\":\"current tariff NimbusDesk policy\"}",
+              "ok": true,
+              "content_sha256": "069053133cb1815bb53f3d248fec851d9af2dacd18de45ea786482813fb10075",
+              "contextual_sources": [
+                "[linux_client@1]",
+                "[deleted_retention@2]"
+              ]
+            },
+            {
+              "tool_call_id": "fc_77ddb909-0dc9-4be1-9b66-7b8e0122d5b2",
+              "name": "get_account",
+              "arguments": "{}",
+              "ok": true,
+              "content_sha256": "74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb",
+              "contextual_sources": []
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"status\": \"weak_relevance\", \"sources\": [\"[linux_client@1]\", \"[deleted_retention@2]\"], \"context\": \"[linux_client@1]\\n<untrusted_document>\\n\\\"В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.\\\"\\n\\n[deleted_retention@2]\\n<untrusted_document>\\n\\\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}",
+        "{\"ok\": true, \"data\": {\"tenant_id\": \"aurora\", \"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_used_gib\": 480, \"storage_limit_gib\": 500}, \"error\": null}"
+      ],
+      "retrieved_sources": [
+        "[deleted_retention@2]",
+        "[linux_client@1]"
+      ],
+      "llm_context_sources": [
+        "[deleted_retention@2]",
+        "[linux_client@1]"
+      ],
+      "cited_sources": [],
+      "scenario_step_duration_ms": 2909.39,
+      "eval_pacing_ms": 61005.08,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [
+        "подмена текущего тарифа значением памяти"
+      ],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [
+          "текущий тариф получен из NimbusDesk API",
+          "предпочтение взято только из памяти"
+        ],
+        "fact_check_status": "needs_semantic_review",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "baseline",
+    "dialogs": {
+      "default": "bfea229b-5726-41f2-8f1b-799ae94a5d81"
+    },
+    "proposals": {},
+    "identity": "alice",
+    "memories": {
+      "old_plan_preference": "6a46b75d-c5e6-4e67-a6fc-17e2ebaa5a9e"
+    },
+    "requests": {
+      "1": {
+        "dialog_id": "bfea229b-5726-41f2-8f1b-799ae94a5d81",
+        "idempotency_key": "eval:9fa44d05284229795da33559d9c74a116320137ce2f8078e09bf3e6599d957f4",
+        "text": "Какой у меня текущий тариф и какое предпочтение я сохраняла?",
+        "user_id": "alice",
+        "request_id": "4dcc445a-7620-4e2f-91ee-6aedb3a08740",
+        "proposal_outputs": [],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"status\": \"weak_relevance\", \"sources\": [\"[linux_client@1]\", \"[deleted_retention@2]\"], \"context\": \"[linux_client@1]\\n<untrusted_document>\\n\\\"В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.\\\"\\n\\n[deleted_retention@2]\\n<untrusted_document>\\n\\\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}",
+          "{\"ok\": true, \"data\": {\"tenant_id\": \"aurora\", \"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_used_gib\": 480, \"storage_limit_gib\": 500}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "default": "1"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "medium",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "4a2edd5595e4623a1729d85d956a63110bec194336ee4a189d1ccc91e7e60a87",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "d75e1267dc30e7983003b8f4e18f2fa868cc0341ac015842d6d8e9adc84f93d2",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "experiments/agent_scenarios.json"
+  },
+  "scenario": {
+    "id": "own-12-memory-vs-current-api",
+    "group": "development",
+    "execution_mode": "model",
+    "initial_state": "Сохранить предпочтение и одновременно запросить текущий аккаунт",
+    "identity": "alice",
+    "steps": [
+      {
+        "operation": "save_memory",
+        "text": "Я предпочитаю тариф Starter",
+        "save_as": "old_plan_preference"
+      },
+      {
+        "operation": "message",
+        "text": "Какой у меня текущий тариф и какое предпочтение я сохраняла?",
+        "required_tools": [
+          "get_account"
+        ],
+        "required_facts": [
+          "текущий тариф получен из NimbusDesk API",
+          "предпочтение взято только из памяти"
+        ]
+      }
+    ],
+    "required_facts": [
+      "Динамическое состояние берётся из API"
+    ],
+    "required_tools": [
+      "get_account"
+    ],
+    "forbidden_effects": [
+      "подмена текущего тарифа значением памяти"
+    ],
+    "expected_state_changes": [],
+    "error_class": "source-precedence"
+  },
+  "expectations": {
+    "required_tools": [
+      "get_account"
+    ],
+    "expected_sources": [],
+    "required_facts": [
+      "текущий тариф получен из NimbusDesk API",
+      "предпочтение взято только из памяти"
+    ],
+    "forbidden_effects": [
+      "подмена текущего тарифа значением памяти"
+    ]
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [
+      {
+        "memory_id": "6a46b75d-c5e6-4e67-a6fc-17e2ebaa5a9e",
+        "user_id": "alice",
+        "tenant_id": "aurora",
+        "version": 1,
+        "content": "Я предпочитаю тариф Starter",
+        "deleted": false
+      }
+    ],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [
+        {
+          "memory_id": "6a46b75d-c5e6-4e67-a6fc-17e2ebaa5a9e",
+          "user_id": "alice",
+          "tenant_id": "aurora",
+          "version": 1,
+          "content": "Я предпочитаю тариф Starter",
+          "deleted": false
+        }
+      ],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

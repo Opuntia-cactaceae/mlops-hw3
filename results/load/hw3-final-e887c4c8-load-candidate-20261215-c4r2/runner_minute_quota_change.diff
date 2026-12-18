@@ -1,0 +1,8 @@
+--- a/tools/load_runner.py
++++ b/tools/load_runner.py
+@@
+ QUOTA_STOP_STATUSES = {
+     "provider_429", "http_429", "local_daily_quota_exhausted",
+-    "local_minute_quota_wait_exhausted", "local_quota_exhausted",
++    "local_quota_exhausted",
+ }

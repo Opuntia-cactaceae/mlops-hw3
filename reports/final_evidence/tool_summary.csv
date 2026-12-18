@@ -1,0 +1,13 @@
+profile,tool,calls,ok,failed,unknown
+baseline,get_account,15,15,0,0
+baseline,get_service_status,2,2,0,0
+baseline,get_ticket,6,2,4,0
+baseline,prepare_ticket_proposal,11,11,0,0
+baseline,search_knowledge,44,40,4,0
+baseline,update_ticket_proposal,1,0,1,0
+candidate,get_account,16,16,0,0
+candidate,get_service_status,2,2,0,0
+candidate,get_ticket,4,2,2,0
+candidate,prepare_ticket_proposal,10,10,0,0
+candidate,search_knowledge,36,36,0,0
+candidate,update_ticket_proposal,2,1,1,0

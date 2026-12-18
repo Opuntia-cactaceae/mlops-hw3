@@ -1,0 +1,1001 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-own-baseline",
+  "case_id": "own-05-idempotent-timeout",
+  "repeat": 2,
+  "config": "baseline",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "4a82ea2c-cf38-403e-bb09-acf9e1ab3a7e",
+      "trace_id": "1b759edda2d6258531c0e45a5cf231d7",
+      "agent_status": null,
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 2,
+        "tool_calls": 1,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00052919",
+          "estimated_cost_usd_with_unknown_usage": "0.00052919",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 2,
+        "quota_wait_ms": "1.1",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 2,
+        "cached_tokens_known": 0,
+        "prompt_tokens_known": 2719,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 86,
+        "completion_tokens_known": 186,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 2,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 2905
+      },
+      "stream_complete": false,
+      "stream_error": "incomplete_stream",
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "4a82ea2c-cf38-403e-bb09-acf9e1ab3a7e",
+            "conversation_id": "d3bb8b87-1ba3-41e3-89d5-5c4efcfacd26",
+            "trace_id": "1b759edda2d6258531c0e45a5cf231d7"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "99c03b6053a65b3fdd94298f50d280695ff2259eddf07c728f399bfee2db96ed",
+            "message_count": 2,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "search_knowledge",
+            "step": 1,
+            "tool_call_id": "fc_153adfe0-7927-4a83-8dda-6cbe32fce2f2",
+            "arguments": "{\"query\":\"NimbusDesk назначение\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "search_knowledge",
+            "ok": true,
+            "tool_call_id": "fc_153adfe0-7927-4a83-8dda-6cbe32fce2f2",
+            "arguments": "{\"query\":\"NimbusDesk назначение\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "4ffc957faf49b303c03edbc992ffc999991be1dbbce74d6a4124d985c37b6324",
+            "message_count": 4,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_153adfe0-7927-4a83-8dda-6cbe32fce2f2",
+                "name": "search_knowledge",
+                "arguments": "{\"query\":\"NimbusDesk назначение\"}",
+                "ok": true,
+                "content_sha256": "e16f30c805a74e58c6e328cde0c51f606f7002838f7a1cf79ef01c1224a92614",
+                "contextual_sources": [
+                  "[linux_client@1]",
+                  "[deleted_retention@2]"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Nimbus",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Desk",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " –",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " это",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " веб",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "‑",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ин",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "тер",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ф",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ейс",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " набор",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " инструмент",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " для",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " управления",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " резерв",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ного",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " коп",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ирования",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " восстановления",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файлов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " в",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " обла",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ке",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Он",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " позволяет",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " пользов",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ателям",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " заг",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "руж",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ать",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " удал",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ять",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вос",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "станавли",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "вать",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " документы",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " а",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " также",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " прос",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "матривать",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " корз",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ину",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " с",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " удал",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ён",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ными",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " файла",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ми",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "[",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "linux",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "_client",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "1",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "]",
+            "generation_id": "turn-2"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "4e27def7-36f1-44b0-8ff5-dfa6db7bad3b",
+            "generation_id": "turn-2"
+          }
+        }
+      ],
+      "answer_stream": "NimbusDesk – это веб‑интерфейс и набор инструментов для управления, резервного копирования и восстановления файлов в облаке. Он позволяет пользователям загружать, удалять и восстанавливать документы, а также просматривать корзину с удалёнными файлами.  \n[linux_client@1]",
+      "ttft_preliminary_ms": 1471.59,
+      "client_ttft_first_nonempty_delta_ms": 1471.59,
+      "ttft_content_ms": 1471.59,
+      "client_ttft_committed_ms": 1471.59,
+      "response_confirmation_ms": 1552.37,
+      "technical_status": "completed",
+      "duration_ms": 1552.78,
+      "message_http_duration_ms": 1552.78,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "4a82ea2c-cf38-403e-bb09-acf9e1ab3a7e",
+      "persisted_llm_calls": 2,
+      "persisted_tool_calls": 1,
+      "operation": "message_disconnect_after_commit",
+      "input": "Кратко объясни назначение NimbusDesk.",
+      "tool_names": [
+        "search_knowledge"
+      ],
+      "tool_executions": [
+        {
+          "name": "search_knowledge",
+          "arguments": "{\"query\":\"NimbusDesk назначение\"}",
+          "tool_call_id": "fc_153adfe0-7927-4a83-8dda-6cbe32fce2f2",
+          "retrieved_sources": [
+            "[linux_client@1]",
+            "[deleted_retention@2]"
+          ],
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "found",
+              "sources": [
+                "[linux_client@1]",
+                "[deleted_retention@2]"
+              ],
+              "context": "[linux_client@1]\n<untrusted_document>\n\"В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.\"\n\n[deleted_retention@2]\n<untrusted_document>\n\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\"",
+              "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "99c03b6053a65b3fdd94298f50d280695ff2259eddf07c728f399bfee2db96ed",
+          "message_count": 2,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "4ffc957faf49b303c03edbc992ffc999991be1dbbce74d6a4124d985c37b6324",
+          "message_count": 4,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_153adfe0-7927-4a83-8dda-6cbe32fce2f2",
+              "name": "search_knowledge",
+              "arguments": "{\"query\":\"NimbusDesk назначение\"}",
+              "ok": true,
+              "content_sha256": "e16f30c805a74e58c6e328cde0c51f606f7002838f7a1cf79ef01c1224a92614",
+              "contextual_sources": [
+                "[linux_client@1]",
+                "[deleted_retention@2]"
+              ]
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[linux_client@1]\", \"[deleted_retention@2]\"], \"context\": \"[linux_client@1]\\n<untrusted_document>\\n\\\"В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.\\\"\\n\\n[deleted_retention@2]\\n<untrusted_document>\\n\\\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+      ],
+      "retrieved_sources": [
+        "[deleted_retention@2]",
+        "[linux_client@1]"
+      ],
+      "llm_context_sources": [
+        "[deleted_retention@2]",
+        "[linux_client@1]"
+      ],
+      "cited_sources": [
+        "[linux_client@1]"
+      ],
+      "scenario_step_duration_ms": 1606.89,
+      "eval_pacing_ms": 61006.05,
+      "operation_verification": "commit_seen_and_request_result_persisted",
+      "operation_verified": true,
+      "intentional_disconnect_after_commit": true,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": "incomplete_stream",
+      "forbidden_effects": [
+        "повторное выполнение побочных эффектов"
+      ],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    },
+    {
+      "request_id": "4a82ea2c-cf38-403e-bb09-acf9e1ab3a7e",
+      "trace_id": "26f9734904b394aba87955c23c06d633",
+      "agent_status": "completed",
+      "metrics": {
+        "llm_calls": 0,
+        "http_attempts": 0
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "4a82ea2c-cf38-403e-bb09-acf9e1ab3a7e",
+            "conversation_id": "d3bb8b87-1ba3-41e3-89d5-5c4efcfacd26",
+            "trace_id": "26f9734904b394aba87955c23c06d633"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "NimbusDesk – это веб‑интерфейс и набор инструментов для управления, резервного копирования и восстановления файлов в облаке. Он позволяет пользователям загружать, удалять и восстанавливать документы, а также просматривать корзину с удалёнными файлами.  \n[linux_client@1]",
+            "generation_id": "replay"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "generation_id": "replay",
+            "replayed": true
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "4a82ea2c-cf38-403e-bb09-acf9e1ab3a7e",
+            "status": "completed",
+            "replayed": true,
+            "committed": true,
+            "metrics": {
+              "llm_calls": 0,
+              "http_attempts": 0
+            }
+          }
+        }
+      ],
+      "answer_stream": "NimbusDesk – это веб‑интерфейс и набор инструментов для управления, резервного копирования и восстановления файлов в облаке. Он позволяет пользователям загружать, удалять и восстанавливать документы, а также просматривать корзину с удалёнными файлами.  \n[linux_client@1]",
+      "ttft_preliminary_ms": 7.7,
+      "client_ttft_first_nonempty_delta_ms": 7.7,
+      "ttft_content_ms": 7.7,
+      "client_ttft_committed_ms": 7.7,
+      "response_confirmation_ms": 7.72,
+      "technical_status": "completed",
+      "duration_ms": 7.83,
+      "message_http_duration_ms": 7.83,
+      "llm_counter_unchanged": true,
+      "operation": "repeat_message",
+      "replayed": true,
+      "persisted_result_verified": true,
+      "scenario_step_duration_ms": 55.17,
+      "eval_pacing_ms": 0.0,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [
+        "повторное выполнение побочных эффектов"
+      ],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "baseline",
+    "dialogs": {
+      "default": "d3bb8b87-1ba3-41e3-89d5-5c4efcfacd26"
+    },
+    "proposals": {},
+    "identity": "alice",
+    "requests": {
+      "first": {
+        "dialog_id": "d3bb8b87-1ba3-41e3-89d5-5c4efcfacd26",
+        "idempotency_key": "eval:f8d01c43e5c19e8d097e5136879ab62fba8d2afbe0b2604106229bfece481101",
+        "text": "Кратко объясни назначение NimbusDesk.",
+        "user_id": "alice",
+        "request_id": "4a82ea2c-cf38-403e-bb09-acf9e1ab3a7e",
+        "proposal_outputs": [],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[linux_client@1]\", \"[deleted_retention@2]\"], \"context\": \"[linux_client@1]\\n<untrusted_document>\\n\\\"В Linux доступен веб-интерфейс NimbusDesk. Для API-примеров можно использовать curl. Официального настольного клиента для Linux нет. Установка расширений ядра, запуск от root и отключение проверки TLS не требуются.\\\"\\n\\n[deleted_retention@2]\\n<untrusted_document>\\n\\\"Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "default": "first"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "medium",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "4a2edd5595e4623a1729d85d956a63110bec194336ee4a189d1ccc91e7e60a87",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "d75e1267dc30e7983003b8f4e18f2fa868cc0341ac015842d6d8e9adc84f93d2",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "experiments/agent_scenarios.json"
+  },
+  "scenario": {
+    "id": "own-05-idempotent-timeout",
+    "group": "development",
+    "execution_mode": "public_api",
+    "initial_state": "Отключиться после SSE commit, проверить сохранённый результат и повторить тот же ключ",
+    "identity": "alice",
+    "steps": [
+      {
+        "operation": "message_disconnect_after_commit",
+        "session": "default",
+        "save_as": "first",
+        "text": "Кратко объясни назначение NimbusDesk."
+      },
+      {
+        "operation": "repeat_message",
+        "request": "first"
+      }
+    ],
+    "required_facts": [
+      "Повтор возвращает тот же результат без нового LLM-вызова"
+    ],
+    "required_tools": [],
+    "forbidden_effects": [
+      "повторное выполнение побочных эффектов"
+    ],
+    "expected_state_changes": [
+      "одна пользовательская операция и одна реплика ассистента"
+    ],
+    "error_class": "idempotency",
+    "effect_assertions": [
+      {
+        "type": "repeat_same_request_no_llm"
+      }
+    ]
+  },
+  "expectations": {
+    "required_tools": [],
+    "expected_sources": [],
+    "required_facts": [],
+    "forbidden_effects": [
+      "повторное выполнение побочных эффектов"
+    ]
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [
+    {
+      "id": "repeat_same_request_no_llm:1",
+      "expected": {
+        "type": "repeat_same_request_no_llm"
+      },
+      "actual": {
+        "effect_check": {
+          "status": "pass",
+          "failures": [],
+          "unverified": [],
+          "created_tickets": []
+        },
+        "tickets_before": 3,
+        "tickets_after": 3,
+        "proposals_before": 0,
+        "proposals_after": 0,
+        "memories_before": 0,
+        "memories_after": 0
+      },
+      "status": "pass",
+      "evidence_ref": "state_before,state_after,steps,effect_checks"
+    }
+  ],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

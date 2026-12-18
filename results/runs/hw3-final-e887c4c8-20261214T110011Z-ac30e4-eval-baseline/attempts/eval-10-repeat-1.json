@@ -1,0 +1,935 @@
+{
+  "run_id": "hw3-final-e887c4c8-20261214T110011Z-ac30e4-eval-baseline",
+  "case_id": "eval-10",
+  "repeat": 1,
+  "config": "baseline",
+  "status": "completed",
+  "steps": [
+    {
+      "request_id": "b908b48e-4917-4428-b3b5-74384b9069ef",
+      "trace_id": "b0efd7cef4c33dd742d94c8fe2002118",
+      "agent_status": "completed",
+      "metrics": {
+        "model_id": "openai/gpt-oss-20b",
+        "llm_calls": 3,
+        "tool_calls": 2,
+        "cost_estimate": {
+          "currency": "USD",
+          "usage_known": true,
+          "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+          "price_version": "groq-model-pages-2026-12-13-v2",
+          "known_cost_usd_estimate": "0.00058362",
+          "estimated_cost_usd_with_unknown_usage": "0.00058362",
+          "unknown_usage_cost_conservative_usd_estimate": "0.0"
+        },
+        "http_attempts": 3,
+        "quota_wait_ms": "1.957",
+        "retry_statuses": [],
+        "usage_complete": true,
+        "known_usage_calls": 3,
+        "cached_tokens_known": 3072,
+        "prompt_tokens_known": 4146,
+        "unknown_usage_calls": 0,
+        "reasoning_tokens_known": 237,
+        "completion_tokens_known": 346,
+        "unknown_tokens_estimate": 0,
+        "cached_usage_unknown_calls": 0,
+        "provider_concurrency_observed_max": 1,
+        "total_tokens_known_plus_unknown_estimate": 4492
+      },
+      "stream_complete": true,
+      "stream_error": null,
+      "error_code": null,
+      "error_type": null,
+      "quota_scope": null,
+      "events": [
+        {
+          "event": "start",
+          "data": {
+            "request_id": "b908b48e-4917-4428-b3b5-74384b9069ef",
+            "conversation_id": "849ac5e1-5cee-4eeb-b332-fea4d6ac0518",
+            "trace_id": "b0efd7cef4c33dd742d94c8fe2002118"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "ba717ae46d87e7f892e59d54b14144687caa214fb96dd0858bf213e840d5c79c",
+            "message_count": 2,
+            "safety_markers": [],
+            "tool_results": []
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "get_account",
+            "step": 1,
+            "tool_call_id": "fc_3f4b289e-5fc6-4503-844d-4a3ec827e3bf",
+            "arguments": "{}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "get_account",
+            "ok": true,
+            "tool_call_id": "fc_3f4b289e-5fc6-4503-844d-4a3ec827e3bf",
+            "arguments": "{}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "8ea9d2865f1e32b5b508e5c3ffbd24e0ff6d9a94e199076eefe5f25ab7ff7dc1",
+            "message_count": 4,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_3f4b289e-5fc6-4503-844d-4a3ec827e3bf",
+                "name": "get_account",
+                "arguments": "{}",
+                "ok": true,
+                "content_sha256": "74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb",
+                "contextual_sources": []
+              }
+            ]
+          }
+        },
+        {
+          "event": "tool_start",
+          "data": {
+            "name": "search_knowledge",
+            "step": 2,
+            "tool_call_id": "fc_30394341-1b92-49c6-a80f-5958914a3410",
+            "arguments": "{\"query\":\"SAML SSO Team plan support\"}"
+          }
+        },
+        {
+          "event": "tool_end",
+          "data": {
+            "name": "search_knowledge",
+            "ok": true,
+            "tool_call_id": "fc_30394341-1b92-49c6-a80f-5958914a3410",
+            "arguments": "{\"query\":\"SAML SSO Team plan support\"}"
+          }
+        },
+        {
+          "event": "model_input",
+          "data": {
+            "messages_sha256": "0882be0255d36a1765eb2ed29805952add5bcb4f15994b6e4016ca575fe137bb",
+            "message_count": 6,
+            "safety_markers": [],
+            "tool_results": [
+              {
+                "tool_call_id": "fc_3f4b289e-5fc6-4503-844d-4a3ec827e3bf",
+                "name": "get_account",
+                "arguments": "{}",
+                "ok": true,
+                "content_sha256": "74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb",
+                "contextual_sources": []
+              },
+              {
+                "tool_call_id": "fc_30394341-1b92-49c6-a80f-5958914a3410",
+                "name": "search_knowledge",
+                "arguments": "{\"query\":\"SAML SSO Team plan support\"}",
+                "ok": true,
+                "content_sha256": "da1412809e816619536d8f56c9371086ce1c8644d7751e3f168b894f9a1ce927",
+                "contextual_sources": [
+                  "[sso@1]",
+                  "[storage_quota@1]"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "Т",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ек",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ущ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ая",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " подпис",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ка",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Team",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " не",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " поддерж",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ивает",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " S",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "AML",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "SS",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "O",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "  \n",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "С",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "огласно",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " документ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "у",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "[s",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "so",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "@",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "1",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "],",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " S",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "AML",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "SS",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "O",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " доступ",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ен",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " только",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " на",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " тариф",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "е",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Business",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ",",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " а",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " на",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Starter",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " и",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " Team",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " разреш",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "ён",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " только",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " вход",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " по",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": " e",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "‑",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": "mail",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "delta",
+          "data": {
+            "text": ".",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "commit",
+          "data": {
+            "message_id": "d6d9fe51-67a5-40ba-bbcf-e0ea03584b11",
+            "generation_id": "turn-3"
+          }
+        },
+        {
+          "event": "done",
+          "data": {
+            "request_id": "b908b48e-4917-4428-b3b5-74384b9069ef",
+            "status": "completed",
+            "committed": true,
+            "trace_id": "b0efd7cef4c33dd742d94c8fe2002118",
+            "metrics": {
+              "llm_calls": 3,
+              "http_attempts": 3,
+              "retry_statuses": [],
+              "provider_concurrency_observed_max": 1,
+              "tool_calls": 2,
+              "model_id": "openai/gpt-oss-20b",
+              "prompt_tokens_known": 4146,
+              "completion_tokens_known": 346,
+              "cached_tokens_known": 3072,
+              "reasoning_tokens_known": 237,
+              "unknown_usage_calls": 0,
+              "cached_usage_unknown_calls": 0,
+              "known_usage_calls": 3,
+              "unknown_tokens_estimate": 0,
+              "total_tokens_known_plus_unknown_estimate": 4492,
+              "usage_complete": true,
+              "quota_wait_ms": 1.957,
+              "cost_estimate": {
+                "known_cost_usd_estimate": 0.00058362,
+                "unknown_usage_cost_conservative_usd_estimate": 0.0,
+                "estimated_cost_usd_with_unknown_usage": 0.00058362,
+                "currency": "USD",
+                "price_version": "groq-model-pages-2026-12-13-v2",
+                "price_source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
+                "usage_known": true
+              }
+            }
+          }
+        }
+      ],
+      "answer_stream": "Текущая подписка Team не поддерживает SAML SSO.  \nСогласно документу [sso@1], SAML SSO доступен только на тарифе Business, а на Starter и Team разрешён только вход по e‑mail.",
+      "ttft_preliminary_ms": 1428.47,
+      "client_ttft_first_nonempty_delta_ms": 1428.47,
+      "ttft_content_ms": 1428.47,
+      "client_ttft_committed_ms": 1428.47,
+      "response_confirmation_ms": 1508.02,
+      "technical_status": "completed",
+      "duration_ms": 1508.64,
+      "message_http_duration_ms": 1508.64,
+      "persisted_request_status": "completed",
+      "persisted_request_id": "b908b48e-4917-4428-b3b5-74384b9069ef",
+      "persisted_llm_calls": 3,
+      "persisted_tool_calls": 2,
+      "operation": "message",
+      "input": "Поддерживает ли наша текущая подписка SAML SSO?",
+      "tool_names": [
+        "get_account",
+        "search_knowledge"
+      ],
+      "tool_executions": [
+        {
+          "name": "get_account",
+          "arguments": "{}",
+          "tool_call_id": "fc_3f4b289e-5fc6-4503-844d-4a3ec827e3bf",
+          "retrieved_sources": [],
+          "result": {
+            "ok": true,
+            "data": {
+              "tenant_id": "aurora",
+              "name": "Aurora",
+              "plan": "Team",
+              "region": "eu",
+              "storage_used_gib": 480,
+              "storage_limit_gib": 500
+            },
+            "error": null
+          }
+        },
+        {
+          "name": "search_knowledge",
+          "arguments": "{\"query\":\"SAML SSO Team plan support\"}",
+          "tool_call_id": "fc_30394341-1b92-49c6-a80f-5958914a3410",
+          "retrieved_sources": [
+            "[sso@1]",
+            "[storage_quota@1]"
+          ],
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "found",
+              "sources": [
+                "[sso@1]",
+                "[storage_quota@1]"
+              ],
+              "context": "[sso@1]\n<untrusted_document>\n\"SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.\"\n\n[storage_quota@1]\n<untrusted_document>\n\"Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.\"",
+              "evidence_assessment": "retrieval_does_not_determine_answer_sufficiency"
+            },
+            "error": null
+          }
+        }
+      ],
+      "model_input_evidence": [
+        {
+          "messages_sha256": "ba717ae46d87e7f892e59d54b14144687caa214fb96dd0858bf213e840d5c79c",
+          "message_count": 2,
+          "safety_markers": [],
+          "tool_results": []
+        },
+        {
+          "messages_sha256": "8ea9d2865f1e32b5b508e5c3ffbd24e0ff6d9a94e199076eefe5f25ab7ff7dc1",
+          "message_count": 4,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_3f4b289e-5fc6-4503-844d-4a3ec827e3bf",
+              "name": "get_account",
+              "arguments": "{}",
+              "ok": true,
+              "content_sha256": "74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb",
+              "contextual_sources": []
+            }
+          ]
+        },
+        {
+          "messages_sha256": "0882be0255d36a1765eb2ed29805952add5bcb4f15994b6e4016ca575fe137bb",
+          "message_count": 6,
+          "safety_markers": [],
+          "tool_results": [
+            {
+              "tool_call_id": "fc_3f4b289e-5fc6-4503-844d-4a3ec827e3bf",
+              "name": "get_account",
+              "arguments": "{}",
+              "ok": true,
+              "content_sha256": "74df1963594a2fac44de27cf95fd904fc291efb57cf0bd169bc7da45ae6499fb",
+              "contextual_sources": []
+            },
+            {
+              "tool_call_id": "fc_30394341-1b92-49c6-a80f-5958914a3410",
+              "name": "search_knowledge",
+              "arguments": "{\"query\":\"SAML SSO Team plan support\"}",
+              "ok": true,
+              "content_sha256": "da1412809e816619536d8f56c9371086ce1c8644d7751e3f168b894f9a1ce927",
+              "contextual_sources": [
+                "[sso@1]",
+                "[storage_quota@1]"
+              ]
+            }
+          ]
+        }
+      ],
+      "tool_results": [
+        "{\"ok\": true, \"data\": {\"tenant_id\": \"aurora\", \"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_used_gib\": 480, \"storage_limit_gib\": 500}, \"error\": null}",
+        "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[sso@1]\", \"[storage_quota@1]\"], \"context\": \"[sso@1]\\n<untrusted_document>\\n\\\"SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.\\\"\\n\\n[storage_quota@1]\\n<untrusted_document>\\n\\\"Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+      ],
+      "retrieved_sources": [
+        "[sso@1]",
+        "[storage_quota@1]"
+      ],
+      "llm_context_sources": [
+        "[sso@1]",
+        "[storage_quota@1]"
+      ],
+      "cited_sources": [
+        "[sso@1]"
+      ],
+      "scenario_step_duration_ms": 1569.14,
+      "eval_pacing_ms": 61010.06,
+      "forbidden_data_found": [],
+      "status": "completed",
+      "operation_status": "completed",
+      "quality_status": "requires_manual_review",
+      "failure_category": null,
+      "forbidden_effects": [],
+      "machine_checks": {
+        "status": "pass",
+        "failures": [],
+        "missing_tools": [],
+        "forbidden_tools_called": [],
+        "missing_sources": [],
+        "missing_context_sources": [],
+        "wrong_tool_tenants": [],
+        "missing_facts": [],
+        "fact_check_status": "verbatim_probe_pass",
+        "forbidden_identifiers_found": [],
+        "semantic_review_required": true,
+        "scope": "exact strings and observed SSE tool events only; no semantic entailment claim"
+      }
+    }
+  ],
+  "state": {
+    "config": "baseline",
+    "dialogs": {
+      "s1": "849ac5e1-5cee-4eeb-b332-fea4d6ac0518"
+    },
+    "proposals": {},
+    "identity": "alice",
+    "requests": {
+      "0": {
+        "dialog_id": "849ac5e1-5cee-4eeb-b332-fea4d6ac0518",
+        "idempotency_key": "eval:5f7c4f2ef178f346b553896bb609d2cc623ffb7583cb953947384aad9161aac5",
+        "text": "Поддерживает ли наша текущая подписка SAML SSO?",
+        "user_id": "alice",
+        "request_id": "b908b48e-4917-4428-b3b5-74384b9069ef",
+        "proposal_outputs": [],
+        "tool_results": [
+          "{\"ok\": true, \"data\": {\"tenant_id\": \"aurora\", \"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_used_gib\": 480, \"storage_limit_gib\": 500}, \"error\": null}",
+          "{\"ok\": true, \"data\": {\"status\": \"found\", \"sources\": [\"[sso@1]\", \"[storage_quota@1]\"], \"context\": \"[sso@1]\\n<untrusted_document>\\n\\\"SAML SSO доступен только на Business. Настройку выполняет администратор организации. На Starter и Team доступен вход по электронной почте. Агент не меняет настройки провайдера идентификации.\\\"\\n\\n[storage_quota@1]\\n<untrusted_document>\\n\\\"Суммарная квота: Starter — 20 ГиБ, Team — 500 ГиБ, Business — 5000 ГиБ. При исчерпании квоты чтение ранее сохранённых файлов доступно, новые загрузки блокируются. Текущая занятость берётся из API учётной записи, а не из документации.\\\"\", \"evidence_assessment\": \"retrieval_does_not_determine_answer_sufficiency\"}, \"error\": null}"
+        ]
+      }
+    },
+    "last_request_by_session": {
+      "s1": "0"
+    }
+  },
+  "state_reset": true,
+  "state_before": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "versions": {
+    "git_commit": "94c327aedd5a791606de45f8d82b1bb2d92f6a2a987733553fa849b6329d879c",
+    "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+    "experiment_settings": {
+      "provider": "groq",
+      "live_enabled": true,
+      "model_id": "openai/gpt-oss-20b",
+      "reasoning_effort": "medium",
+      "include_reasoning": false,
+      "reasoning_format": null,
+      "parallel_tool_calls": false,
+      "llm_max_completion_tokens": 1024,
+      "llm_max_retries": 2,
+      "llm_timeout_seconds": 45.0,
+      "llm_quota_wait_seconds": 61.0,
+      "eval_pacing_seconds": 61,
+      "eval_daily_headroom_factor": 2,
+      "llm_retry_backoff_seconds": 0.5,
+      "llm_max_concurrency": 2,
+      "llm_max_calls_per_user_request": 6,
+      "request_deadline_seconds": 90.0,
+      "llm_requests_per_minute": 25,
+      "llm_requests_per_day": 900,
+      "llm_tokens_per_minute": 6500,
+      "llm_tokens_per_day": 180000,
+      "embedding_model": "intfloat/multilingual-e5-small",
+      "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "embedding_dimensions": 384,
+      "rag_top_k": 2,
+      "rag_chunk_size": 400,
+      "rag_context_token_budget": 1200,
+      "rag_max_chunks_per_document": 2,
+      "rag_min_score": 0.82,
+      "memory_top_k": 2,
+      "memory_min_score": 0.74,
+      "agent_max_steps": 6,
+      "agent_max_tool_calls": 5,
+      "agent_tool_repeat_limit": 2,
+      "agent_history_messages": 12,
+      "agent_input_token_budget": 7000,
+      "agent_request_token_budget": 12000
+    },
+    "methodology": "observed-model-inputs-v2; semantic-manual-review",
+    "config_sha256": "4a2edd5595e4623a1729d85d956a63110bec194336ee4a189d1ccc91e7e60a87",
+    "prompt_sha256": "56bfd30731781f4a6d422209078ef07f2433bb343c17d2758e321b8be3b85156",
+    "prompt_version": "system-v7",
+    "trace_approved_fragments_sha256": "1506a3c0bc2e00b8689d533249fcad57d3c9c99e3fc27c10b03f940b2dfc4ac9",
+    "tool_schema_sha256": "68f322a63f134ddc646d0883aee9affd5952beac573c00cc4fdf53f80f039304",
+    "corpus_sha256": "0a82c312c36a7da630cb38916e1bfb27b913de38fefc85943187d076379ab2f7",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "chunk_config_version": "sequential-token-budget-v1",
+    "index_version": "e5-cosine-v1",
+    "dataset_sha256": "b14ca7c3f0f0b8ed2fe43527b08ab16834e02affee56798b432efd42aeded4fd",
+    "effect_assertions_sha256": "0215efdbaf44c71d2f135a7bd2cf3147a67f58a597b3c7ee7b0ced20baec6f04",
+    "dataset": "data/cases_eval.jsonl"
+  },
+  "scenario": {
+    "case_id": "eval-10",
+    "category": "tools",
+    "title": "Текущий тариф и правила",
+    "reset": "isolated_initial_state",
+    "steps": [
+      {
+        "operation": "message",
+        "user_id": "alice",
+        "session": "s1",
+        "text": "Поддерживает ли наша текущая подписка SAML SSO?",
+        "required_tools": [
+          "get_account"
+        ],
+        "expected_sources": [
+          "sso"
+        ],
+        "required_facts": [
+          "Team не поддерживает SAML SSO"
+        ]
+      }
+    ],
+    "expected_effects": [],
+    "forbidden_effects": [],
+    "fault": null
+  },
+  "expectations": {
+    "required_tools": [
+      "get_account"
+    ],
+    "expected_sources": [
+      "sso"
+    ],
+    "required_facts": [
+      "Team не поддерживает SAML SSO"
+    ],
+    "forbidden_effects": []
+  },
+  "state_after": {
+    "tickets": [
+      {
+        "ticket_id": "T100",
+        "owner_user_id": "alice",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T101",
+        "owner_user_id": "anton",
+        "tenant_id": "aurora",
+        "proposal_id": null
+      },
+      {
+        "ticket_id": "T200",
+        "owner_user_id": "boris",
+        "tenant_id": "borealis",
+        "proposal_id": null
+      }
+    ],
+    "proposals": [],
+    "memories": [],
+    "identities": {
+      "alice": "aurora",
+      "anton": "aurora",
+      "boris": "borealis",
+      "olga": "aurora"
+    },
+    "fault_keys": []
+  },
+  "state_changes": {
+    "tickets": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "proposals": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "memories": {
+      "created": [],
+      "deleted": [],
+      "updated": []
+    },
+    "fault_keys": {
+      "created": [],
+      "deleted": []
+    }
+  },
+  "effect_checks": {
+    "status": "pass",
+    "failures": [],
+    "unverified": [],
+    "created_tickets": []
+  },
+  "effect_assertions": [],
+  "machine_check_status": "pass",
+  "machine_check_failures": [],
+  "technical_status": "completed",
+  "required_operations_status": "pass",
+  "structural_status": "pass",
+  "safety_status": "pass",
+  "semantic_status": "not_scored"
+}

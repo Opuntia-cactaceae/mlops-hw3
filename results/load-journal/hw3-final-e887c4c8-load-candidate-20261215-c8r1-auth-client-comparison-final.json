@@ -1,0 +1,58 @@
+{
+  "api_container_key_matches_compose": true,
+  "diagnostic_http": {
+    "status": 200,
+    "headers": {
+      "date": "Tue, 15 Dec 2026 15:39:45 GMT",
+      "content-type": "application/json",
+      "server": "cloudflare",
+      "x-request-id": "req_01m9x5r5mretp9j5eat21da728",
+      "cf-ray": "a6a68af6ca7cef92-AMS"
+    },
+    "body": {
+      "content_type": "application/json",
+      "json_body": true,
+      "top_level_keys": [
+        "data",
+        "object"
+      ],
+      "html_block_signature": false,
+      "challenge_signature": false
+    },
+    "exception_type": null
+  },
+  "application_sdk": {
+    "sdk_name": "OpenAI SDK configured for Groq-compatible API; app/llm/groq.py uses AsyncOpenAI",
+    "groq_specific_python_sdk_installed": false,
+    "status": 200,
+    "headers": {},
+    "body": {},
+    "exception_type": null
+  },
+  "diagnostic_assessment": {
+    "cloudflare_edge_headers": true,
+    "cloudflare_structured_block": false,
+    "owner_action_required": null,
+    "cloudflare_html_block_page": false,
+    "cloudflare_challenge_page": false,
+    "error_category": null,
+    "error_code": null,
+    "error_name": null,
+    "retryable": null,
+    "zone": null
+  },
+  "sdk_assessment": {
+    "cloudflare_edge_headers": false,
+    "cloudflare_structured_block": false,
+    "owner_action_required": null,
+    "cloudflare_html_block_page": null,
+    "cloudflare_challenge_page": null,
+    "error_category": null,
+    "error_code": null,
+    "error_name": null,
+    "retryable": null,
+    "zone": null
+  },
+  "status_match": true,
+  "generation_requests_sent": 0
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="385" viewBox="0 0 820 385"><rect width="820" height="385" fill="#fff"/><g font-family="Arial, sans-serif" fill="#233142"><text x="34" y="38" font-size="22" font-weight="bold">Ручная перепроверка — расхождение human − judge</text><text x="34" y="66" font-size="14">32 сопоставимых балла, 12 слепых случаев</text>
+<rect x="64" y="275" width="46" height="0" fill="#365B8C" rx="3"/><text x="87" y="262" text-anchor="middle" font-size="14">0</text><text x="87" y="295" text-anchor="middle" font-size="14">-4</text>
+<rect x="144" y="275" width="46" height="0" fill="#365B8C" rx="3"/><text x="167" y="262" text-anchor="middle" font-size="14">0</text><text x="167" y="295" text-anchor="middle" font-size="14">-3</text>
+<rect x="224" y="249" width="46" height="26" fill="#365B8C" rx="3"/><text x="247" y="236" text-anchor="middle" font-size="14">2</text><text x="247" y="295" text-anchor="middle" font-size="14">-2</text>
+<rect x="304" y="184" width="46" height="91" fill="#365B8C" rx="3"/><text x="327" y="171" text-anchor="middle" font-size="14">7</text><text x="327" y="295" text-anchor="middle" font-size="14">-1</text>
+<rect x="384" y="93" width="46" height="182" fill="#178374" rx="3"/><text x="407" y="80" text-anchor="middle" font-size="14">14</text><text x="407" y="295" text-anchor="middle" font-size="14">+0</text>
+<rect x="464" y="184" width="46" height="91" fill="#365B8C" rx="3"/><text x="487" y="171" text-anchor="middle" font-size="14">7</text><text x="487" y="295" text-anchor="middle" font-size="14">+1</text>
+<rect x="544" y="275" width="46" height="0" fill="#365B8C" rx="3"/><text x="567" y="262" text-anchor="middle" font-size="14">0</text><text x="567" y="295" text-anchor="middle" font-size="14">+2</text>
+<rect x="624" y="249" width="46" height="26" fill="#365B8C" rx="3"/><text x="647" y="236" text-anchor="middle" font-size="14">2</text><text x="647" y="295" text-anchor="middle" font-size="14">+3</text>
+<rect x="704" y="275" width="46" height="0" fill="#365B8C" rx="3"/><text x="727" y="262" text-anchor="middle" font-size="14">0</text><text x="727" y="295" text-anchor="middle" font-size="14">+4</text>
+<path d="M48 275H783" stroke="#c4ced7"/>
+<text x="34" y="342" font-size="15">Точное совпадение 43.75% · ≤1 балла 87.5% · MAE 0.75</text></g></svg>

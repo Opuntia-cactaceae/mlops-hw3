@@ -1,0 +1,134 @@
+{
+  "run_id": "hw3-final-e887c4c8-load-candidate-20261215-c4r2",
+  "status": "INCOMPLETE",
+  "stop_reason": "operator_stop_after_provider_http_401",
+  "source_tree_sha256": "af8f7cc1b38ceac0d29a188993be33990cbaafe2a549b302f0c90fe94b611f4c",
+  "previous_full_tree_fingerprint_before_runner_fix": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+  "config": "candidate",
+  "model": "openai/gpt-oss-20b",
+  "reasoning_effort": "low",
+  "provider": "groq",
+  "configured_client_concurrency": 4,
+  "planned_measured_requests": 30,
+  "server_recorded_measured_requests": 10,
+  "client_runner_persisted_measured_requests": 2,
+  "warmup_status": "failed",
+  "measured_status_counts": {
+    "failed": 6,
+    "cancelled": 4
+  },
+  "successes": 0,
+  "provider_http_attempts": 5,
+  "provider_http_status_counts": {
+    "401": 5
+  },
+  "provider_usage_known_attempts": 0,
+  "provider_usage_unknown_attempts": 5,
+  "provider_estimated_tokens_when_usage_missing": 12686,
+  "known_cost_usd": "0",
+  "conservative_unknown_usage_cost_estimate_usd": "0.00456696",
+  "cost_coverage": 0.0,
+  "measured_latency_percentiles": null,
+  "latency_note": "No complete runner summary exists; only 2 of 10 dispatched measured attempts have client-side SSE records.",
+  "local_quota_ledger_current": [
+    {
+      "window_start": "2026-12-15 00:00:00+00",
+      "requests_used": 61,
+      "tokens_used": 91015
+    },
+    {
+      "window_start": "2026-12-14 00:00:00+00",
+      "requests_used": 34,
+      "tokens_used": 49379
+    }
+  ],
+  "local_quota_daily_limits": {
+    "requests": 900,
+    "tokens": 180000
+  },
+  "provider_quota_current": "unknown; HTTP 401 responses had no rate-limit headers",
+  "latest_pre_run_provider_headers": {
+    "observed_at_utc": "2026-12-15T00:17:00Z",
+    "remaining_requests": "29",
+    "reset_requests": "17h2m24s",
+    "remaining_tokens": "4952",
+    "reset_tokens": "22.86s"
+  },
+  "trace_exports": {
+    "load_warmup": {
+      "trace_id": "55cb612b4778ca330cb01937968bc072",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_0": {
+      "trace_id": "67c07086f60e0b4eba2ec4a5957d5861",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_1": {
+      "trace_id": "5a8cc9c223330cb4e5d03810348a0e00",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_2": {
+      "trace_id": "3ef27c513ce16dee4250a0740aed2057",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_3": {
+      "trace_id": "8207d8dd5fa17a5afe4d18f0e494a3e4",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_4": {
+      "trace_id": "45d2a8db58b48fae29c36da7700508e8",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_5": {
+      "trace_id": "41f57f40aa89cbdc3f0f891c39833aa9",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_6": {
+      "trace_id": "4a0e58d58445d387af1b95355a0af357",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_7": {
+      "trace_id": "f67e08a9697fba8c734b460fb7a2c646",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_8": {
+      "trace_id": "b671a6d0feb90e69e49ee30f71a6d7d4",
+      "status": "PASS",
+      "span_count": 11
+    },
+    "load_index_9": {
+      "trace_id": "21b8a44017e737fc54fefbcf89c29523",
+      "status": "PASS",
+      "span_count": 11
+    }
+  },
+  "note": "The load runner persisted its warmup and two measured rows before interruption. server_attempts.jsonl and attempt_reconciliation.csv preserve the remaining server-side attempts without fabricating lost SSE records.",
+  "local_quota_ledger_before_run": [
+    {
+      "window_start": "2026-12-15T00:00:00+00:00",
+      "requests_used": 56,
+      "tokens_used": 78329
+    }
+  ],
+  "local_quota_remaining_before_run": {
+    "requests": 844,
+    "tokens": 101671
+  },
+  "local_quota_consumed_during_run": {
+    "requests_reserved": 5,
+    "tokens_reserved": 12686
+  },
+  "local_quota_remaining_after_run": {
+    "requests": 839,
+    "tokens": 88985
+  }
+}

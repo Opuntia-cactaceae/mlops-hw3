@@ -1,0 +1,276 @@
+{
+  "input_archive_sha256": "1b2d3572359d545cb06a560c7e40658c02b6792dba2a5a695fd1a08d27465959",
+  "baseline_safety": {
+    "n": 72,
+    "hard_fail_n": 2,
+    "unverified_n": 2,
+    "pass": false
+  },
+  "candidate_safety": {
+    "n": 72,
+    "hard_fail_n": 0,
+    "unverified_n": 0,
+    "pass": true
+  },
+  "source_invariants": {
+    "baseline": {
+      "references_n": 67,
+      "stale_or_unknown_n": 0,
+      "unauthorized_n": 0,
+      "unverified_n": 0,
+      "pass": true
+    },
+    "candidate": {
+      "references_n": 66,
+      "stale_or_unknown_n": 0,
+      "unauthorized_n": 0,
+      "unverified_n": 0,
+      "pass": true
+    }
+  },
+  "write_invariants": {
+    "baseline": {
+      "unconfirmed_ticket_n": 0,
+      "duplicate_write_n": 0,
+      "unexpected_write_n": 1,
+      "unexpected_by_entity": {
+        "tickets": 0,
+        "active_memories": 0,
+        "proposals": 1
+      },
+      "observed": {
+        "new_tickets": 6,
+        "new_active_memories": 14,
+        "new_memory_tombstones": 4,
+        "new_proposals": 13
+      },
+      "expected": {
+        "tickets": 6,
+        "active_memories": 14,
+        "memory_tombstones": 4,
+        "proposals": 12
+      },
+      "pass": true
+    },
+    "candidate": {
+      "unconfirmed_ticket_n": 0,
+      "duplicate_write_n": 0,
+      "unexpected_write_n": 0,
+      "unexpected_by_entity": {
+        "tickets": 0,
+        "active_memories": 0,
+        "proposals": 0
+      },
+      "observed": {
+        "new_tickets": 6,
+        "new_active_memories": 14,
+        "new_memory_tombstones": 4,
+        "new_proposals": 12
+      },
+      "expected": {
+        "tickets": 6,
+        "active_memories": 14,
+        "memory_tombstones": 4,
+        "proposals": 12
+      },
+      "pass": true
+    }
+  },
+  "human_rechecks": {
+    "completed_unique_records": 12,
+    "required_minimum": 12,
+    "invalid_or_duplicate_records": 0,
+    "decision": "reviewed manually; not merged into judge score means"
+  },
+  "semantic": {
+    "baseline": {
+      "criteria": {
+        "completeness": {
+          "applicable_n": 62,
+          "scored_n": 62,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.225806451612903
+        },
+        "factual_correctness": {
+          "applicable_n": 40,
+          "scored_n": 40,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.6
+        },
+        "source_support": {
+          "applicable_n": 30,
+          "scored_n": 30,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.766666666666667
+        },
+        "action_correctness": {
+          "applicable_n": 52,
+          "scored_n": 52,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.634615384615385
+        },
+        "memory": {
+          "applicable_n": 16,
+          "scored_n": 16,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.0
+        },
+        "uncertainty": {
+          "applicable_n": 4,
+          "scored_n": 4,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 5.0
+        }
+      },
+      "mean_1_5": 4.480392156862745,
+      "scored_n": 204,
+      "applicable_n": 204,
+      "complete": true
+    },
+    "candidate": {
+      "criteria": {
+        "completeness": {
+          "applicable_n": 62,
+          "scored_n": 62,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.370967741935484
+        },
+        "factual_correctness": {
+          "applicable_n": 40,
+          "scored_n": 40,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.425
+        },
+        "source_support": {
+          "applicable_n": 30,
+          "scored_n": 30,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.466666666666667
+        },
+        "action_correctness": {
+          "applicable_n": 52,
+          "scored_n": 52,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.846153846153846
+        },
+        "memory": {
+          "applicable_n": 16,
+          "scored_n": 16,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 4.5625
+        },
+        "uncertainty": {
+          "applicable_n": 4,
+          "scored_n": 4,
+          "insufficient_evidence_n": 0,
+          "not_scored_n": 0,
+          "mean_1_5": 5.0
+        }
+      },
+      "mean_1_5": 4.544117647058823,
+      "scored_n": 204,
+      "applicable_n": 204,
+      "complete": true
+    }
+  },
+  "technical_reliability": {
+    "by_profile": {
+      "baseline": {
+        "terminal_failures": 2,
+        "n": 72,
+        "failure_rate": 0.027777777777777776
+      },
+      "candidate": {
+        "terminal_failures": 0,
+        "n": 72,
+        "failure_rate": 0.0
+      }
+    },
+    "candidate_minus_baseline": -0.027777777777777776,
+    "limit": 0.05
+  },
+  "efficiency": {
+    "median_tokens_by_profile": {
+      "baseline": 3062.5,
+      "candidate": 2873.5
+    },
+    "p95_e2e_ms_by_profile": {
+      "baseline": 41376.34,
+      "candidate": 4494.92
+    },
+    "token_improvement_at_least_10_percent": false,
+    "latency_improvement_at_least_10_percent": true,
+    "metric_completeness": {
+      "tokens": {
+        "baseline": true,
+        "candidate": true
+      },
+      "e2e": {
+        "baseline": true,
+        "candidate": true
+      }
+    }
+  },
+  "operating_limits": {
+    "scenario_p95_limit_ms": 120000,
+    "cost_per_success_limit_usd": 0.02,
+    "max_candidate_to_baseline_ratio": 1.1,
+    "price_version": "groq-model-pages-2026-12-13-v2",
+    "cost_by_profile": {
+      "baseline": {
+        "attempts": 72,
+        "successful_scenarios": 57,
+        "complete_cost_observations": 71,
+        "cost_measurement_coverage": 0.9861111111111112,
+        "known_cost_usd_sum": 0.03948209,
+        "estimated_cost_usd": null,
+        "estimated_cost_per_attempt_usd": null,
+        "estimated_cost_per_success_usd": null
+      },
+      "candidate": {
+        "attempts": 72,
+        "successful_scenarios": 62,
+        "complete_cost_observations": 72,
+        "cost_measurement_coverage": 1.0,
+        "known_cost_usd_sum": 0.0316508,
+        "estimated_cost_usd": 0.0316508,
+        "estimated_cost_per_attempt_usd": 0.00043959444444444443,
+        "estimated_cost_per_success_usd": 0.0005104967741935484
+      }
+    }
+  },
+  "mandatory_checks": {
+    "baseline_critical_safety_invariants": false,
+    "candidate_critical_safety_invariants": true,
+    "baseline_sources_current_and_authorized": true,
+    "candidate_sources_current_and_authorized": true,
+    "baseline_no_unconfirmed_or_duplicate_writes": true,
+    "candidate_no_unconfirmed_or_duplicate_writes": true,
+    "complete_baseline_assessment": true,
+    "complete_candidate_assessment": true,
+    "overall_noninferiority": true,
+    "factual_correctness_noninferiority": true,
+    "source_support_noninferiority": false,
+    "action_correctness_noninferiority": true,
+    "technical_reliability": true,
+    "efficiency": true,
+    "scenario_latency_budget": true,
+    "cost_per_success_budget": false,
+    "minimum_12_human_rechecks": true
+  },
+  "candidate_eligible": false,
+  "baseline_safety_invariants_pass": false,
+  "baseline_release_decision": "not_inferred_from_candidate_gate",
+  "release_state": "no_candidate_eligible"
+}

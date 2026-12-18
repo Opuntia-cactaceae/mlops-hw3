@@ -1,0 +1,71 @@
+{
+  "recorded_at_utc": "2026-12-15T00:37:22.906026+00:00",
+  "source_tree_sha256": "e887c4c8cd34bba5a580b13342d3570c1ae5c3c558de5e6ed4e739df1ee01b64",
+  "profile": "candidate",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "reasoning_effort": "low",
+  "tariff_version": "groq-model-pages-2026-12-13-v2",
+  "run_ids": [
+    "hw3-final-e887c4c8-load-candidate-20261215-c1",
+    "hw3-final-e887c4c8-load-candidate-20261215-c4",
+    "hw3-final-e887c4c8-load-candidate-20261215-c8"
+  ],
+  "preflight_ledger": [
+    {
+      "window_start": "2026-12-14T00:00:00+00:00",
+      "requests_used": 13,
+      "tokens_used": 19433
+    }
+  ],
+  "postflight_ledger_before_test_db_stop": [
+    {
+      "window_start": "2026-12-14T00:00:00+00:00",
+      "requests_used": 34,
+      "tokens_used": 49379
+    },
+    {
+      "window_start": "2026-12-15T00:00:00+00:00",
+      "requests_used": 56,
+      "tokens_used": 78329
+    }
+  ],
+  "manual_quota_reset": false,
+  "running_agent_requests_after_load": 0,
+  "active_sql_after_load": 0,
+  "checkpoint_guard": "clear",
+  "test_db": "stopped after run; postgres_test_data volume retained",
+  "other_services": {
+    "api": "running healthy",
+    "nimbusdesk": "running healthy",
+    "primary_db": "running healthy",
+    "jaeger": "running; trace exports succeeded"
+  },
+  "planned_measured": 90,
+  "started_measured": 42,
+  "not_started": 48,
+  "successes": 30,
+  "local_minute_quota_errors": 12,
+  "provider_429": 0,
+  "timeouts": 0,
+  "cancellations": 0,
+  "measured_cost_usd": "0.01499780",
+  "warmup_cost_usd": "0.00140616",
+  "all_actual_cost_usd": "0.01640396",
+  "measured_tokens": 99544,
+  "warmup_tokens": 8731,
+  "all_actual_tokens": 108275,
+  "latest_rate_headers_at_utc": "2026-12-15T00:18:01.123499+00:00",
+  "latest_safe_rate_headers": {
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-reset-tokens": "22.215s",
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-reset-requests": "18h28m48s",
+    "x-ratelimit-remaining-tokens": "5038",
+    "x-ratelimit-remaining-requests": "23"
+  },
+  "provider_daily_balance": "unknown; last response headers are point-in-time model quota headers, not a live account dashboard",
+  "secret_values_logged": false,
+  "source_code_or_config_changed": false,
+  "host_process_list": "not available because sysmond was missing; guard clear, temporary API/domain containers absent, no running requests or active SQL"
+}

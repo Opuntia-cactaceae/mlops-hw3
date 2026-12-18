@@ -1,0 +1,3 @@
+profile,attempts,scenario_duration_n,scenario_duration_p50_ms,scenario_duration_p95_ms,ttft_first_nonempty_delta_n,ttft_first_nonempty_delta_p50_ms,ttft_first_nonempty_delta_p95_ms,ttft_committed_n,ttft_committed_p50_ms,ttft_committed_p95_ms,message_http_duration_n,message_http_duration_p50_ms,message_http_duration_p95_ms,eval_pacing_ms_total,llm_calls,http_attempts,retry_count
+baseline,72,72,1745.7399999999998,41376.34,81,1445.96,19047.91,80,1439.825,16803.71,82,1527.815,19132.92,4270405.51,149,149,0
+candidate,72,72,1579.845,4494.92,82,1186.5549999999998,2925.12,82,1186.5549999999998,2925.12,82,1335.03,3012.93,4270397.78,140,140,0
